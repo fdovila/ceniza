@@ -116,6 +116,20 @@ El manganeso y el potasio comparten la banda de 405 nm. Por eso cada lectura cas
 
 El nebulizador es la pieza menos probada del kit. Los de malla vibrante, como el del ejemplo, se tapan con partículas y cambian el tamaño de gota cuando el agua trae sedimento. Por eso el agua se cuela con un filtro de café antes de la llama, y la lectura casera mide el manganeso disuelto, no el total. El laboratorio recibe esa misma agua colada, para compararla con la lectura de llama, y una porción sin colar y acidificada, para el total. Como el disuelto nunca supera al total, una lectura casera sobre el límite también lo es para el total; una lectura bajo el límite no lo descarta. En el banco se mide el caudal del nebulizador en mL/min y se le pasa agua colada del río: si la señal de un patrón varía más de 20 % a lo largo de 10 muestras, o si el nebulizador se tapa antes de 5, se reemplaza por uno ultrasónico de disco piezoeléctrico.
 
+**Pruebas de banco de la lectura de manganeso**
+
+El manganeso emite a 403,08, 403,31 y 403,45 nm, con una línea más débil a 404,14 nm, y el potasio a 404,41 y 404,72 nm ([NIST, manganeso](https://physics.nist.gov/PhysRefData/Handbook/Tables/manganesetable2_a.htm); [NIST, potasio](https://physics.nist.gov/PhysRefData/Handbook/Tables/potassiumtable2_a.htm)). El par más cercano queda a menos de 1 nm, y un filtro de 405 nm deja pasar todas estas líneas sumadas. Antes de cualquier llamado, el banco mide cuatro cosas:
+
+- **Cruce con potasio.** Se leen patrones de cloruro de potasio (0, 1, 5 y 20 mg/L de K, de fertilizante potásico o sal baja en sodio) y patrones de manganeso por el mismo filtro, lo que da la señal de cada uno por mg/L. Las opciones se prueban en orden, y se pasa a la siguiente solo si la anterior falla:
+  - K-1. Basta la diferencia respecto del afluente si el potasio, en el nivel más alto medido en el río o el afluente, aporta menos de 10 % de la señal del manganeso a 2 mg/L.
+  - K-2. Corrección de dos elementos: el potasio se mide aparte, con kit o en laboratorio, y se resta su aporte, porque las señales se suman ([Kulkarni et al. 2024](https://doi.org/10.1021/acs.jchemed.4c00386)).
+  - K-3. Espectro con red de difracción, ajustando por separado las líneas del manganeso y las del potasio, incluida la línea de manganeso de 404,14 nm. La red sirve solo si separa el doblete del sodio, a 588,99 y 589,59 nm, que se obtiene con sal de mesa en la llama ([NIST, sodio](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2_a.htm)).
+  - K-4. Separación con flóculo de hierro en el centro: el manganeso va al flóculo y el potasio queda en el líquido (paso F6a).
+  - K-5. Solo laboratorio.
+- **Montaje de la red.** Lámina de red de difracción de 1.000 líneas/mm, una lente condensadora que forma la imagen de la llama sobre una rendija alta, y opcionalmente una hilera de fibras ópticas delgadas que hace de rendija lejos del calor. Para separar el doblete del sodio, la rendija debe medir unos 60 µm a 100 mm de la red, o el doble a 200 mm. Un trozo de DVD sirve, pero sus pistas son curvas, y un Blu-ray no da primer orden a 404 nm con luz de frente. La altura de la rendija no empeora la resolución, y sumar sus filas de píxeles sube la señal.
+- **Esfera integradora contra el parpadeo.** La llama queda afuera y su luz entra por un puerto. Una esfera casera de 50 mm deja la salida unas 5 a 10 veces más tenue que la imagen directa de la llama, así que se mantiene solo si, en 60 s de un patrón, la dispersión entre cuadros baja más que la señal.
+- **Largo de la grabación.** Promediar N cuadros baja el ruido aleatorio en raíz de N, pero no la deriva ni los errores sistemáticos. Se graba un patrón durante 5 minutos y se calcula la desviación de Allan: el largo de grabación es su mínimo, con un tope de 10 minutos y del volumen de muestra disponible. Si el mínimo cae antes de 10 s, domina la deriva, y lo que se corrige es el quemador o el nebulizador.
+
 La ruta de alimentos y todo el trabajo con ácidos quedan en los centros.
 
 **Ruta del agua**
@@ -449,7 +463,7 @@ Una estimación de escritorio para H-SAFE fija su escala esperada. Diez minutos 
 
 | Fase | Propósito | Pruebas | Necesidades en esta etapa |
 | --- | --- | --- | --- |
-| Banco | Construir el equipo y medir sus límites en hoja de referencia y soluciones fortificadas | H-CU, H-ASH, prueba del nebulizador y del potasio | Teléfonos, filtros y una red de difracción, quemador y nebulizador, agua del río para la prueba del nebulizador, acceso a una mufla, una unidad de 60 g de NIST SRM 1570a, kits de tiras de arsénico, ICP-MS para 50 muestras pareadas |
+| Banco | Construir el equipo y medir sus límites en hoja de referencia y soluciones fortificadas | H-CU, H-ASH, pruebas de banco de la lectura de manganeso | Teléfonos, filtros y una red de difracción, quemador y nebulizador, agua del río para la prueba del nebulizador, acceso a una mufla, una unidad de 60 g de NIST SRM 1570a, kits de tiras de arsénico, ICP-MS para 50 muestras pareadas |
 | Piloto | Una cuenca con un gradiente conocido | H-WASH, H-PROXY, H-REF | Mapocho bajo: dos o tres centros, 60 pares de agua para H-MN, 480 muestras de lechuga para H-REF (dos particiones, sin lavar y lavada, de 240 cada una; acelga y espinaca se suman cuando H-REF pasa), 200 sesiones en centros y luego 20 hogares para H-SAFE, dos laboratorios. Aconcagua: 60 pares de gradiente desde la fundición |
 | Simulacro | Ejercicio de reacción anunciado a través de redes sociales | H-SPEED | Cuentas, formulario web, página del mapa, puntos de acopio, 100 muestras |
 | En espera | Red de guardia, con más cuencas agregadas | Ninguna | Controles mensuales de centros y muestreo de línea de base de rutina |
@@ -541,12 +555,39 @@ No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni 
 - No publiques resultados por tu cuenta. Todos salen juntos en el mapa, con sus controles.
 ```
 
+**Formato propuesto del registro de banco**
+
+Es una propuesta de campos, no un sistema. Los registros reales se llevarían en una plataforma pública de ciencia ciudadana o en formularios REDCap, que guardan la fecha y el autor de cada cambio. Un registro guardado solo en el navegador de un teléfono o computador no sirve como registro: se pierde al borrar los datos y no deja historial. Los nombres de campo van en inglés en ambas ediciones, para que los archivos sean los mismos en cualquier idioma.
+
+| Campo | Contenido | Ejemplo |
+| --- | --- | --- |
+| `run_id` | Código único de la corrida | RUN-20261218-003 |
+| `datetime` | Fecha y hora ISO 8601, con zona horaria | 2026-12-18T10:15-03:00 |
+| `operator` | Código del operador, nunca un nombre | OP-01 |
+| `tier` | Banco, centro o casa | bench |
+| `hypothesis` | H-CU, H-ASH, H-MN, H-SAFE o prueba del nebulizador | H-CU |
+| `protocol_version` | Versión del protocolo usada | v0.3 |
+| `sample_code` | Código de la muestra | CZ-MAP-042 |
+| `sample_class` | Tamizaje o prueba | screening |
+| `matrix` | Agua colada, agua sin colar, lixiviado de ceniza, SRM 1570a, blanco o fortificada | water_strained |
+| `element` | Elemento medido | Cu |
+| `dilution_factor` | Factor de dilución | 1 |
+| `reading_value`, `reading_unit` | Lectura y su unidad, por separado | 0,25 · mg/L |
+| `icpms_value`, `icpms_unit`, `icpms_lab` | Referencia de laboratorio y cuál de los dos laboratorios la midió | 0,23 · mg/L · LAB-A |
+| `photo_1_step`, `photo_2_step` | Paso leído en cada una de las dos fotos de la tira | 0,25 · 0,25 |
+| `nebuliser_flow_ml_min`, `clogged` | Caudal medido del nebulizador y si se tapó | 0,78 · no |
+| `raw_sha256` | Huella SHA-256 del archivo crudo, foto o video | e3b0c442… |
+| `custody_seal` | Número de sello, solo en muestras de prueba | — |
+| `notes` | Temperatura, luz, lote del filtro | |
+
 ## Fuentes
 
 - Hultquist C, Cervone G (2018). [Citizen monitoring during hazards: validation of Fukushima radiation measurements](https://pure.psu.edu/en/publications/citizen-monitoring-during-hazards-validation-of-fukushima-radiati/). GeoJournal 83(2), 189–206.
 - Kulkarni PS y otros (2023). [A Smart Phone Based Low-Cost Flame Photometer Constructed from a Scrap Oil Tin Container for Lithium Detection from Psychotropic Drugs for Undergraduate Students](https://doi.org/10.1021/acs.jchemed.3c00720). Journal of Chemical Education 100(12), 4811–4821.
 - Smith ET, Myers DL (2026). [Teaching Flame Photometry with an Affordable, Durable, Instructor-Built Instrument Suitable for Large Chemistry Lab Sections](https://doi.org/10.1021/acs.jchemed.5c01550). Journal of Chemical Education 103(4), 2250–2255.
 - García Ramos J, de Souza Júnior RS, Borges EM (2025). [How Digital Images Are Transforming Chemical Education: A Review of Laboratory-Based Applications](https://doi.org/10.1021/acsomega.5c05125). ACS Omega 10(30), 32651–32672.
+- Kulkarni PS y otros (2024). [Simultaneous Determination of Ni(II) and Co(II) in Aqueous Solution Using an Image-Based Do-It-Yourself Photometer](https://doi.org/10.1021/acs.jchemed.4c00386). Journal of Chemical Education 101(8), 3451–3458.
+- NIST. Handbook of Basic Atomic Spectroscopic Data: líneas fuertes de [manganeso](https://physics.nist.gov/PhysRefData/Handbook/Tables/manganesetable2_a.htm), [potasio](https://physics.nist.gov/PhysRefData/Handbook/Tables/potassiumtable2_a.htm) y [sodio](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2_a.htm).
 - Dou J y otros (2026). [A smartphone-based dual-channel flame photometric platform and its application in ratiometric determination of potassium ions](https://pubs.rsc.org/en/content/articlepdf/2026/nj/d6nj01549b). New Journal of Chemistry.
 - Leblanc PJ, Jackson AL (1973). [Dry ashing technique for the determination of arsenic in marine fish](https://scilit.com/publications/de92f8d40b3770251ac1d5030cae1447). Journal of AOAC International 56(2), 383–386.
 - NIST (2023). [Certificate of analysis, SRM 1570a, Trace Elements in Spinach Leaves](https://tsapps.nist.gov/srmext/certificates/1570A.pdf).
@@ -719,6 +760,20 @@ A standard laboratory multimeter is not a conductivity meter. Its DC resistance 
 Manganese and potassium share the 405 nm band. Each home reading is therefore taken as a difference against water from an unaffected tributary of the same basin, plus manganese standards made up in that same water. That difference cancels potassium only if the tributary and the river carry similar amounts. The bench checks this by adding potassium to a blank and measuring how much the 405 nm signal rises.
 
 The nebuliser is the least tested part of the kit. Vibrating-mesh units, like the example, clog with particles and shift droplet size when the water carries sediment. The water is therefore strained through a coffee filter before the flame, and the home reading measures dissolved manganese, not total. The laboratory receives the same strained water, to compare with the flame reading, and an unstrained acidified portion, for the total. Because dissolved manganese never exceeds total, a home reading above the limit is also above it for the total; a reading below the limit does not rule the total out. The bench measures the nebuliser’s flow in mL/min and runs strained river water through it: if a standard’s signal varies by more than 20% over 10 samples, or the nebuliser clogs within 5, it is replaced by a piezo-disc ultrasonic unit.
+
+**Bench tests of the manganese reading**
+
+Manganese emits at 403.08, 403.31 and 403.45 nm, with a weaker line at 404.14 nm, and potassium at 404.41 and 404.72 nm ([NIST, manganese](https://physics.nist.gov/PhysRefData/Handbook/Tables/manganesetable2_a.htm); [NIST, potassium](https://physics.nist.gov/PhysRefData/Handbook/Tables/potassiumtable2_a.htm)). The closest pair is less than 1 nm apart, and a 405 nm filter passes all of these lines summed. Before any call, the bench measures four things:
+
+- **Potassium cross-talk.** Potassium chloride standards (0, 1, 5 and 20 mg/L K, from potash fertiliser or low-sodium salt) and manganese standards are read through the same filter, which gives each element’s signal per mg/L. The options are tried in order, moving to the next only if the one before fails:
+  - K-1. The difference against the tributary is enough if potassium, at the highest level measured in the river or the tributary, contributes less than 10% of the manganese signal at 2 mg/L.
+  - K-2. Two-element correction: potassium is measured separately, by kit or in the laboratory, and its contribution subtracted, because the signals add ([Kulkarni et al. 2024](https://doi.org/10.1021/acs.jchemed.4c00386)).
+  - K-3. Spectrum from a diffraction grating, fitting the manganese and potassium lines separately, the 404.14 nm manganese line included. The grating qualifies only if it separates the sodium doublet at 588.99 and 589.59 nm, obtained with table salt in the flame ([NIST, sodium](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2_a.htm)).
+  - K-4. Iron-floc split at the hub: manganese goes to the floc and potassium stays in the liquid (step F6a).
+  - K-5. Laboratory only.
+- **Grating set-up.** A 1,000 lines/mm diffraction-grating film, a condenser lens that images the flame onto a tall slit, and optionally a row of thin optical fibres that acts as the slit away from the heat. To separate the sodium doublet the slit must be about 60 µm wide at 100 mm from the grating, or twice that at 200 mm. A piece of DVD works, but its tracks are curved, and a Blu-ray gives no first order at 404 nm with light at normal incidence. Slit height does not worsen resolution, and summing its pixel rows raises the signal.
+- **Integrating sphere against flicker.** The flame stays outside and its light enters through a port. A home-made 50 mm sphere leaves the exit about 5 to 10 times dimmer than the direct image of the flame, so it is kept only if, over 60 s of a standard, the frame-to-frame spread falls by more than the signal does.
+- **Recording length.** Averaging N frames lowers random noise by the square root of N, but not drift or systematic error. A standard is recorded for 5 minutes and its Allan deviation computed: the recording length is its minimum, capped at 10 minutes and at the sample volume available. If the minimum falls before 10 s, drift dominates, and what gets fixed is the burner or the nebuliser.
 
 The food route and all acid work stay at hubs.
 
@@ -1053,7 +1108,7 @@ A desk estimate for H-SAFE sets its expected scale. Ten minutes of nebulising at
 
 | Phase | Purpose | Tests | Needs at this stage |
 | --- | --- | --- | --- |
-| Bench | Build the rig and measure its limits on reference leaf and spiked solutions | H-CU, H-ASH, nebuliser and potassium tests | Phones, filters and a diffraction grating, burner and nebuliser, river water for the nebuliser test, muffle furnace access, one 60 g unit of NIST SRM 1570a, arsenic strip kits, ICP-MS for 50 paired samples |
+| Bench | Build the rig and measure its limits on reference leaf and spiked solutions | H-CU, H-ASH, bench tests of the manganese reading | Phones, filters and a diffraction grating, burner and nebuliser, river water for the nebuliser test, muffle furnace access, one 60 g unit of NIST SRM 1570a, arsenic strip kits, ICP-MS for 50 paired samples |
 | Pilot | One basin with a known gradient | H-WASH, H-PROXY, H-REF | Lower Mapocho: two or three hubs, 60 water pairs for H-MN, 480 lettuce samples for H-REF (two partitions, unwashed and washed, of 240 each; chard and spinach are added once H-REF passes), 200 hub sessions and then 20 homes for H-SAFE, two laboratories. Aconcagua: 60 smelter-gradient pairs |
 | Drill | Announced reaction exercise through social media | H-SPEED | Accounts, web form, map page, collection points, 100 samples |
 | Standby | Network on call, with more basins added | None | Monthly hub controls and routine baseline sampling |
@@ -1145,12 +1200,39 @@ No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni 
 - No publiques resultados por tu cuenta. Todos salen juntos en el mapa, con sus controles.
 ```
 
+**Proposed bench log format**
+
+This is a proposed set of fields, not a system. Real records would be kept on a public citizen-science platform or in REDCap forms, which store the date and author of every change. A log kept only in a phone or computer browser does not work as a record: it is lost when the data are cleared and it keeps no history. Field names are in English in both editions, so the files are the same in any language.
+
+| Field | Content | Example |
+| --- | --- | --- |
+| `run_id` | Unique code for the run | RUN-20261218-003 |
+| `datetime` | ISO 8601 date and time, with time zone | 2026-12-18T10:15-03:00 |
+| `operator` | Operator code, never a name | OP-01 |
+| `tier` | Bench, hub or home | bench |
+| `hypothesis` | H-CU, H-ASH, H-MN, H-SAFE or nebuliser test | H-CU |
+| `protocol_version` | Protocol version used | v0.3 |
+| `sample_code` | Sample code | CZ-MAP-042 |
+| `sample_class` | Screening or evidentiary | screening |
+| `matrix` | Strained water, unstrained water, ash leachate, SRM 1570a, blank or fortified | water_strained |
+| `element` | Element measured | Cu |
+| `dilution_factor` | Dilution factor | 1 |
+| `reading_value`, `reading_unit` | Reading and its unit, kept apart | 0.25 · mg/L |
+| `icpms_value`, `icpms_unit`, `icpms_lab` | Laboratory reference and which of the two laboratories measured it | 0.23 · mg/L · LAB-A |
+| `photo_1_step`, `photo_2_step` | Step read in each of the two strip photos | 0.25 · 0.25 |
+| `nebuliser_flow_ml_min`, `clogged` | Measured nebuliser flow and whether it clogged | 0.78 · no |
+| `raw_sha256` | SHA-256 fingerprint of the raw file, photo or video | e3b0c442… |
+| `custody_seal` | Seal number, evidentiary samples only | — |
+| `notes` | Temperature, light, filter lot | |
+
 ## Sources
 
 - Hultquist C, Cervone G (2018). [Citizen monitoring during hazards: validation of Fukushima radiation measurements](https://pure.psu.edu/en/publications/citizen-monitoring-during-hazards-validation-of-fukushima-radiati/). GeoJournal 83(2), 189–206.
 - Kulkarni PS and others (2023). [A Smart Phone Based Low-Cost Flame Photometer Constructed from a Scrap Oil Tin Container for Lithium Detection from Psychotropic Drugs for Undergraduate Students](https://doi.org/10.1021/acs.jchemed.3c00720). Journal of Chemical Education 100(12), 4811–4821.
 - Smith ET, Myers DL (2026). [Teaching Flame Photometry with an Affordable, Durable, Instructor-Built Instrument Suitable for Large Chemistry Lab Sections](https://doi.org/10.1021/acs.jchemed.5c01550). Journal of Chemical Education 103(4), 2250–2255.
 - García Ramos J, de Souza Júnior RS, Borges EM (2025). [How Digital Images Are Transforming Chemical Education: A Review of Laboratory-Based Applications](https://doi.org/10.1021/acsomega.5c05125). ACS Omega 10(30), 32651–32672.
+- Kulkarni PS and others (2024). [Simultaneous Determination of Ni(II) and Co(II) in Aqueous Solution Using an Image-Based Do-It-Yourself Photometer](https://doi.org/10.1021/acs.jchemed.4c00386). Journal of Chemical Education 101(8), 3451–3458.
+- NIST. Handbook of Basic Atomic Spectroscopic Data: strong lines of [manganese](https://physics.nist.gov/PhysRefData/Handbook/Tables/manganesetable2_a.htm), [potassium](https://physics.nist.gov/PhysRefData/Handbook/Tables/potassiumtable2_a.htm) and [sodium](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2_a.htm).
 - Dou J and others (2026). [A smartphone-based dual-channel flame photometric platform and its application in ratiometric determination of potassium ions](https://pubs.rsc.org/en/content/articlepdf/2026/nj/d6nj01549b). New Journal of Chemistry.
 - Leblanc PJ, Jackson AL (1973). [Dry ashing technique for the determination of arsenic in marine fish](https://scilit.com/publications/de92f8d40b3770251ac1d5030cae1447). Journal of AOAC International 56(2), 383–386.
 - NIST (2023). [Certificate of analysis, SRM 1570a, Trace Elements in Spinach Leaves](https://tsapps.nist.gov/srmext/certificates/1570A.pdf).
