@@ -30,11 +30,11 @@ Tres decisiones de diseño la definen:
 | Arsénico | Kit comercial de tiras sellado, leído con el teléfono en los centros, más cobre, litio y boro como indicadores indirectos | El modelo de indicadores es la hipótesis H-PROXY |
 | Plomo, cadmio, mercurio | Confirmación de laboratorio | Sin ruta de llama visible por ahora. Una ruta de nivel ciudadano es un subproblema abierto |
 
-Cada hipótesis se anota antes de medir, con lo que la refutaría y qué haríamos entonces. Las decisiones abiertas antes del piloto están en Fases, necesidades y decisiones abiertas.
+Cada hipótesis se anota antes de medir, con lo que la refutaría y qué se haría entonces. Las decisiones abiertas antes del piloto están en Fases, necesidades y decisiones abiertas.
 
 ## Por qué ahora: los vertidos de Los Bronces al Mapocho
 
-El río de Santiago lleva hoy descargas mineras. El 4 de diciembre de 2026 se midió manganeso hasta 94 veces sobre el límite de riego, y las tierras regadas río abajo no tienen ninguna medición pública de sus cultivos. Una señal de contaminación en el mismo río en junio de 2025 quedó sin investigar.
+Entre fines de noviembre y comienzos de diciembre de 2026, según las fuentes de la tabla, el río de Santiago recibió descargas mineras. Ceniza no informa el estado del río en tiempo real. Lo que importa para los alimentos es que el agua del río, sin tratar, se usó para regar: los metales que traía pueden haberse acumulado en los cultivos, y esa acumulación no tiene ninguna medición pública. El 4 de diciembre de 2026 se midió manganeso hasta 94 veces sobre el límite de riego de la norma chilena NCh 1333. Según El Desconcierto, una señal de contaminación en el mismo río en junio de 2025 no llevó a la SMA a abrir un procedimiento.
 
 | Fecha | Hecho |
 | --- | --- |
@@ -57,7 +57,7 @@ La ventana de reacción de 72 horas para este evento ya pasó. Hay una segunda v
 
 La red no toma ninguna medición por confianza, la propia incluida. Los datos oficiales, el automonitoreo de las empresas y las lecturas de Ceniza se tratan por igual como afirmaciones que deben contrastarse con evidencia cruda y replicación independiente.
 
-- **La evidencia cruda es pública.** Cada lectura enlaza a su video de llama sin procesar, a la foto de su muestra y a los controles de su lote.
+- **La evidencia cruda es pública.** Cada lectura enlaza a su video de llama sin procesar, a la foto de su muestra y a los controles de su lote, sin metadatos ni datos de ubicación.
 - **La exactitud se mide, no se afirma.** En cada lote de cada centro se corren controles ciegos y material de referencia certificado. Una submuestra aleatoria va a dos laboratorios de países distintos.
 - **El análisis se fija de antemano.** Las hipótesis, los umbrales y el código se publican antes de leer los datos.
 - **Los conjuntos de datos oficiales se grafican junto a los de la red, como una fuente más.** Se publican tanto el acuerdo como el desacuerdo; ningún lado zanja una discrepancia por autoridad.
@@ -80,12 +80,12 @@ Ceniza existe para que cualquier persona pueda saber, en días, qué hay en el a
 
 **Ethos**
 
-1. **Derecho a saber.** Los datos sobre lo que la gente bebe y come les pertenecen. Tres científicos que escribieron sobre el Mapocho pidieron un «Protocolo del Derecho a Saber» para cualquier emergencia química, con datos públicos en 24 horas ([El Ciudadano](https://www.elciudadano.com/?p=1185484)). Ceniza se aplica esa regla a sí misma: lecturas crudas en 24 horas, rotuladas por nivel, y resultados interpretados después del control de calidad.
+1. **Derecho a saber.** Los datos sobre lo que la gente bebe y come les pertenecen. Tres científicos que escribieron sobre el Mapocho pidieron un «Protocolo del Derecho a Saber» para cualquier emergencia química, con datos públicos en 24 horas ([El Ciudadano](https://www.elciudadano.com/?p=1185484)). Ceniza se aplica esa regla a sí misma: lecturas crudas en 24 horas, cada una con su nivel y su intervalo de error. Una celda del mapa pasa a «fuera del rango típico» cuando reúne el número de muestras independientes concordantes, de voluntarios no relacionados, que fija el registro previo; mientras no lo reúne, muestra las lecturas con su error, sin rótulo. La confirmación de laboratorio se agrega cuando llega.
 2. **Verificar, no confiar.** La regla rige para empresas, agencias y la propia red, mediante controles ciegos, muestras divididas y evidencia cruda pública.
 3. **Atacar cada hipótesis.** Cada afirmación tiene una prueba que podría fallar. Un mapa limpio es un resultado y se publica con la misma prominencia que una alarma.
 4. **Las mismas reglas para todos.** Toda empresa, agencia, municipio y partido recibe el mismo trato. Ceniza no apoya a ningún candidato ni partido, y entrega los mismos datos a la misma hora a todos.
 5. **No hacer daño.** Sin nombres de productores, puestos ni hogares. Palabras de tamizaje, no veredictos. Las correcciones se publican con tanta fuerza como el original.
-6. **Los participantes son coautores.** Los voluntarios reciben primero y en privado su propio resultado, se les reconoce en cada conjunto de datos y pueden retirar sus muestras.
+6. **Los participantes son coautores.** Los voluntarios reciben primero y en privado su propio resultado, se les reconoce en cada conjunto de datos con el nombre o seudónimo que elijan, o solo con su código si lo prefieren, y pueden retirar sus muestras.
 7. **Independencia antes que dinero.** Las reglas de financiamiento están en Aliados y conflictos de interés.
 8. **Abierto por defecto.** Los datos, el código y el método de medición son abiertos.
 9. **La exposición es el evento.** El daño de los neurotóxicos y los carcinógenos se acumula antes de manifestarse, por lo que Ceniza registra la exposición como el evento que importa y nunca trata la ausencia de síntomas como ausencia de daño.
@@ -104,7 +104,7 @@ En las concentraciones halladas en el Mapocho, el nivel casa lee el agua directa
 
 | Ítem | Lee | Fuente ciudadana |
 | --- | --- | --- |
-| Llama de butano alimentada por un nebulizador ultrasónico o de malla vibrante, filmada con teléfono a través de un filtro centrado cerca de 403 nm, o de uno ancho, de 5 a 10 nm | Manganeso a 403 nm | Ferreterías y tiendas de belleza; filtro por internet. Ejemplo de nebulizador portátil recargable, de malla vibrante, aún sin probar con la llama: [Yuwell M111, Medicaltec](https://www.medicaltec.cl/product/nebulizador-portatil-recargable-m111-yuwell), CLP 20.900 al 17 dic 2026 |
+| Llama de butano alimentada por un nebulizador ultrasónico o de malla vibrante, filmada con teléfono a través de un filtro centrado cerca de 403 nm, o de uno ancho, de 5 a 10 nm | Manganeso a 403 nm | Ferreterías y tiendas de belleza; filtro por internet. Ejemplo de categoría: nebulizador portátil recargable de malla vibrante, aún sin probar con la llama. Ceniza no tiene relación comercial con fabricantes ni tiendas. |
 | Tira de cobre para piscina, fotografiada junto a una carta de colores dentro de una caja con luz fija | Cobre, de 0 a 0,5 mg/L en pasos | Tiendas de piscinas. Las tiras leen cobre de 0 a 0,5 mg/L en cuatro pasos de color ([Water TechniX](https://mrpoolman.com.au/pages/pool-water-copper-and-metal-testing)) |
 | Lápiz de conductividad | Sales disueltas totales | Ferreterías y tiendas de acuarismo |
 | Tira de pH | Acidez de la descarga | Farmacias y tiendas de piscinas |
@@ -217,7 +217,7 @@ Los controles ciegos entran en los niveles de centro y de laboratorio. El mapa r
 | Nivel | Quién | Hace | No hace |
 | --- | --- | --- | --- |
 | Casa | Adultos con teléfono | Recoge y rotula muestras; lee pH, conductividad, cobre con tira de piscina y, tras capacitación, manganeso en una llama pequeña bajo las reglas de llama casera | Usar ácidos, solventes o metanol; calcinar alimentos; trabajar con niños en la pieza |
-| Centro | Voluntarios entrenados en colegios, grupos universitarios y espacios makers | Calcina alimentos, divide muestras, lee el panel completo de llama y la tira de arsénico en un equipo estándar; corre los controles del lote | Ver de dónde viene una muestra; publicar resultados |
+| Centro | Voluntarios adultos entrenados, en colegios, grupos universitarios y espacios makers. Los estudiantes menores de edad pueden observar una jornada abierta, pero no calcinan, no trabajan con ácidos, metanol ni kits de arsénico, y no operan la llama. | Calcina alimentos, divide muestras, lee el panel completo de llama y la tira de arsénico en un equipo estándar; corre los controles del lote | Ver de dónde viene una muestra; publicar resultados |
 | Laboratorio | Dos laboratorios acreditados independientes, al menos uno fuera de Chile, con laboratorios universitarios como candidatos | ICP-MS sobre una submuestra aleatoria y sobre cada muestra marcada | Saber qué muestras están marcadas o duplicadas |
 
 **Etapas y metas**
@@ -225,7 +225,7 @@ Los controles ciegos entran en los niveles de centro y de laboratorio. El mapa r
 Los tiempos son metas de diseño, puestas a prueba por la hipótesis H-SPEED.
 
 - **En espera.** Los centros corren controles cada mes. El muestreo de rutina construye los rangos de referencia, porque una reacción es tan buena como la línea de base con que se compara.
-- **Alerta.** Un reporte de incidente (un derrame, una falla de fundición, una inundación) o un conjunto de reportes ciudadanos independientes. Dos de tres coordinadores deben coincidir, y el motivo se publica.
+- **Alerta.** Un reporte de incidente (un derrame, una falla de fundición, una inundación) o un conjunto de reportes ciudadanos independientes. Quien organice la reacción la activa solo si al menos dos de tres personas que la coordinan coinciden, y publica el motivo junto con su nombre o el de su organización.
 - **Llamado, dentro de 6 horas.** Una publicación por plataforma con el área, los cultivos o fuentes de agua buscados, el número de muestras por celda del mapa y los puntos de acopio. La misma tarjeta de protocolo fijada cada vez.
 - **Recolección, dentro de 72 horas.** Cada muestra recibe un código desde un formulario web. El código, no un nombre, la acompaña.
 - **Primer mapa, a las 72 horas.** Cobertura de muestras, más pH y conductividad del agua.
@@ -235,7 +235,7 @@ Los tiempos son metas de diseño, puestas a prueba por la hipótesis H-SPEED.
 
 **Reglas de redes sociales**
 
-- Una cuenta por plataforma bajo el mismo nombre de usuario. El mapa y los datos viven en una página web abierta, no en las plataformas.
+- Quien difunda una reacción lo hace desde sus propias cuentas. El mapa y los datos viven en una página web abierta, no en las plataformas.
 - Ninguna publicación lleva un resultado que no esté en el mapa con su evidencia cruda.
 - Los grupos de mensajería coordinan solo centros y puntos de acopio.
 - Las correcciones se publican con la misma prominencia que el original.
@@ -249,9 +249,9 @@ Cada forma en que el resultado podría ser erróneo o torcido tiene un control q
 | Un lector deriva o está mal construido | Cada lote de centro contiene un blanco, un control fortificado y hoja de referencia certificada. Un lote fuera de tolerancia se rechaza completo | Los valores de control de cada lote |
 | Un voluntario rotula mal o inventa una muestra | Muestras codificadas, una foto con el código en la recolección y muestreo duplicado de cada celda del mapa por voluntarios no relacionados | Las fotos y la concordancia de duplicados por celda |
 | Un centro favorece un resultado | Los centros ven solo códigos. Una parte de cada lote son duplicados ciegos y hoja de referencia ciega | La concordancia de duplicados ciegos por centro |
-| Los coordinadores orientan el análisis | Las hipótesis, los umbrales y el código se publican antes de leer los datos | El registro previo fechado y el código |
+| Quienes coordinan una reacción orientan el análisis | Las hipótesis, los umbrales y el código se publican antes de leer los datos | El registro previo fechado y el código |
 | Un laboratorio se equivoca o es presionado | Las muestras divididas van a dos laboratorios de países distintos, con duplicados ciegos y hoja de referencia entre ellas | La concordancia entre los laboratorios |
-| Los datos se alteran después | Registro público de solo agregado con un hash criptográfico de cada archivo | Los hashes |
+| Los datos se alteran después | Registro público de solo agregado con un hash criptográfico de cada archivo. El registro guarda huellas, no imágenes ni ubicaciones; si un participante retira su muestra, se borran sus archivos y su huella queda marcada como retirada | Los hashes |
 | Un financista da forma al trabajo | Las reglas de financiamiento de Aliados y conflictos de interés. La lista completa de financistas es pública | La lista |
 | Los datos oficiales discrepan | Ambos se grafican lado a lado, y la discrepancia se marca para remuestreo independiente | Ambos conjuntos de datos |
 
@@ -286,14 +286,14 @@ El acceso a la información ambiental tiene respaldo en la ley chilena, con la L
 **Estándar de evidencia y cadena de custodia**
 
 - Dos clases de muestra. Las de tamizaje las recoge cualquier voluntario, sirven para el mapa y no se usan como prueba. Las de prueba las recoge una persona capacitada de un centro, con un testigo, y el formulario de cadena de custodia se llena en el lugar y en el momento, no después: código, hora, coordenadas, foto del punto, número de sello y firma de ambos. Cada traspaso hasta el laboratorio queda firmado y fotografiado.
-- Antes del piloto, un abogado o abogada con experiencia ante tribunales ambientales revisa el formulario. Si concluye que esas muestras no serían admitidas, las muestras de prueba se toman solo con laboratorios ETFA.
-- Cada muestra de prueba dividida en tres: el laboratorio de Ceniza, un laboratorio autorizado como ETFA o con ISO 17025, y una contramuestra sellada ofrecida a la empresa.
+- Antes del piloto, un abogado o abogada con experiencia ante tribunales ambientales revisa el formulario. Si concluye que esas muestras no serían admitidas o tendrían poco valor probatorio, las muestras de prueba se toman solo con laboratorios ETFA.
+- Cada muestra de prueba dividida en tres: un laboratorio de la red, un laboratorio autorizado como ETFA o con ISO 17025, y una contramuestra sellada ofrecida a la empresa. Si una fiscalía o un tribunal pide una muestra, se le entrega con su registro de cadena de custodia, y desde ese momento la custodia es suya.
 - Métodos, lecturas crudas y código fijados y fechados antes del análisis.
-- Un archivo fechado de muestras conservado al menos 40 años, la latencia más larga documentada en Chile para un contaminante del agua: alícuotas de agua acidificada, hoja seca y sedimento, cada una con su registro de cadena de custodia. El archivo es el registro de la exposición: documenta quién estuvo expuesto a qué, y cuándo, antes de que aparezca cualquier enfermedad, y vincula los diagnósticos posteriores con este evento y su línea de base.
+- Un archivo fechado de muestras conservado al menos 40 años, la latencia más larga documentada en Chile para un contaminante del agua: alícuotas de agua acidificada, hoja seca y sedimento, cada una con su registro de cadena de custodia. El archivo es el registro de la exposición: documenta qué había en el agua, los alimentos y el sedimento de cada zona, y cuándo, antes de que aparezca cualquier enfermedad. Permite que estudios posteriores, con su propia revisión ética y el consentimiento de las personas, comparen diagnósticos con este evento y su línea de base.
 
 **Por qué registrar la exposición**
 
-El daño neurotóxico y carcinogénico se acumula en silencio. En los neurotóxicos suele hacerse clínicamente evidente solo después de ser irreversible, y en los carcinógenos décadas más tarde. Para este mismo evento, la académica Muñoz Quezada, de la Escuela de Salud Pública de la Universidad de Chile, plantea que «no debemos esperar a que aparezcan enfermedades» para actuar ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). En Quebec, el manganeso en niveles comunes en aguas subterráneas se asoció con deterioro intelectual en niños en edad escolar ([Bouchard y otros, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). En el manganismo, los síntomas neurológicos pueden empeorar años después de que cesa la exposición ([revisión, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). En Antofagasta, la mortalidad por cáncer de pulmón, vejiga y riñón seguía elevada 40 años después de que bajó la exposición al arsénico ([Smith y otros, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)).
+El daño neurotóxico y carcinogénico se acumula en silencio. En los neurotóxicos suele hacerse clínicamente evidente solo después de ser irreversible, y en los carcinógenos décadas más tarde. Para este mismo evento, la académica Muñoz Quezada, de la Escuela de Salud Pública de la Universidad de Chile, sostiene que «esta incertidumbre no justifica postergar las medidas de prevención» ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). En Quebec, el manganeso en niveles comunes en aguas subterráneas se asoció con deterioro intelectual en niños en edad escolar ([Bouchard y otros, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). En el manganismo, los síntomas neurológicos pueden empeorar años después de que cesa la exposición ([revisión, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). En Antofagasta, la mortalidad por cáncer de pulmón, vejiga y riñón seguía elevada 40 años después de que bajó la exposición al arsénico ([Smith y otros, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)).
 
 Por eso el archivo de muestras registra la exposición cuando ocurre, y no cuando aparece la enfermedad. Sirve a la salud pública, a la investigación y a cualquier institución que necesite estudiar después sus efectos.
 
@@ -307,9 +307,9 @@ Esta parte describe, por su interés público, las vías legales que existen hoy
 | --- | --- | --- | --- |
 | Denuncia ante el regulador ambiental (SMA) | Fiscalización, medidas urgentes y sanciones | Cualquier persona | Mapas de tamizaje y confirmaciones de laboratorio. Para el monitoreo de cumplimiento, los titulares deben contratar una entidad técnica autorizada por la SMA (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)), por lo que las muestras de prueba se dividen con un laboratorio ETFA |
 | Acceso a la información pública (Ley 20.285) y el Acuerdo de Escazú | Entrega de datos oficiales de monitoreo, informes de empresas y registros de fiscalización | Cualquier persona. Chile es parte del Acuerdo de Escazú, sobre acceso a la información, participación y justicia ambiental, desde el 11 de septiembre de 2022 ([Ministerio del Medio Ambiente](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)) | Datos oficiales que pueden compararse con los de la red |
-| Acción de reparación por daño ambiental ante el Tribunal Ambiental (Ley 20.600) | Orden judicial de reparar materialmente el daño | Personas y organizaciones que sufrieron el daño, municipios por hechos ocurridos en sus comunas, y el Estado a través del Consejo de Defensa del Estado (CDE) (Ley 19.300, art. 54, [texto publicado por el CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). El mismo artículo permite a cualquier persona pedir al municipio que interponga la acción. El plazo de cinco años del art. 63 corre desde la manifestación evidente del daño, no desde la descarga, como lo aplicó un Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). En el daño neurotóxico y carcinogénico, la manifestación evidente suele llegar después de que el daño es irreversible o décadas después de la exposición, por lo que esta vía actúa tarde; las preguntas de política pública de más abajo tratan este punto | Evidencia pericial sobre extensión y duración: datos de agua, sedimento y cultivos con cadena de custodia |
+| Acción de reparación por daño ambiental (Ley 19.300, arts. 53 y 54), ante el Tribunal Ambiental (Ley 20.600, art. 17) | Orden judicial de reparar materialmente el daño | Personas y organizaciones que sufrieron el daño, municipios por hechos ocurridos en sus comunas, y el Estado a través del Consejo de Defensa del Estado (CDE) (Ley 19.300, art. 54, [BCN](https://www.bcn.cl/leychile/navegar?idNorma=30667); [texto publicado por el CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). El mismo artículo permite a cualquier persona pedir al municipio que interponga la acción. El plazo de cinco años del art. 63 corre desde la manifestación evidente del daño ([Ley 19.300, art. 63, BCN](https://www.bcn.cl/leychile/navegar?idNorma=30667)), no desde la descarga, como lo aplicó un Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). En el daño neurotóxico y carcinogénico, la manifestación evidente suele llegar después de que el daño es irreversible o décadas después de la exposición, por lo que esta vía se abre después de que el daño ya ocurrió; las preguntas de política pública de más abajo tratan este punto | Evidencia pericial sobre extensión y duración: datos de agua, sedimento y cultivos con cadena de custodia |
 | Recurso de protección | Órdenes urgentes a organismos del Estado y empresas | Personas afectadas | En Quintero–Puchuncaví la Corte Suprema usó esta vía en 2019 para ordenar al Estado actuar frente a los episodios de intoxicación ([El Mercurio de Valparaíso](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2)) |
-| Denuncia penal | Persecución de delitos ambientales | Cualquier persona, ante el Ministerio Público o la policía | La Ley de Delitos Económicos (Ley 21.595, 2023) agregó delitos contra el medio ambiente al Código Penal y clasificó la contaminación de aguas como delito económico ([El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
+| Denuncia penal | Persecución de delitos ambientales | Cualquier persona, ante el Ministerio Público o la policía | La Ley de Delitos Económicos (Ley 21.595, 2023) agregó al Código Penal los artículos 305 y siguientes, que sancionan, entre otras conductas, verter sustancias contaminantes en aguas continentales en los casos que esos artículos describen ([Código Penal, art. 305, BCN](https://www.bcn.cl/leychile/navegar?idNorma=1984); [Ley 21.595, BCN](https://www.bcn.cl/leychile/navegar?idLey=21595); [El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
 
 **Preguntas de política pública que estos datos pueden informar**
 
@@ -322,7 +322,7 @@ Estas preguntas están abiertas en Chile. Ceniza no toma posición sobre ellas; 
 5. **Exposición y daño latente.** Si el daño neurotóxico y carcinogénico se hace evidente cuando ya es irreversible (ver *Por qué registrar la exposición*), ¿debe la ley contar desde la exposición documentada y no desde la aparición de síntomas? El debate abarca cuatro preguntas:
    - ¿Debe la exposición medida sobre un nivel basado en salud, en agua, alimentos, suelo o un biomarcador, dar derecho a vigilancia médica y atención preventiva pagadas por la parte responsable, sin esperar la enfermedad?
    - ¿Debe impedirse que un plazo corra contra el daño a la salud antes del diagnóstico y del conocimiento de la causa, o que sea más corto que la latencia documentada del contaminante?
-   - ¿Debe existir una presunción refutable de causalidad para las personas inscritas en un registro de exposición que desarrollen una enfermedad conocida como consecuencia de ese contaminante? La ley chilena ya presume la causalidad en el daño por investigación clínica una vez probado el perjuicio (Código Sanitario, art. 111 E, [texto](https://iura.cl/csan/111-e)).
+   - ¿Debe existir una presunción refutable de causalidad para las personas inscritas en un registro de exposición que desarrollen una enfermedad conocida como consecuencia de ese contaminante? La ley chilena ya presume la causalidad en el daño por investigación clínica una vez probado el perjuicio (Código Sanitario, art. 111 E, [BCN](https://www.bcn.cl/leychile/navegar?idNorma=5595); [iura.cl](https://iura.cl/csan/111-e)).
    - ¿Debe crearse un registro de exposición y una línea de base de salud de la población afectada tras cualquier gran liberación, financiados por la parte responsable? Los científicos del Mapocho lo propusieron para niños y embarazadas.
 
 **Cómo lo han tratado otros países**
@@ -336,9 +336,11 @@ Estados Unidos y el Reino Unido han cambiado su derecho para que las personas da
 | Reino Unido | Fairchild v Glenhaven (Cámara de los Lores, 2002) | En el mesotelioma, los demandados cuyos incumplimientos aumentan materialmente el riesgo responden solidariamente si la enfermedad se desarrolla ([resumen de la Corte Suprema del Reino Unido](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary)) | Causalidad por aumento material del riesgo cuando la ciencia no puede repartir una causa única |
 | Reino Unido | Corby Group Litigation v Corby District Council (Tribunal Superior, 2009) | El consejo fue declarado responsable por molestia pública, negligencia e incumplimiento de deber legal por malformaciones congénitas vinculadas a la recuperación de una acería entre 1985 y 1997, más de una década después de las exposiciones ([portal jurídico del PNUMA](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council)) | Responsabilidad de los organismos públicos que administran sitios contaminados, y litigio grupal para conglomerados de casos |
 
-El análogo jurídico más cercano a la primera de esas preguntas es la vigilancia médica. En Ayers v. Township of Jackson (Nueva Jersey, 1987), residentes cuyos pozos fueron contaminados por un vertedero recuperaron el costo de la vigilancia médica sin una lesión física manifiesta ([nota de la Harvard Law Review](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). Cerca de quince jurisdicciones de EE. UU. permiten esos reclamos para personas asintomáticas expuestas de forma accidental; la mayoría de las demás que los han considerado los han rechazado. El art. 63 chileno cuenta desde la manifestación evidente del daño. Medido contra la biología, ese inicio llega demasiado tarde para neurotóxicos y carcinógenos. El archivo de muestras de Ceniza documenta la exposición cuando ocurre, se resuelva como se resuelva esa pregunta.
+El análogo jurídico más cercano a la primera de esas preguntas es la vigilancia médica. En Ayers v. Township of Jackson (Nueva Jersey, 1987), residentes cuyos pozos fueron contaminados por un vertedero recuperaron el costo de la vigilancia médica sin una lesión física manifiesta ([nota de la Harvard Law Review](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). Cerca de quince jurisdicciones de EE. UU. permiten esos reclamos para personas asintomáticas expuestas de forma accidental; la mayoría de las demás que los han considerado los han rechazado. El art. 63 chileno cuenta desde la manifestación evidente del daño. Medido contra la biología, ese inicio llega después de que el daño neurotóxico o carcinogénico ya ocurrió. El archivo de muestras de Ceniza documenta la exposición cuando ocurre, se resuelva como se resuelva esa pregunta.
 
-## Estrategia y tácticas de medios
+## Recomendaciones de comunicación
+
+Ceniza no hace comunicaciones propias. Esta sección reúne recomendaciones para quienes difundan resultados obtenidos con este protocolo; cada cual comunica por su cuenta y con su nombre.
 
 La estrategia de medios tiene una tarea por audiencia: reclutar muestreadores rápido, mantener al público tranquilo e informado, y entregar la evidencia completa a quien deba actuar sobre ella. El mapa abierto es la fuente de verdad, y cada publicación remite a él.
 
@@ -376,7 +378,7 @@ El tema ya llegó a los centros de estudio. CLAPES UC difundió una entrevista a
 
 **Reglas**
 
-- Ninguna alarma a nivel de lugar antes de la confirmación de laboratorio. Los resultados de tamizaje aparecen solo como niveles en el mapa.
+- Ningún mensaje señala un lugar como afectado antes de la confirmación de laboratorio. El mapa sigue sus propias reglas de rótulo, y los mensajes remiten a él.
 - Sin contenido que genere miedo, sin consejos de salud individuales, sin enfoque partidista y sin políticos como voceros.
 - Los voceros van de a tres: un científico, un médico y un participante, para que ningún rostro cargue con la red.
 - Publicaciones en español de Chile; ediciones en inglés para la prensa y la ciencia internacionales.
@@ -391,21 +393,21 @@ Muchos grupos ya quieren lo que Ceniza mide. Cada uno recibe un papel acorde a s
 | ONG ambientales y organizaciones vecinales | Ya presentaron denuncias ante la SMA y la PDI por el evento del Mapocho ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Difusión y puntos de acopio; usan los datos públicos en sus propias acciones, sin hablar en nombre de Ceniza | Activismo percibido. No participan en la medición ni reciben datos antes que el resto |
 | Comunicadores STEM e influencers | Demanda pública de explicación, con entrevistas de salud ya en curso sobre el manganeso | Alcance y reclutamiento, con lecturas reales | Contenido pagado. Patrocinio declarado; sin contenido pagado de partes en conflicto |
 | Profesiones de la salud | El Colegio Médico tiene un departamento de medio ambiente con un historial de informes de exposición locales ([Emol, 2017](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)). Las sociedades de pediatría y de enfermería son candidatas naturales, dado el efecto del manganeso en el desarrollo infantil | Interpretación de salud, médicos como voceros, un protocolo de línea de base de salud | Bajo. Ningún consejo clínico individual a través de Ceniza |
-| Regantes y productores orgánicos | Los regantes se organizan en la Junta de Vigilancia de la tercera sección del Mapocho y en la asociación de canalistas de Mallarauco; los productores orgánicos certificados venden por su pureza | Acceso a canales y muestras | Quieren resultados favorables. Sus muestras son ciegas como todas las demás, y no tienen veto sobre la publicación |
-| Municipios | La alcaldía de Lo Barnechea monitorea a diario el San Francisco, y los alcaldes del oriente de Santiago evalúan acciones legales ([La Tercera](https://www.latercera.com/etiqueta/manganeso/)) | Puntos de acopio; usan los datos públicos en sus propias decisiones | Uso partidista. Cada municipio recibe los mismos datos a la misma hora, sea cual sea su política |
+| Regantes y productores orgánicos | Los regantes se organizan en la Junta de Vigilancia de la tercera sección del Mapocho y en la asociación de canalistas de Mallarauco; los productores orgánicos certificados venden por su pureza | Acceso a canales y muestras | Pueden tener interés en el resultado. Sus muestras son ciegas como todas las demás, y no tienen veto sobre la publicación |
+| Municipios | La alcaldía de Lo Barnechea informó el 8 de diciembre que monitorea a diario el San Francisco ([Emol, 8 dic 2026](https://www.emol.com/noticias/Nacional/2026/12/08/1219396/sma-barnechea-agua-mapocho-francisco.html)), y el 12 de diciembre las municipalidades de Vitacura, Las Condes y Lo Barnechea anunciaron que evalúan acciones legales conjuntas ([T13, 12 dic 2026](https://www.t13.cl/noticia/nacional/politica/contaminacion-del-mapocho-vitacura-las-condes-lo-barnechea-evaluan-acciones-leg-12-12-2026)) | Puntos de acopio; usan los datos públicos en sus propias decisiones | Uso partidista. Cada municipio recibe los mismos datos a la misma hora, sea cual sea su política |
 | Empresas de agua embotellada y bebidas | Tienen interés comercial en cómo se percibe el agua de la llave | Como máximo, apoyo en especie, como análisis de laboratorio | **Alto**, por ese interés comercial. Sin marcas junto a los resultados, sin influencia sobre los plazos ni la redacción, y dinero solo a través del fondo común descrito abajo |
-| Compradores y distribuidores de alimentos | Los compradores nacionales no enfrentan una presión de análisis de residuos comparable a la de los mercados de exportación | Clientes de evidencia a nivel de cuenca tras el piloto | Medio. Los servicios pagados nunca cambian lo que se publica |
+| Compradores y distribuidores de alimentos | Los compradores nacionales no enfrentan una presión de análisis de residuos comparable a la de los mercados de exportación | Acceso a los mismos datos públicos que todos. Cualquier servicio pagado se define después del piloto, a través de una entidad jurídica, y nunca cambia lo que se publica ni cuándo. | Medio. Los servicios pagados nunca cambian lo que se publica |
 
 **Reglas de financiamiento**
 
 - Ningún dinero de operadores cuyas descargas o emisiones mide Ceniza, ni de los organismos que los regulan.
-- Las demás empresas aportan solo a través de un fondo común, con tope de 10 % de los ingresos anuales por donante (un valor borrador que los coordinadores deben confirmar), con cada donante listado públicamente.
+- Las demás empresas aportan solo a través de un fondo común, con tope de 10 % de los ingresos anuales por donante (un valor borrador que debe fijar quien administre los fondos), con cada donante listado públicamente.
 - Ningún donante ve datos antes de que sean públicos, y el producto de ningún donante aparece junto a un resultado.
 - Las donaciones individuales y los fondos públicos de investigación no tienen tope.
 
 ## Hipótesis y registro previo
 
-Cada hipótesis se escribe antes de medir: qué predice, con qué se compara, qué se mide, cuánto efecto y cuántas muestras hacen falta, qué resultado la refutaría y qué haremos si eso pasa. Se publican ambos resultados. Los umbrales son borradores; se fijan en la sesión de evaluación, antes de leer cualquier dato.
+Cada hipótesis se escribe antes de medir: qué predice, con qué se compara, qué se mide, cuánto efecto y cuántas muestras hacen falta, qué resultado la refutaría y qué se hace si eso pasa. Se publican ambos resultados. Los umbrales son borradores; se fijan en la sesión de evaluación, antes de leer cualquier dato.
 
 **H-CU. Cobre con tira de piscina.** Una tira de cobre de piscina leída con foto del teléfono clasifica el cobre en agua y en lixiviado diluido de ceniza de hoja.
 
@@ -466,18 +468,24 @@ Cada hipótesis se escribe antes de medir: qué predice, con qué se compara, qu
 
 Cero incidentes no prueban que el riesgo sea cero. Tras 200 sesiones sin incidentes, el riesgo por sesión todavía puede llegar a 1,5 %, y tras 500, a 0,6 % (límite superior de confianza de 95 %). Para bajarlo a 0,1 % hacen falta unas 3.000 sesiones sin incidentes. Por eso cada sesión se registra, y ese límite se publica junto con el número de sesiones.
 
-Una estimación de escritorio para H-SAFE fija su escala esperada. Diez minutos de nebulización a 0,8 mL/min, un caudal supuesto que el banco mide, del agua más contaminada medida (18,8 mg/L de manganeso) aerosolizan unos 150 µg de manganeso. Si todo permaneciera en el aire en una pieza cerrada de 30 m³, la concentración sería de unos 5 µg/m³. Es la cuarta parte del límite laboral para manganeso respirable en una jornada de 8 horas, 20 µg/m³ ([OSHA, valor ACGIH](https://www.osha.gov/chemicaldata/501)). Los valores guía residenciales de largo plazo son más bajos que los límites laborales, por lo que las reglas exigen una ventana abierta. Los sólidos disueltos llegarían a unos 133 µg/m³ con 500 mg/L de sales totales. Un cigarrillo en una pieza cerrada promedió unos 1.050 µg/m³ de PM2,5 ([estudio de tabaquismo residencial, Journal of Occupational Medicine and Toxicology 2012](https://occup-med.biomedcentral.com/track/pdf/10.1186/1745-6673-7-14)). La salida del nebulizador, la duración de la sesión y el tamaño de la pieza son supuestos; H-SAFE los reemplaza con mediciones.
+Una estimación de escritorio para H-SAFE fija su escala esperada. Diez minutos de nebulización a 0,8 mL/min, un caudal supuesto que el banco mide, del agua más contaminada medida (18,8 mg/L de manganeso) aerosolizan unos 150 µg de manganeso. Si todo permaneciera en el aire en una pieza cerrada de 30 m³, la concentración sería de unos 5 µg/m³. Es la cuarta parte del límite laboral para manganeso respirable en una jornada de 8 horas, 20 µg/m³ ([OSHA, valor ACGIH](https://www.osha.gov/chemicaldata/501)). Los valores guía residenciales de largo plazo son más bajos que los límites laborales, por lo que las reglas exigen una ventana abierta. Los sólidos disueltos llegarían a unos 133 µg/m³ con 500 mg/L de sales totales. Un cigarrillo en una pieza cerrada promedió unos 1.050 µg/m³ de PM2,5 ([estudio de tabaquismo residencial, Journal of Occupational Medicine and Toxicology 2012](https://occup-med.biomedcentral.com/track/pdf/10.1186/1745-6673-7-14)). La salida del nebulizador, la duración de la sesión y el tamaño de la pieza son supuestos; H-SAFE los reemplaza con mediciones. Antes de habilitar la llama en casa, el manganeso en el aire medido en H-SAFE se compara también con valores de referencia por inhalación para población general, y especialistas en higiene industrial revisan esa comparación.
+
+**Regla para rotular una celda.** Una celda del mapa pasa a «fuera del rango típico» cuando al menos k de n lecturas independientes, de al menos dos voluntarios no relacionados y de al menos dos puntos de venta o de recolección, quedan fuera del rango típico. Los valores de k y n no se fijan todavía, porque dependen de cosas que solo se conocen midiendo: la sensibilidad y la especificidad de cada nivel, que dan las pruebas de banco, y cuánto se parecen entre sí las lecturas de una misma celda (ρ), que se estima en el piloto. Con esas mediciones, quienes colaboran deciden en conjunto qué probabilidad de un rótulo falso (α) y de no detectar una celda con niveles altos (β) aceptan, toman k y n de la [tabla de tamaño de muestra](modelo/celda_tamano_muestra.csv) y los registran aquí con fecha, antes de leer los datos de la reacción. Mientras no estén registrados, ninguna celda lleva rótulo y el mapa muestra cada lectura con su error.
+
+Como referencia, el [modelo de tamaño de muestra](modelo/modelo_tamano_muestra_celda.ipynb), con los umbrales borrador de H-MN y H-CU, α = 0,05 para toda la reacción, β = 0,20 y diez celdas, pide 6 lecturas por celda con especificidad 0,9 y 11 con la especificidad 0,8 del nivel casa a 0,2 mg/L si ρ = 0,1, y no encuentra regla con hasta 60 lecturas si ρ = 0,3. Con esas cifras, un simulacro de 100 muestras basta para rotular diez celdas con lecturas de centro, pero no con lecturas caseras a 0,2 mg/L. Antes de rotular, la regla se recalcula con los valores que midan el banco y el piloto.
 
 ## Reglas de seguridad, ética y publicación
 
 - **Reglas de la llama casera.** Rigen recién cuando H-SAFE pasa su etapa en los centros; antes de eso, la llama se usa solo en los centros. Solo adultos, tras una capacitación breve. Sin niños en la pieza. Una llama pequeña de butano sobre una bandeja incombustible, nunca sin supervisión, apagada entre muestras. Ventana abierta, protección ocular puesta, una manta ignífuga o un extintor al alcance, y ninguna sesión tras beber alcohol o con somnolencia. Solo muestras de agua.
-- **Referencia de seguridad casera.** La llama casera no debe implicar más riesgo que fumar en interiores, y debería acercarse al riesgo de cocinar en una cocina a gas. Se elige fumar en interiores porque los hogares ya lo aceptan: los materiales de fumar son la principal causa de muertes por incendios domésticos en las estadísticas de incendios de Estados Unidos ([NFPA](https://www.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/nfpa_home_fires_started_by_smoking.pdf)). Es un límite superior, no una meta, porque el humo ajeno es en sí un daño. La hipótesis H-SAFE pone a prueba la referencia. Es una referencia para medir el aire, no un mensaje: los llamados y las publicaciones de Ceniza no la usan.
+- **Referencia de seguridad casera.** El límite superior para el aire es un cigarrillo fumado en la misma pieza, y la meta es acercarse al riesgo de cocinar en una cocina a gas. El riesgo de incendio no se compara con el tabaco: se mide contando incidentes. Es una referencia para medir, no un mensaje: los llamados y las publicaciones hechos con este protocolo no la usan.
 - **Sin ácidos, solventes ni metanol en casa.** La calcinación, la separación, la conversión del boro y todo el trabajo con ácidos ocurren en los centros, con protección ocular, guantes y ventilación.
 - **Dos peligros de los centros tienen reglas propias.** El metanol arde con una llama casi invisible, por lo que la conversión del boro se hace solo en un centro ventilado y con una manta ignífuga a mano. La arsina es un gas letal, por lo que el arsénico se mide solo con kits comerciales sellados usados según sus instrucciones. Nadie improvisa esa reacción.
 - **Palabras de tamizaje, no veredictos.** Los resultados se publican como «dentro del rango típico», «fuera del rango típico» o «confirmado por laboratorio». Las palabras «seguro» y «contaminado» no se usan para resultados de tamizaje.
 - **Sin nombres.** Ningún productor, puesto de feria, tienda u hogar se nombra ni es ubicable. El mapa público usa celdas de 1 km o más y muestra una celda solo cuando contiene tres o más muestras. Una falsa alarma puede arruinar a un productor pequeño, y un falso «todo bien» puede dañar a quienes comen el alimento. Cada donante recibe en privado su propio resultado.
 - **Datos personales mínimos.** Una muestra necesita un código, una ubicación gruesa, una fecha y una foto. No se recogen nombres reales.
-- **Las muestras se compran o se donan.** Nadie muestrea un campo o un pozo sin el consentimiento de su dueño.
+- **Solo fuentes públicas.** Las verduras se compran en puntos de venta abiertos al público y el agua se toma de cauces, canales o llaves de acceso público. Se registra el punto de venta o de recolección, en celdas de 1 km o más. Nadie entra a un predio ni toma una muestra que no esté a la venta o a disposición del público.
+- **Fuentes privadas, solo con consentimiento.** Las verduras de una huerta o un predio propio y el agua de un pozo privado se aceptan solo con la autorización escrita de su dueño. El dueño recibe su resultado en privado, y en el mapa esas muestras aparecen solo agregadas, en celdas que no permitan identificar el predio ni el pozo.
+- **Imágenes limpias.** Antes de publicar una foto o un video se eliminan sus metadatos, incluida la ubicación GPS, y se recorta a la muestra, el código, la tira o la llama. No se publican rostros, voces, interiores reconocibles ni patentes. La ubicación pública de cada muestra es la de su celda del mapa.
 - **Sin consejos de salud individuales.** Las lecturas describen alimentos y agua, no personas.
 
 ## Fases, necesidades y decisiones abiertas
@@ -494,6 +502,8 @@ Una estimación de escritorio para H-SAFE fija su escala esperada. Diez minutos 
 El Mapocho bajo es la cuenca piloto. Va desde la confluencia con el San Francisco, atraviesa Santiago hasta Padre Hurtado, Peñaflor, Talagante y El Monte, donde se une al Maipo. Sus regantes están organizados, entre otras, en la Junta de Vigilancia de la tercera sección del Mapocho y en la asociación de canalistas de Mallarauco ([registro de la SMA](https://snifa.sma.gob.cl/General/Descargar/20612091330)). El trazador es el manganeso, con cobre, pH y sulfato como las otras firmas de una descarga minera ácida. El agua de referencia viene de afluentes sin la descarga, y los pozos privados de Camino a Farellones se muestrean a solicitud de sus dueños.
 
 El valle del Aconcagua entre Catemu y Llay Llay es la segunda cuenca. Un trabajo publicado halló cobre a 9,0 veces y arsénico a 2,2 veces el fondo en suelo a 2,5 km de la fundición de Chagres, con una parcela de comparación limpia a 25 km ([Agronomy 2022, 12, 221](https://www.mdpi.com/2073-4395/12/1/221/htm)). El cobre, el arsénico y el antimonio están correlacionados en los suelos del valle de Catemu ([De Gregori et al. 2003](https://pubs.rsc.org/en/content/articlelanding/2003/em/b211469k)), que es la condición que necesita la hipótesis H-PROXY.
+
+**Quién aplica el protocolo.** Ceniza es una propuesta abierta, no una organización. Quien convoque un llamado, reciba datos de voluntarios u organice una sesión con llama o en un centro lo hace por su cuenta y responde por esa actividad, sus permisos, sus seguros y los datos que reciba. Antes de un simulacro con voluntarios, quien lo organice publica los documentos de consentimiento y privacidad que usará.
 
 **Decisiones abiertas antes del piloto**
 
@@ -519,18 +529,19 @@ Cada crítica es un aporte, también si concluye que el método no funciona: amb
 
 ## Anexo: llamado y tarjeta de protocolo en español de Chile
 
-Ambos textos son plantillas para el nivel casa. Los campos entre corchetes se completan en cada reacción.
+Ambos textos son plantillas para el nivel casa. Quien publique un llamado lo firma con su nombre o el de su organización y un contacto, y responde por esa reacción y por los datos que reciba. Ceniza es la propuesta: no convoca ni recibe muestras por sí misma. Los campos entre corchetes se completan en cada reacción.
 
 **Publicación del llamado**
 
 ```markdown
-**LLAMADO CENIZA · [zona] · [fecha]**
+**LLAMADO · Protocolo Ceniza · [zona] · [fecha]**
+Convoca: [nombre de la persona u organización] · [contacto]
 
 ¿Riegas, cultivas o compras verduras regadas con agua del [río o canal] en [zona]? ¿Tienes pozo? Necesitamos 100 muestras de agua y de lechuga, acelga o espinaca en 72 horas para medir metales de forma independiente y con datos abiertos.
 
-1. Pide tu código en [enlace].
+1. Pide tu código en [enlace del formulario de quien convoca].
 2. Guarda 400 g de la verdura sin lavar (una lechuga entera o un atado grande) en una bolsa limpia, o 1,5 L de agua como indica la tarjeta de protocolo.
-3. Sácale una foto con el código a la vista y anota dónde y cuándo la compraste o cosechaste.
+3. Sácale una foto con el código a la vista y anota dónde y cuándo la compraste o cosechaste. Si es de tu huerta, tu predio o tu pozo, firma la autorización en [enlace].
 4. Déjala en el punto de acopio más cercano: [lista].
 
 No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni predios. Los datos y las fotos quedan abiertos en [enlace].
@@ -558,7 +569,7 @@ No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni 
 - Mide el cobre con una tira de piscina: mójala, espera lo que indica el envase y fotografíala junto a la carta de colores dentro de una caja de zapatos forrada en blanco, con el flash del teléfono como única luz. Saca dos fotos seguidas.
 - Entrega el resto de la botella dentro de 48 horas.
 
-**Lectura de manganeso con llama (solo adultos con la capacitación Ceniza, y solo cuando el equipo avise que la lectura en casa está habilitada)**
+**Lectura de manganeso con llama (solo adultos capacitados según este protocolo, y solo cuando quien convoca publique que la lectura en casa está habilitada según H-SAFE)**
 
 - Solo agua. Nunca verduras, cenizas ni químicos.
 - Sin niños en la pieza. Ventana abierta. Lentes de seguridad puestos.
@@ -567,7 +578,7 @@ No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni 
 - Cuela el agua con un filtro de café antes de ponerla en el nebulizador.
 - Primero el blanco (agua de referencia), después los patrones y al final las muestras. Graba cada lectura con el teléfono en modo fijo.
 - No lo hagas si tomaste alcohol o si tienes sueño.
-- Si algo se quema o alguien se lastima, avisa al equipo el mismo día, aunque haya sido menor.
+- Si algo se quema o alguien se lastima, avisa el mismo día a quien convoca ([contacto]), aunque haya sido menor.
 
 **Nunca**
 
@@ -620,13 +631,14 @@ Es una propuesta de campos, no un sistema. Los registros reales se llevarían en
 
 **Los Bronces y el Mapocho, 2025–2026**
 
-- El Desconcierto (10 dic 2026). [Contaminación del Mapocho con metales en 2025 quedó sin investigar](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777).
-- El Sol (dic 2026). [Chile refuerza los controles a una minera por la contaminación de un río que abastece a Santiago](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/).
-- Emol (14 dic 2026). [Gerente de Los Bronces vincula contaminación del Mapocho a evento «sin precedente»](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html).
-- T13 (15 dic 2026). [Informe del Gobierno de Santiago dice que el agua del río Mapocho no era apta para riego](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026).
-- The Clinic (8 dic 2026). [SMA asegura que Los Bronces detuvo su descarga al río Mapocho](https://www.theclinic.cl/2026/12/08/superintendencia-del-medio-ambiente-asegura-que-los-bronces-detuvo-su-descarga-de-aguas-contaminadas-al-rio-mapocho/).
-- The Clinic (11 dic 2026). [Vecinos denuncian a Anglo American ante la SMA](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces).
-- G5 Noticias (12 dic 2026). [Vecinos de la cuenca denuncian a Anglo American ante la SMA](https://g5noticias.cl/2026/12/12/contaminacion-del-rio-mapocho-vecinos-de-la-cuenca-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces/).
+- El Desconcierto (10 dic 2026). [Contaminación del Mapocho con metales en 2025 quedó sin investigar: Informe de DGA apuntaba a Los Bronces](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777).
+- El Sol (8 dic 2026). [Chile refuerza los controles a una minera tras la contaminación de un río clave](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/).
+- Emol (14 dic 2026). [Gerente de Los Bronces vincula contaminación del Mapocho a evento «sin precedente en los 46 años de operación»](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html).
+- T13 (15 dic 2026). [Informe del Gobierno de Santiago dice que el agua del Río Mapocho no era apta para riego: «manganeso alcanzó casi 94 veces el límite»](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026).
+- Instituto Nacional de Normalización. NCh 1333.Of78, modificada en 1987, *Requisitos de calidad del agua para diferentes usos*, tabla 1, concentraciones máximas en agua para riego; declarada norma oficial por el Decreto N° 867 de 1978 del Ministerio de Obras Públicas ([copia publicada por CIPER](https://ciperchile.cl/pdfs/11-2013/norovirus/NCh1333-1978_Mod-1987.pdf)).
+- The Clinic (8 dic 2026). [Superintendencia del Medio Ambiente asegura que Los Bronces detuvo su descarga de aguas contaminadas al río Mapocho](https://www.theclinic.cl/2026/12/08/superintendencia-del-medio-ambiente-asegura-que-los-bronces-detuvo-su-descarga-de-aguas-contaminadas-al-rio-mapocho/).
+- The Clinic (11 dic 2026). [Contaminación del río Mapocho: vecinos denuncian a Anglo American ante la SMA y solicitan suspender instalaciones de Los Bronces](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces).
+- G5 Noticias (12 dic 2026). [Contaminación del río Mapocho: vecinos de la cuenca denuncian a Anglo American ante la SMA y solicitan suspender instalaciones de Los Bronces](https://g5noticias.cl/2026/12/12/contaminacion-del-rio-mapocho-vecinos-de-la-cuenca-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces/).
 - SMA. [Registro que nombra a la Junta de Vigilancia de la tercera sección del Mapocho y a la asociación de canalistas de Mallarauco](https://snifa.sma.gob.cl/General/Descargar/20612091330).
 - Escuela de Salud Pública, Universidad de Chile (16 dic 2026). [Contaminación en el río Mapocho: alertan graves riesgos para la salud infantil y la seguridad alimentaria tras derrames mineros](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales).
 
@@ -639,25 +651,25 @@ Es una propuesta de campos, no un sistema. Los registros reales se llevarían en
 
 **Ethos, derecho, medios y aliados**
 
-- El Ciudadano (dic 2026). [Manganeso en el Mapocho: científicos advierten que no hay datos públicos](https://www.elciudadano.com/?p=1185484).
+- El Ciudadano (9 dic 2026). [Manganeso en el Mapocho: científicos advierten que no hay datos públicos sobre cuánto pudo llegar a los hogares](https://www.elciudadano.com/?p=1185484).
 - SMA. [Preguntas frecuentes sobre Entidades Técnicas de Fiscalización Ambiental (ETFA)](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf).
 - Ministerio del Medio Ambiente. [Escazú nos reúne, Chile participa](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf).
 - Smith AH, Marshall G, Roh T, Ferreccio C, Liaw J, Steinmaus C (2018). [Lung, bladder, and kidney cancer mortality 40 years after arsenic exposure reduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241). Journal of the National Cancer Institute.
 - Bouchard MF y otros (2011). [Intellectual impairment in school-age children exposed to manganese from drinking water](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493). Environmental Health Perspectives 119(1), 138–143.
 - [Review of manganese neurotoxicity and manganism](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768), PubMed Central PMC4613768.
 - Ministerio del Medio Ambiente. [Informe de calidad 2015, NSCA cuenca del río Maipo](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf).
-- El Desconcierto (11 dic 2026). [Crítica a la poca cobertura en televisión de la contaminación del Mapocho](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836).
-- CLAPES UC (17 dic 2026). [Entrevista a su coordinador de salud sobre riesgos de la contaminación en el río Mapocho](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho). Radio Universidad de Chile.
-- El Desconcierto (15 dic 2026). [Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
-- Ley 19.300, art. 54, [texto publicado por el Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 según lo aplicó el Tercer Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
+- El Desconcierto (11 dic 2026). Nota sobre la crítica a la poca cobertura en televisión de la contaminación del Mapocho ([enlace](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836)).
+- CLAPES UC (17 dic 2026). Entrevista a su coordinador de salud sobre riesgos de la contaminación en el río Mapocho ([enlace](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho)). Radio Universidad de Chile.
+- El Desconcierto (15 dic 2026). [Contaminación del río Mapocho: Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
+- Ley 19.300, [texto en BCN](https://www.bcn.cl/leychile/navegar?idNorma=30667); art. 54, [texto publicado por el Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 según lo aplicó el Tercer Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
 - Harvard Law Review (2010). [Note on Donovan v. Philip Morris and medical monitoring, citing Ayers v. Township of Jackson](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf).
 - US Code, [42 U.S.C. §9658](https://law.justia.com/codes/us/2010/title42/chap103/subchapiii/sec9658/); Solicitor General de EE. UU., [escrito en Westinghouse v. Freier](https://www.justice.gov/osg/brief/westinghouse-v-freier-petition).
 - Corte Suprema del Reino Unido (2011). [Resumen de prensa que cita Fairchild v Glenhaven](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary); portal jurídico del PNUMA, [Corby Group Litigation v Corby District Council](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council); CMS, [Limitation Act 1980 and date of knowledge](https://cms.law/en/gbr/legal-updates/industrial-disease-claims-limitation-and-claimant-s-date-of-knowledge).
-- Código Sanitario, art. 111 E. [Texto](https://iura.cl/csan/111-e).
+- Código Sanitario, art. 111 E. [Texto en BCN](https://www.bcn.cl/leychile/navegar?idNorma=5595); [iura.cl](https://iura.cl/csan/111-e).
 - El Mercurio de Valparaíso (29 may 2019). [Suprema acusa omisión del Estado en caso de intoxicaciones y exige medidas](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2).
-- El Mostrador (18 oct 2023). [Ley 21.595 y los delitos contra el medio ambiente](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/).
-- Emol (1 dic 2026). [Encuesta CEP: universidades, las instituciones con más confianza](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html).
-- Emol (27 jul 2017). [Informe del Colegio Médico sobre el relleno sanitario en Til Til](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html).
+- El Mostrador (18 oct 2023). [Chile es el primer país en convertir el ecocidio en ley](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/). Texto de la [Ley 21.595 en BCN](https://www.bcn.cl/leychile/navegar?idLey=21595) y del [Código Penal, art. 305, en BCN](https://www.bcn.cl/leychile/navegar?idNorma=1984).
+- Emol (1 dic 2026). [Universidades son las instituciones con más confianza y alcalde Vodanovic el personaje mejor evaluado](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html).
+- Emol (27 jul 2017). Nota sobre el informe del Colegio Médico acerca del relleno sanitario en Til Til ([enlace](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)).
 - La Tercera. [Manganeso: alcaldes evalúan acciones legales](https://www.latercera.com/etiqueta/manganeso/).
 
 El balance de masa y los factores de excitación se calcularon para esta propuesta a partir de los insumos citados. Los supuestos son 95 % de agua en la lechuga, 5 mL de lixiviado, una reacción de tira de 50 mL y una llama a 2.200 K. La estimación de escritorio de H-SAFE supone una salida del nebulizador de 0,8 mL/min, una sesión de 10 minutos y una pieza cerrada de 30 m³.
@@ -696,11 +708,11 @@ Three design choices define it:
 | Arsenic | Sealed commercial strip kit read by phone at hubs, plus copper, lithium and boron as proxies | The proxy model is hypothesis H-PROXY |
 | Lead, cadmium, mercury | Laboratory confirmation | No visible-flame route yet. A citizen-grade route is an open sub-problem |
 
-Each hypothesis is written down before measuring, with what would refute it and what we would do then. The decisions open before the pilot are under Phases, needs and open decisions.
+Each hypothesis is written down before measuring, with what would refute it and what would be done then. The decisions open before the pilot are under Phases, needs and open decisions.
 
 ## Why now: the Los Bronces discharges into the Mapocho
 
-Santiago’s own river is carrying mining discharge now. Manganese was measured at up to 94 times the irrigation limit on 4 December 2026, and the irrigated land downstream has no public measurement of its crops. A contamination signal on the same river in June 2025 went without investigation.
+Between late November and early December 2026, according to the sources in the table, Santiago’s own river received mining discharge. Ceniza does not report the river’s status in real time. What matters for food is that untreated river water was used for irrigation: the metals it carried may have built up in crops, and that build-up has no public measurement. Manganese was measured at up to 94 times the irrigation limit of the Chilean standard NCh 1333 on 4 December 2026. According to El Desconcierto, a contamination signal on the same river in June 2025 did not lead the SMA to open a procedure.
 
 | Date | Event |
 | --- | --- |
@@ -723,7 +735,7 @@ The 72-hour reaction window for this event has passed. A second window is open: 
 
 The network takes no measurement on trust, its own included. Official data, company self-monitoring and Ceniza readings are all treated as claims to be checked against raw evidence and independent replication.
 
-- **Raw evidence is public.** Every reading links to its unprocessed flame video, its sample photo and the controls of its batch.
+- **Raw evidence is public.** Every reading links to its unprocessed flame video, its sample photo and the controls of its batch, stripped of metadata and location data.
 - **Accuracy is measured, not asserted.** Blind controls and certified reference material run in every hub batch. A random subsample goes to two laboratories in different countries.
 - **Analysis is fixed in advance.** Hypotheses, thresholds and code are published before data are read.
 - **Official datasets are plotted beside the network’s data as one more source.** Agreement and disagreement are both published; neither side settles a discrepancy by authority.
@@ -746,12 +758,12 @@ Ceniza exists so that anyone can know, within days, what is in the water and foo
 
 **Ethos**
 
-1. **Right to know.** Data about what people drink and eat belongs to them. Three scientists writing about the Mapocho asked for a right-to-know protocol ("Protocolo del Derecho a Saber") for any chemical emergency, with public data within 24 hours ([El Ciudadano](https://www.elciudadano.com/?p=1185484)). Ceniza applies that rule to itself: raw readings within 24 hours, labelled by tier, and interpreted results after quality control.
+1. **Right to know.** Data about what people drink and eat belongs to them. Three scientists writing about the Mapocho asked for a right-to-know protocol ("Protocolo del Derecho a Saber") for any chemical emergency, with public data within 24 hours ([El Ciudadano](https://www.elciudadano.com/?p=1185484)). Ceniza applies that rule to itself: raw readings within 24 hours, each with its tier and its error interval. A map cell turns to “outside the typical range” once it holds the number of concordant independent samples, from unrelated volunteers, set by the pre-registration; until then it shows the readings with their error and no label. Laboratory confirmation is added when it arrives.
 2. **Verify, don’t trust.** The rule applies to companies, agencies and the network itself, through blind controls, split samples and public raw evidence.
 3. **Attack every hypothesis.** Each claim has a test that could fail. A clean map is a result and is published with the same prominence as an alarm.
 4. **Same rules for everyone.** Every company, agency, municipality and party is treated the same way. Ceniza endorses no candidate and no party, and gives the same data at the same hour to all of them.
 5. **Do no harm.** No names of growers, stalls or households. Screening words, not verdicts. Corrections are as loud as the original.
-6. **Participants are co-authors.** Volunteers get their own result first and privately, are credited in every dataset, and can withdraw their samples.
+6. **Participants are co-authors.** Volunteers get their own result first and privately, are credited in every dataset under the name or pseudonym they choose, or by their code only if they prefer, and can withdraw their samples.
 7. **Independence before money.** Funding rules sit under Allies and conflicts of interest.
 8. **Open by default.** Data, code and the measurement method are open.
 9. **Exposure is the event.** Harm from neurotoxicants and carcinogens accumulates before it shows, so Ceniza records exposure as the event that matters and never treats the absence of symptoms as the absence of damage.
@@ -770,7 +782,7 @@ At the concentrations found in the Mapocho, the home tier reads water directly, 
 
 | Item | Reads | Citizen source |
 | --- | --- | --- |
-| Butane flame fed by an ultrasonic or vibrating-mesh nebuliser, filmed by phone through a filter centred near 403 nm, or a wide one of 5 to 10 nm | Manganese at 403 nm | Hardware and beauty shops; filter online. Example of a portable rechargeable vibrating-mesh nebuliser, not yet tested with the flame: [Yuwell M111, Medicaltec](https://www.medicaltec.cl/product/nebulizador-portatil-recargable-m111-yuwell), CLP 20,900 on 17 Dec 2026 |
+| Butane flame fed by an ultrasonic or vibrating-mesh nebuliser, filmed by phone through a filter centred near 403 nm, or a wide one of 5 to 10 nm | Manganese at 403 nm | Hardware and beauty shops; filter online. Example of the category: a rechargeable portable vibrating-mesh nebuliser, not yet tested with the flame. Ceniza has no commercial relationship with manufacturers or shops. |
 | Swimming-pool copper strip, photographed beside a colour card inside a box with fixed light | Copper, 0 to 0.5 mg/L in steps | Pool shops. Strips read copper from 0 to 0.5 mg/L in four colour steps ([Water TechniX](https://mrpoolman.com.au/pages/pool-water-copper-and-metal-testing)) |
 | Conductivity pen | Total dissolved salts | Hardware and aquarium shops |
 | pH strip | Acidity of the discharge | Pharmacies and pool shops |
@@ -883,7 +895,7 @@ Blind controls enter at the hub and laboratory tiers. The map labels every readi
 | Tier | Who | Does | Does not |
 | --- | --- | --- | --- |
 | Home | Adults with a phone | Collects and labels samples; reads pH, conductivity, copper by pool strip and, after training, manganese in a small flame under the home flame rules | Use acids, solvents or methanol; ash food; work with children in the room |
-| Hub | Trained volunteers at schools, university groups and makerspaces | Ashes food, splits samples, reads the full flame panel and the arsenic strip on a standard rig; runs the batch controls | See where a sample came from; publish results |
+| Hub | Trained adult volunteers at schools, university groups and makerspaces. Students under 18 may watch an open session, but do not ash samples, handle acids, methanol or arsenic kits, or operate the flame. | Ashes food, splits samples, reads the full flame panel and the arsenic strip on a standard rig; runs the batch controls | See where a sample came from; publish results |
 | Laboratory | Two independent accredited laboratories, at least one outside Chile, with university laboratories as candidates | ICP-MS on a random subsample and on every flagged sample | Know which samples are flagged or duplicated |
 
 **Stages and targets**
@@ -891,7 +903,7 @@ Blind controls enter at the hub and laboratory tiers. The map labels every readi
 The times are design targets, tested by hypothesis H-SPEED.
 
 - **Standby.** Hubs run controls monthly. Routine sampling builds the reference ranges, because a reaction is only as good as the baseline it is compared with.
-- **Trigger.** An incident report (a spill, a smelter upset, a flood) or a cluster of independent citizen reports. Two of three coordinators must agree, and the reason is published.
+- **Trigger.** An incident report (a spill, a smelter upset, a flood) or a cluster of independent citizen reports. Whoever organises the reaction activates it only if at least two of three people coordinating it agree, and publishes the reason together with their own name or that of their organisation.
 - **Call, within 6 hours.** One post per platform with the area, the crops or water sources wanted, the number of samples per map cell and the collection points. The same pinned protocol card every time.
 - **Collection, within 72 hours.** Each sample gets a code from a web form. The code, not a name, follows it.
 - **First map, at 72 hours.** Sample coverage, plus pH and conductivity of water.
@@ -901,7 +913,7 @@ The times are design targets, tested by hypothesis H-SPEED.
 
 **Social media rules**
 
-- One account per platform under the same handle. The map and data live on an open web page, not on the platforms.
+- Whoever shares a reaction does so from their own accounts. The map and data live on an open web page, not on the platforms.
 - No post carries a result that is not on the map with its raw evidence.
 - Messaging groups coordinate hubs and collection points only.
 - Corrections are posted with the same prominence as the original.
@@ -915,9 +927,9 @@ Each way the result could be wrong or bent has a control that an outsider can ch
 | A reader drifts or is badly built | Every hub batch holds a blank, a spiked control and certified reference leaf. A batch outside tolerance is rejected whole | The control values of each batch |
 | A volunteer mislabels or invents a sample | Coded samples, a photo with the code at collection, and duplicate sampling of each map cell by unrelated volunteers | Photos, and duplicate agreement per cell |
 | A hub favours an outcome | Hubs see codes only. A share of each batch is blind duplicates and blind reference leaf | Blind-duplicate agreement per hub |
-| Coordinators steer the analysis | Hypotheses, thresholds and code are published before data are read | The dated pre-registration and the code |
+| Those coordinating a reaction steer the analysis | Hypotheses, thresholds and code are published before data are read | The dated pre-registration and the code |
 | A laboratory errs or is leaned on | Split samples go to two laboratories in different countries, with blind duplicates and reference leaf among them | Agreement between the laboratories |
-| Data are altered afterwards | Append-only public log with a cryptographic hash of every file | The hashes |
+| Data are altered afterwards | Append-only public log with a cryptographic hash of every file. The log holds hashes, not images or locations; if a participant withdraws a sample, its files are deleted and its hash is marked as withdrawn | The hashes |
 | A funder shapes the work | The funding rules under Allies and conflicts of interest. The full funding list is public | The list |
 | Official data disagree | Both are plotted side by side, and the discrepancy is flagged for independent re-sampling | Both datasets |
 
@@ -952,14 +964,14 @@ Access to environmental information is backed by Chilean law, through Ley 20.285
 **Evidence standard and chain of custody**
 
 - Two classes of sample. Screening samples are collected by any volunteer, feed the map and are not used as evidence. Evidentiary samples are collected by a trained hub member with a witness, and the chain-of-custody form is filled in on the spot at the moment of collection, not afterwards: code, time, coordinates, photo of the site, seal number and both signatures. Each handover up to the laboratory is signed and photographed.
-- Before the pilot, a lawyer with experience before the environmental courts reviews the form. If they conclude those samples would not be admitted, evidentiary samples are taken only through ETFA laboratories.
-- Each evidentiary sample split three ways: Ceniza’s laboratory, an ETFA-authorised or ISO 17025 laboratory, and a sealed counterpart offered to the company.
+- Before the pilot, a lawyer with experience before the environmental courts reviews the form. If they conclude those samples would not be admitted or would carry little evidential weight, evidentiary samples are taken only through ETFA laboratories.
+- Each evidentiary sample split three ways: a network laboratory, an ETFA-authorised or ISO 17025 laboratory, and a sealed counterpart offered to the company. If a prosecutor or court requests a sample, it is handed over with its chain-of-custody record, and from then on custody is theirs.
 - Methods, raw readings and code fixed and dated before analysis.
-- A dated sample archive kept for at least 40 years, the longest latency documented in Chile for a water contaminant: acidified water splits, dried leaf and sediment, each with its chain-of-custody record. The archive is the record of exposure: it documents who was exposed to what, and when, before any disease appears, and links later diagnoses back to this event and its baseline.
+- A dated sample archive kept for at least 40 years, the longest latency documented in Chile for a water contaminant: acidified water splits, dried leaf and sediment, each with its chain-of-custody record. The archive is the record of exposure: it documents what was in the water, food and sediment of each area, and when, before any disease appears. It allows later studies, with their own ethics review and the consent of the people involved, to compare diagnoses with this event and its baseline.
 
 **Why record exposure**
 
-Neurotoxic and carcinogenic damage accumulates silently. For neurotoxicants it often becomes clinically evident only after it is irreversible, and for carcinogens decades later. On this same event, Muñoz Quezada of the University of Chile’s School of Public Health argues «no debemos esperar a que aparezcan enfermedades» (we must not wait for diseases to appear) before acting ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). In Quebec, manganese at levels common in groundwater was associated with intellectual impairment in school-age children ([Bouchard and others, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). In manganism, neurological symptoms may worsen years after exposure stops ([review, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). In Antofagasta, lung, bladder and kidney cancer mortality was still raised 40 years after arsenic exposure fell ([Smith and others, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)).
+Neurotoxic and carcinogenic damage accumulates silently. For neurotoxicants it often becomes clinically evident only after it is irreversible, and for carcinogens decades later. On this same event, Muñoz Quezada of the University of Chile’s School of Public Health holds that «esta incertidumbre no justifica postergar las medidas de prevención» (this uncertainty does not justify postponing preventive measures) ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). In Quebec, manganese at levels common in groundwater was associated with intellectual impairment in school-age children ([Bouchard and others, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). In manganism, neurological symptoms may worsen years after exposure stops ([review, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). In Antofagasta, lung, bladder and kidney cancer mortality was still raised 40 years after arsenic exposure fell ([Smith and others, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)).
 
 The sample archive therefore records exposure when it happens, not when disease appears. It serves public health, research and any institution that later needs to study its effects.
 
@@ -973,9 +985,9 @@ This part describes, for its public interest, the legal routes that exist in Chi
 | --- | --- | --- | --- |
 | Complaint to the environmental regulator (SMA) | Inspection, urgent measures and sanctions | Anyone | Screening maps and laboratory confirmations. For compliance monitoring, operators must hire an SMA-authorised technical entity (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)), so evidentiary samples are split with an ETFA laboratory |
 | Access to public information (Ley 20.285) and the Escazú Agreement | Release of official monitoring data, company reports and inspection records | Anyone. Chile has been party to the Escazú Agreement, on access to environmental information, participation and justice, since 11 September 2022 ([Ministry of the Environment](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)) | Official data that can be compared with the network’s |
-| Action for repair of environmental damage before the Environmental Court (Ley 20.600) | Court order to repair the damage materially | People and organisations that suffered the damage, municipalities for events in their communes, and the State through its Defence Council (CDE) (Ley 19.300, art. 54, [text published by the CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). The same article lets any person ask the municipality to bring the action. The five-year limit in art. 63 runs from the evident manifestation of the damage, not from the discharge, as an Environmental Court applied it ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). For neurotoxic and carcinogenic damage, evident manifestation usually comes after the damage is irreversible or decades after exposure, so this route acts late; the public-policy questions below address this point | Expert evidence on extent and duration: water, sediment and crop data with chain of custody |
+| Action for repair of environmental damage (Ley 19.300, arts. 53 and 54), before the Environmental Court (Ley 20.600, art. 17) | Court order to repair the damage materially | People and organisations that suffered the damage, municipalities for events in their communes, and the State through its Defence Council (CDE) (Ley 19.300, art. 54, [BCN](https://www.bcn.cl/leychile/navegar?idNorma=30667); [text published by the CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). The same article lets any person ask the municipality to bring the action. The five-year limit in art. 63 runs from the evident manifestation of the damage ([Ley 19.300, art. 63, BCN](https://www.bcn.cl/leychile/navegar?idNorma=30667)), not from the discharge, as an Environmental Court applied it ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). For neurotoxic and carcinogenic damage, evident manifestation usually comes after the damage is irreversible or decades after exposure, so this route opens only after the damage has occurred; the public-policy questions below address this point | Expert evidence on extent and duration: water, sediment and crop data with chain of custody |
 | Protection action (recurso de protección) | Urgent orders to state bodies and companies | Affected people | In Quintero–Puchuncaví the Supreme Court used this route in 2019 to order the State to act on the intoxication episodes ([El Mercurio de Valparaíso](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2)) |
-| Criminal complaint | Prosecution of environmental crimes | Anyone, to the Public Prosecutor or the police | The Economic Crimes Law (Ley 21.595, 2023) added offences against the environment to the Penal Code and classed water contamination as an economic crime ([El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
+| Criminal complaint | Prosecution of environmental crimes | Anyone, to the Public Prosecutor or the police | The Economic Crimes Law (Ley 21.595, 2023) added articles 305 and following to the Penal Code, which punish, among other conduct, discharging pollutants into inland waters in the cases those articles describe ([Penal Code, art. 305, BCN](https://www.bcn.cl/leychile/navegar?idNorma=1984); [Ley 21.595, BCN](https://www.bcn.cl/leychile/navegar?idLey=21595); [El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
 
 **Public-policy questions these data can inform**
 
@@ -988,7 +1000,7 @@ These questions are open in Chile. Ceniza takes no position on them; its data ca
 5. **Exposure and latent harm.** If neurotoxic and carcinogenic damage becomes evident only once it is irreversible (see *Why record exposure*), should the law count from documented exposure rather than from the onset of symptoms? The debate spans four questions:
    - Should measured exposure above a health-based level, in water, food, soil or a biomarker, give a right to medical monitoring and preventive care paid by the party responsible, without waiting for disease?
    - Should no time limit run against health damage before diagnosis and knowledge of the cause, or be shorter than the documented latency of the pollutant?
-   - Should there be a rebuttable presumption of causation for people on an exposure registry who develop a disease known to follow that pollutant? Chilean law already presumes causation for clinical-research harm once the damage is proven (Código Sanitario, art. 111 E, [text](https://iura.cl/csan/111-e)).
+   - Should there be a rebuttable presumption of causation for people on an exposure registry who develop a disease known to follow that pollutant? Chilean law already presumes causation for clinical-research harm once the damage is proven (Código Sanitario, art. 111 E, [BCN](https://www.bcn.cl/leychile/navegar?idNorma=5595); [iura.cl](https://iura.cl/csan/111-e)).
    - Should an exposure registry and health baseline be created for the affected population after any major release, funded by the party responsible? The Mapocho scientists proposed this for children and pregnant women.
 
 **How other countries have handled it**
@@ -1002,9 +1014,11 @@ The United States and the United Kingdom have changed their law so that people h
 | United Kingdom | Fairchild v Glenhaven (House of Lords, 2002) | For mesothelioma, defendants whose breaches materially increase the risk are jointly and severally liable if the disease develops ([UK Supreme Court summary](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary)) | Causation by material increase in risk where science cannot apportion a single cause |
 | United Kingdom | Corby Group Litigation v Corby District Council (High Court, 2009) | The council was held liable in public nuisance, negligence and breach of statutory duty for birth defects linked to reclamation of a steelworks from 1985 to 1997, more than a decade after the exposures ([UNEP law portal](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council)) | Liability of public bodies that manage contaminated sites, and group litigation for clusters |
 
-The closest legal analogue to the first of those questions is medical monitoring. In Ayers v. Township of Jackson (New Jersey, 1987), residents whose wells were contaminated by a landfill recovered the cost of medical surveillance without a manifest physical injury ([Harvard Law Review note](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). About fifteen US jurisdictions allow such claims for asymptomatic people exposed accidentally; most others that have considered them have refused. Chile’s art. 63 counts from the evident manifestation of damage. Measured against the biology, that start comes too late for neurotoxicants and carcinogens. Ceniza’s sample archive documents exposure when it happens, however that question is settled.
+The closest legal analogue to the first of those questions is medical monitoring. In Ayers v. Township of Jackson (New Jersey, 1987), residents whose wells were contaminated by a landfill recovered the cost of medical surveillance without a manifest physical injury ([Harvard Law Review note](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). About fifteen US jurisdictions allow such claims for asymptomatic people exposed accidentally; most others that have considered them have refused. Chile’s art. 63 counts from the evident manifestation of damage. Measured against the biology, that start comes after neurotoxic or carcinogenic damage has already occurred. Ceniza’s sample archive documents exposure when it happens, however that question is settled.
 
-## Media strategy and tactics
+## Communication recommendations
+
+Ceniza does not communicate on its own behalf. This section gathers recommendations for those who share results obtained with this protocol; each does so on their own account and under their own name.
 
 The media strategy has one job per audience: recruit samplers fast, keep the public calm and informed, and give the full evidence to whoever must act on it. The open map is the source of truth, and every post points back to it.
 
@@ -1042,7 +1056,7 @@ The subject has reached policy research centres. CLAPES UC circulated an intervi
 
 **Rules**
 
-- No place-level alarm before laboratory confirmation. Screening results appear only as tiers on the map.
+- No message flags a place as affected before laboratory confirmation. The map follows its own labelling rules, and messages point to it.
 - No fear content, no individual health advice, no partisan framing, and no politicians as spokespeople.
 - Spokespeople come in threes: a scientist, a physician and a participant, so that no single face carries the network.
 - Posts in Chilean Spanish; English editions for international press and science.
@@ -1057,21 +1071,21 @@ Many groups already want what Ceniza measures. Each gets a role matched to its i
 | Environmental NGOs and resident groups | They have already filed complaints with the SMA and the PDI over the Mapocho event ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Outreach and collection points; they use the public data in their own actions, without speaking for Ceniza | Perceived activism. They take no part in measurement and get no data before anyone else |
 | STEM communicators and influencers | Public demand for explanation, with health interviews already running on manganese | Reach and recruitment, using real readings | Paid content. Sponsorship disclosed; no paid content from conflicted parties |
 | Health professions | The Colegio Médico has an environment department with a record of local exposure reports ([Emol, 2017](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)). Pediatric and nursing societies are natural candidates, given manganese’s effect on child development | Health interpretation, physician spokespeople, a health baseline protocol | Low. No individual clinical advice through Ceniza |
-| Irrigators and organic growers | Irrigators are organised in the Mapocho third-section Junta de Vigilancia and the Mallarauco canal association; certified organic growers sell on purity | Canal access and samples | They want favourable results. Their samples are blind like all others, and they hold no veto over publication |
-| Municipalities | The Lo Barnechea mayor’s office monitors the San Francisco daily, and eastern Santiago mayors are weighing legal action ([La Tercera](https://www.latercera.com/etiqueta/manganeso/)) | Collection points; they use the public data in their own decisions | Partisan use. Every municipality receives the same data at the same hour, whatever its politics |
+| Irrigators and organic growers | Irrigators are organised in the Mapocho third-section Junta de Vigilancia and the Mallarauco canal association; certified organic growers sell on purity | Canal access and samples | They may have a stake in the result. Their samples are blind like all others, and they hold no veto over publication |
+| Municipalities | The Lo Barnechea mayor’s office said on 8 December that it monitors the San Francisco daily ([Emol, 8 Dec 2026](https://www.emol.com/noticias/Nacional/2026/12/08/1219396/sma-barnechea-agua-mapocho-francisco.html)), and on 12 December the municipalities of Vitacura, Las Condes and Lo Barnechea announced that they are weighing joint legal action ([T13, 12 Dec 2026](https://www.t13.cl/noticia/nacional/politica/contaminacion-del-mapocho-vitacura-las-condes-lo-barnechea-evaluan-acciones-leg-12-12-2026)) | Collection points; they use the public data in their own decisions | Partisan use. Every municipality receives the same data at the same hour, whatever its politics |
 | Bottled-water and beverage companies | They have a commercial interest in how tap water is perceived | In-kind support, such as laboratory analyses, at most | **High**, because of that commercial interest. No branding near results, no influence over timing or wording, and money only through the pooled fund below |
-| Food buyers and distributors | Domestic buyers have no residue testing pressure comparable to export markets | Customers for basin-level evidence after the pilot | Medium. Paid services never change what is published |
+| Food buyers and distributors | Domestic buyers have no residue testing pressure comparable to export markets | Access to the same public data as everyone. Any paid service is defined after the pilot, through a legal entity, and never changes what is published or when. | Medium. Paid services never change what is published |
 
 **Funding rules**
 
 - No money from operators whose discharges or emissions Ceniza measures, or from the agencies that regulate them.
-- Other companies give only through a pooled fund, capped at 10% of annual income per donor (a draft value for the coordinators to confirm), with every donor listed publicly.
+- Other companies give only through a pooled fund, capped at 10% of annual income per donor (a draft value to be set by whoever manages the funds), with every donor listed publicly.
 - No donor sees data before it is public, and no donor’s product appears beside a result.
 - Individual donations and public research grants have no cap.
 
 ## Hypotheses and pre-registration
 
-Each hypothesis is written down before measuring: what it predicts, what it is compared with, what is measured, how large an effect and how many samples are needed, which result would refute it and what we do if that happens. Both outcomes are published. The thresholds are drafts; they are fixed at the evaluation session, before any data are read.
+Each hypothesis is written down before measuring: what it predicts, what it is compared with, what is measured, how large an effect and how many samples are needed, which result would refute it and what is done if that happens. Both outcomes are published. The thresholds are drafts; they are fixed at the evaluation session, before any data are read.
 
 **H-CU. Copper by pool strip.** A swimming-pool copper strip read by phone photo classifies copper in water and in diluted leaf-ash leachate.
 
@@ -1132,18 +1146,24 @@ Each hypothesis is written down before measuring: what it predicts, what it is c
 
 Zero incidents do not prove zero risk. After 200 sessions without incidents, the per-session risk can still be as high as 1.5%, and after 500, 0.6% (95% upper confidence limit). Bringing it down to 0.1% takes about 3,000 sessions without incidents. Every session is therefore logged, and that limit is published with the number of sessions.
 
-A desk estimate for H-SAFE sets its expected scale. Ten minutes of nebulising at 0.8 mL/min, an assumed flow that the bench measures, the most contaminated water measured (18.8 mg/L manganese) aerosolises about 150 µg of manganese. If all of it stayed airborne in a closed 30 m³ room, the concentration would be about 5 µg/m³. That is a quarter of the workplace limit for respirable manganese over an 8-hour shift, 20 µg/m³ ([OSHA, ACGIH value](https://www.osha.gov/chemicaldata/501)). Long-term residential guidance values are lower than workplace limits, which is why the rules require an open window. The dissolved solids would reach about 133 µg/m³ at 500 mg/L total salts. One cigarette in a closed room averaged about 1,050 µg/m³ PM2.5 ([residential smoking study, Journal of Occupational Medicine and Toxicology 2012](https://occup-med.biomedcentral.com/track/pdf/10.1186/1745-6673-7-14)). Nebuliser output, session length and room size are assumptions; H-SAFE replaces them with measurements.
+A desk estimate for H-SAFE sets its expected scale. Ten minutes of nebulising at 0.8 mL/min, an assumed flow that the bench measures, the most contaminated water measured (18.8 mg/L manganese) aerosolises about 150 µg of manganese. If all of it stayed airborne in a closed 30 m³ room, the concentration would be about 5 µg/m³. That is a quarter of the workplace limit for respirable manganese over an 8-hour shift, 20 µg/m³ ([OSHA, ACGIH value](https://www.osha.gov/chemicaldata/501)). Long-term residential guidance values are lower than workplace limits, which is why the rules require an open window. The dissolved solids would reach about 133 µg/m³ at 500 mg/L total salts. One cigarette in a closed room averaged about 1,050 µg/m³ PM2.5 ([residential smoking study, Journal of Occupational Medicine and Toxicology 2012](https://occup-med.biomedcentral.com/track/pdf/10.1186/1745-6673-7-14)). Nebuliser output, session length and room size are assumptions; H-SAFE replaces them with measurements. Before the home flame is allowed, the airborne manganese measured in H-SAFE is also compared with general-population inhalation reference values, and industrial hygiene specialists review that comparison.
+
+**Rule for labelling a cell.** A map cell turns to “outside the typical range” when at least k of n independent readings, from at least two unrelated volunteers and at least two points of sale or collection, fall outside the typical range. The values of k and n are not set yet, because they depend on things known only by measuring: each tier’s sensitivity and specificity, from the bench tests, and how alike the readings within one cell are (ρ), estimated in the pilot. With those measurements, the collaborators decide together which probability of a false label (α) and of missing a cell with high levels (β) they accept, take k and n from the [sample-size table](modelo/celda_tamano_muestra.csv) and record them here with a date, before the reaction’s data are read. Until they are recorded, no cell carries a label and the map shows each reading with its error.
+
+For reference, the [sample-size model](modelo/modelo_tamano_muestra_celda.ipynb), with the draft thresholds of H-MN and H-CU, α = 0.05 for the whole reaction, β = 0.20 and ten cells, needs 6 readings per cell at specificity 0.9 and 11 at the home tier’s specificity of 0.8 at 0.2 mg/L if ρ = 0.1, and finds no rule with up to 60 readings if ρ = 0.3. On those figures, a 100-sample drill is enough to label ten cells with hub readings, but not with home readings at 0.2 mg/L. Before any labelling, the rule is recalculated with the values the bench and the pilot measure.
 
 ## Safety, ethics and publication rules
 
 - **Home flame rules.** They apply only once H-SAFE passes its hub stage; before that, the flame is used only at hubs. Adults only, after a short training. No children in the room. One small butane flame on a non-combustible tray, never left unattended, extinguished between samples. Window open, eye protection on, a fire blanket or extinguisher within reach, and no session after drinking alcohol or when drowsy. Water samples only.
-- **Home safety benchmark.** The home flame must carry no more risk than smoking indoors, and should approach the risk of cooking on a gas hob. Smoking indoors is chosen because households already accept it: smoking materials are the leading cause of home fire deaths in United States fire statistics ([NFPA](https://www.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/nfpa_home_fires_started_by_smoking.pdf)). It is an upper bound, not a target, because secondhand smoke is itself a harm. Hypothesis H-SAFE tests the benchmark. It is a reference for measuring air, not a message: Ceniza’s calls and posts do not use it.
+- **Home safety benchmark.** The upper bound for air is one cigarette smoked in the same room, and the target is to approach the risk of cooking on a gas hob. Fire risk is not compared with tobacco: it is measured by counting incidents. It is a reference for measuring, not a message: calls and posts made with this protocol do not use it.
 - **No acids, solvents or methanol at home.** Ashing, splitting, boron conversion and all acid work happen at hubs, with eye protection, gloves and ventilation.
 - **Two hub hazards have their own rules.** Methanol burns with a nearly invisible flame, so the boron conversion is done only in a ventilated hub with a fire blanket at hand. Arsine is a lethal gas, so arsenic is measured only with sealed commercial kits used as their instructions say. Nobody improvises that reaction.
 - **Screening words, not verdicts.** Results are published as “within the typical range”, “outside the typical range” or “confirmed by laboratory”. The words “safe” and “contaminated” are not used for screening results.
 - **No names.** No grower, market stall, shop or household is named or locatable. The public map uses cells of 1 km or larger and shows a cell only when it holds three or more samples. A false alarm can ruin a small grower, and a false all-clear can harm the people who eat the food. Each donor receives their own result privately.
 - **Minimal personal data.** A sample needs a code, a coarse location, a date and a photo. Real names are not collected.
-- **Samples are bought or given.** Nobody samples a field or a well without its owner’s consent.
+- **Public sources only.** Vegetables are bought at points of sale open to the public, and water is taken from rivers, canals or taps with public access. The point of sale or collection is recorded, in cells of 1 km or larger. Nobody enters a farm or takes a sample that is not on sale or publicly available.
+- **Private sources, with consent only.** Vegetables from one’s own garden or farm and water from a private well are accepted only with their owner’s written consent. The owner receives the result privately, and on the map those samples appear only in aggregate, in cells that cannot identify the farm or the well.
+- **Clean images.** Before a photo or video is published, its metadata, GPS location included, are removed and it is cropped to the sample, the code, the strip or the flame. No faces, voices, recognisable interiors or number plates are published. Each sample’s public location is that of its map cell.
 - **No individual health advice.** Readings describe food and water, not people.
 
 ## Phases, needs and open decisions
@@ -1160,6 +1180,8 @@ A desk estimate for H-SAFE sets its expected scale. Ten minutes of nebulising at
 The lower Mapocho is the pilot basin. It runs from the San Francisco confluence through Santiago to Padre Hurtado, Peñaflor, Talagante and El Monte, where it joins the Maipo. Its irrigators are organised, through the Junta de Vigilancia of the Mapocho’s third section and the Mallarauco canal association, among others ([SMA record](https://snifa.sma.gob.cl/General/Descargar/20612091330)). The tracer is manganese, with copper, pH and sulphate as the other signatures of an acid mining discharge. Reference water comes from tributaries without the discharge, and private wells on Camino a Farellones are sampled at their owners’ request.
 
 The Aconcagua valley between Catemu and Llay Llay is the second basin. Published work found copper at 9.0 times and arsenic at 2.2 times background in soil 2.5 km from the Chagres smelter, with a clean comparison plot 25 km away ([Agronomy 2022, 12, 221](https://www.mdpi.com/2073-4395/12/1/221/htm)). Copper, arsenic and antimony are correlated in Catemu valley soils ([De Gregori et al. 2003](https://pubs.rsc.org/en/content/articlelanding/2003/em/b211469k)), which is the condition hypothesis H-PROXY needs.
+
+**Who applies the protocol.** Ceniza is an open proposal, not an organisation. Whoever issues a call, receives volunteers’ data or runs a flame or hub session does so on their own account and is responsible for that activity, its permits, its insurance and the data they receive. Before a drill with volunteers, whoever organises it publishes the consent and privacy documents they will use.
 
 **Decisions open before the pilot**
 
@@ -1185,18 +1207,19 @@ Every critique is a contribution, including one that concludes the method does n
 
 ## Annex: call and protocol card in Chilean Spanish
 
-Both texts are templates for the home tier. Fields in square brackets are filled in for each reaction.
+Both texts are templates for the home tier. Whoever publishes a call signs it with their own name or that of their organisation and a contact, and is responsible for that reaction and the data they receive. Ceniza is the proposal: it does not issue calls or receive samples itself. Fields in square brackets are filled in for each reaction.
 
 **Call post**
 
 ```markdown
-**LLAMADO CENIZA · [zona] · [fecha]**
+**LLAMADO · Protocolo Ceniza · [zona] · [fecha]**
+Convoca: [nombre de la persona u organización] · [contacto]
 
 ¿Riegas, cultivas o compras verduras regadas con agua del [río o canal] en [zona]? ¿Tienes pozo? Necesitamos 100 muestras de agua y de lechuga, acelga o espinaca en 72 horas para medir metales de forma independiente y con datos abiertos.
 
-1. Pide tu código en [enlace].
+1. Pide tu código en [enlace del formulario de quien convoca].
 2. Guarda 400 g de la verdura sin lavar (una lechuga entera o un atado grande) en una bolsa limpia, o 1,5 L de agua como indica la tarjeta de protocolo.
-3. Sácale una foto con el código a la vista y anota dónde y cuándo la compraste o cosechaste.
+3. Sácale una foto con el código a la vista y anota dónde y cuándo la compraste o cosechaste. Si es de tu huerta, tu predio o tu pozo, firma la autorización en [enlace].
 4. Déjala en el punto de acopio más cercano: [lista].
 
 No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni predios. Los datos y las fotos quedan abiertos en [enlace].
@@ -1224,7 +1247,7 @@ No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni 
 - Mide el cobre con una tira de piscina: mójala, espera lo que indica el envase y fotografíala junto a la carta de colores dentro de una caja de zapatos forrada en blanco, con el flash del teléfono como única luz. Saca dos fotos seguidas.
 - Entrega el resto de la botella dentro de 48 horas.
 
-**Lectura de manganeso con llama (solo adultos con la capacitación Ceniza, y solo cuando el equipo avise que la lectura en casa está habilitada)**
+**Lectura de manganeso con llama (solo adultos capacitados según este protocolo, y solo cuando quien convoca publique que la lectura en casa está habilitada según H-SAFE)**
 
 - Solo agua. Nunca verduras, cenizas ni químicos.
 - Sin niños en la pieza. Ventana abierta. Lentes de seguridad puestos.
@@ -1233,7 +1256,7 @@ No necesitas químicos ni equipos. No publicamos nombres de personas, ferias ni 
 - Cuela el agua con un filtro de café antes de ponerla en el nebulizador.
 - Primero el blanco (agua de referencia), después los patrones y al final las muestras. Graba cada lectura con el teléfono en modo fijo.
 - No lo hagas si tomaste alcohol o si tienes sueño.
-- Si algo se quema o alguien se lastima, avisa al equipo el mismo día, aunque haya sido menor.
+- Si algo se quema o alguien se lastima, avisa el mismo día a quien convoca ([contacto]), aunque haya sido menor.
 
 **Nunca**
 
@@ -1286,13 +1309,14 @@ This is a proposed set of fields, not a system. Real records would be kept on a 
 
 **Los Bronces and the Mapocho, 2025–2026**
 
-- El Desconcierto (10 Dec 2026). [Contaminación del Mapocho con metales en 2025 quedó sin investigar](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777).
-- El Sol (Dec 2026). [Chile refuerza los controles a una minera por la contaminación de un río que abastece a Santiago](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/).
-- Emol (14 Dec 2026). [Gerente de Los Bronces vincula contaminación del Mapocho a evento “sin precedente”](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html).
-- T13 (15 Dec 2026). [Informe del Gobierno de Santiago dice que el agua del río Mapocho no era apta para riego](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026).
-- The Clinic (8 Dec 2026). [SMA asegura que Los Bronces detuvo su descarga al río Mapocho](https://www.theclinic.cl/2026/12/08/superintendencia-del-medio-ambiente-asegura-que-los-bronces-detuvo-su-descarga-de-aguas-contaminadas-al-rio-mapocho/).
-- The Clinic (11 Dec 2026). [Vecinos denuncian a Anglo American ante la SMA](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces).
-- G5 Noticias (12 Dec 2026). [Vecinos de la cuenca denuncian a Anglo American ante la SMA](https://g5noticias.cl/2026/12/12/contaminacion-del-rio-mapocho-vecinos-de-la-cuenca-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces/).
+- El Desconcierto (10 Dec 2026). [Contaminación del Mapocho con metales en 2025 quedó sin investigar: Informe de DGA apuntaba a Los Bronces](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777).
+- El Sol (8 Dec 2026). [Chile refuerza los controles a una minera tras la contaminación de un río clave](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/).
+- Emol (14 Dec 2026). [Gerente de Los Bronces vincula contaminación del Mapocho a evento “sin precedente en los 46 años de operación”](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html).
+- T13 (15 Dec 2026). [Informe del Gobierno de Santiago dice que el agua del Río Mapocho no era apta para riego: “manganeso alcanzó casi 94 veces el límite”](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026).
+- Instituto Nacional de Normalización. NCh 1333.Of78, amended 1987, *Requisitos de calidad del agua para diferentes usos* (water quality requirements for different uses), table 1, maximum concentrations in irrigation water; declared an official standard by Decree No. 867 of 1978 of the Ministry of Public Works ([copy published by CIPER](https://ciperchile.cl/pdfs/11-2013/norovirus/NCh1333-1978_Mod-1987.pdf)).
+- The Clinic (8 Dec 2026). [Superintendencia del Medio Ambiente asegura que Los Bronces detuvo su descarga de aguas contaminadas al río Mapocho](https://www.theclinic.cl/2026/12/08/superintendencia-del-medio-ambiente-asegura-que-los-bronces-detuvo-su-descarga-de-aguas-contaminadas-al-rio-mapocho/).
+- The Clinic (11 Dec 2026). [Contaminación del río Mapocho: vecinos denuncian a Anglo American ante la SMA y solicitan suspender instalaciones de Los Bronces](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces).
+- G5 Noticias (12 Dec 2026). [Contaminación del río Mapocho: vecinos de la cuenca denuncian a Anglo American ante la SMA y solicitan suspender instalaciones de Los Bronces](https://g5noticias.cl/2026/12/12/contaminacion-del-rio-mapocho-vecinos-de-la-cuenca-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces/).
 - SMA. [Record naming the Junta de Vigilancia of the Mapocho’s third section and the Mallarauco canal association](https://snifa.sma.gob.cl/General/Descargar/20612091330).
 - School of Public Health, University of Chile (16 Dec 2026). [Contaminación en el río Mapocho: alertan graves riesgos para la salud infantil y la seguridad alimentaria tras derrames mineros](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales).
 
@@ -1305,25 +1329,25 @@ This is a proposed set of fields, not a system. Real records would be kept on a 
 
 **Ethos, law, media and allies**
 
-- El Ciudadano (Dec 2026). [Manganeso en el Mapocho: científicos advierten que no hay datos públicos](https://www.elciudadano.com/?p=1185484).
+- El Ciudadano (9 Dec 2026). [Manganeso en el Mapocho: científicos advierten que no hay datos públicos sobre cuánto pudo llegar a los hogares](https://www.elciudadano.com/?p=1185484).
 - SMA. [Preguntas frecuentes sobre Entidades Técnicas de Fiscalización Ambiental (ETFA)](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf).
 - Ministerio del Medio Ambiente. [Escazú nos reúne, Chile participa](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf).
 - Smith AH, Marshall G, Roh T, Ferreccio C, Liaw J, Steinmaus C (2018). [Lung, bladder, and kidney cancer mortality 40 years after arsenic exposure reduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241). Journal of the National Cancer Institute.
 - Bouchard MF and others (2011). [Intellectual impairment in school-age children exposed to manganese from drinking water](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493). Environmental Health Perspectives 119(1), 138–143.
 - [Review of manganese neurotoxicity and manganism](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768), PubMed Central PMC4613768.
 - Ministerio del Medio Ambiente. [Informe de calidad 2015, NSCA cuenca del río Maipo](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf).
-- El Desconcierto (11 Dec 2026). [Criticism of the scant television coverage of the Mapocho contamination](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836).
-- CLAPES UC (17 Dec 2026). [Interview with its health coordinator on the risks of the Mapocho contamination](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho). Radio Universidad de Chile.
-- El Desconcierto (15 Dec 2026). [Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
+- El Desconcierto (11 Dec 2026). Report on criticism of the scant television coverage of the Mapocho contamination ([link](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836)).
+- CLAPES UC (17 Dec 2026). Interview with its health coordinator on the risks of the Mapocho contamination ([link](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho)). Radio Universidad de Chile.
+- El Desconcierto (15 Dec 2026). [Contaminación del río Mapocho: Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
 - Harvard Law Review (2010). [Note on Donovan v. Philip Morris and medical monitoring, citing Ayers v. Township of Jackson](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf).
-- Ley 19.300, art. 54, [text published by the Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 as applied by the Third Environmental Court ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
+- Ley 19.300, [text in BCN](https://www.bcn.cl/leychile/navegar?idNorma=30667); art. 54, [text published by the Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 as applied by the Third Environmental Court ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
 - US Code, [42 U.S.C. §9658](https://law.justia.com/codes/us/2010/title42/chap103/subchapiii/sec9658/); US Solicitor General, [brief in Westinghouse v. Freier](https://www.justice.gov/osg/brief/westinghouse-v-freier-petition).
 - UK Supreme Court (2011). [Press summary citing Fairchild v Glenhaven](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary); UNEP law portal, [Corby Group Litigation v Corby District Council](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council); CMS, [Limitation Act 1980 and date of knowledge](https://cms.law/en/gbr/legal-updates/industrial-disease-claims-limitation-and-claimant-s-date-of-knowledge).
-- Código Sanitario, art. 111 E. [Text](https://iura.cl/csan/111-e).
+- Código Sanitario, art. 111 E. [Text in BCN](https://www.bcn.cl/leychile/navegar?idNorma=5595); [iura.cl](https://iura.cl/csan/111-e).
 - El Mercurio de Valparaíso (29 May 2019). [Suprema acusa omisión del Estado en caso de intoxicaciones y exige medidas](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2).
-- El Mostrador (18 Oct 2023). [Ley 21.595 and offences against the environment](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/).
-- Emol (1 Dec 2026). [Encuesta CEP: universidades, las instituciones con más confianza](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html).
-- Emol (27 Jul 2017). [Informe del Colegio Médico sobre el relleno sanitario en Til Til](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html).
+- El Mostrador (18 Oct 2023). [Chile es el primer país en convertir el ecocidio en ley](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/). Text of [Ley 21.595 in BCN](https://www.bcn.cl/leychile/navegar?idLey=21595) and of [Penal Code, art. 305, in BCN](https://www.bcn.cl/leychile/navegar?idNorma=1984).
+- Emol (1 Dec 2026). [Universidades son las instituciones con más confianza y alcalde Vodanovic el personaje mejor evaluado](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html).
+- Emol (27 Jul 2017). Report on the Colegio Médico’s findings on the Til Til landfill ([link](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)).
 - La Tercera. [Manganeso: alcaldes evalúan acciones legales](https://www.latercera.com/etiqueta/manganeso/).
 
 The mass budget and the excitation factors were computed for this proposal from the cited inputs. The assumptions are 95% water in lettuce, 5 mL of leachate, a 50 mL strip reaction and a flame at 2,200 K. The H-SAFE desk estimate assumes a nebuliser output of 0.8 mL/min, a 10-minute session and a closed 30 m³ room.

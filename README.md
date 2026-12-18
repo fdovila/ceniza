@@ -12,7 +12,7 @@ Esta es la versión para todo público. El protocolo científico completo, con h
 
 ## Qué pasó
 
-Desde fines de noviembre de 2026, el río San Francisco, afluente del Mapocho, recibió solución ácida de proceso desde la faena minera Los Bronces ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)). El 4 de diciembre, un estudio encargado por el gobierno regional de Santiago midió en el Mapocho manganeso de hasta 18,8 mg/L, cuando el límite para agua de riego es 0,2 mg/L ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). El 13 y 14 de diciembre, el monitoreo oficial de la Dirección General de Aguas registró manganeso y cobre unas 54 y 34 veces sobre sus límites de riego, y cadmio un 10 % sobre el suyo ([Escuela de Salud Pública, U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
+Desde fines de noviembre de 2026, el río San Francisco, afluente del Mapocho, recibió solución ácida de proceso desde la faena minera Los Bronces ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)). El 4 de diciembre, un estudio encargado por el gobierno regional de Santiago midió en el Mapocho manganeso de hasta 18,8 mg/L, cuando el límite de la norma chilena de calidad de agua para riego, NCh 1333, es 0,2 mg/L ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). El 13 y 14 de diciembre, el monitoreo oficial de la Dirección General de Aguas registró manganeso y cobre unas 54 y 34 veces sobre sus límites de riego, y cadmio un 10 % sobre el suyo ([Escuela de Salud Pública, U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
 
 Aguas Andinas informa que el agua potable que distribuye cumple las normas, porque esas cifras son del río y no del agua tratada. Lo que no tiene ninguna medición pública son las verduras regadas con esa agua. Diciembre es temporada alta de riego, y los cultivos de la cuenca baja llevan semanas regándose.
 
@@ -27,10 +27,10 @@ Saber qué hay en el agua de riego y en las verduras de cada zona permite decidi
 Ceniza trabaja en tres niveles.
 
 - **En casa.** Voluntarios recogen agua y verduras con un código, y miden en el agua el pH, la conductividad y el cobre con tiras de piscina fotografiadas con el teléfono. Si las pruebas de seguridad lo permiten, más adelante también miden manganeso con una llama pequeña filmada con el teléfono.
-- **En los centros.** Grupos entrenados, en colegios, universidades o espacios makers, calcinan las verduras y leen sus metales en una llama, con controles en cada lote.
+- **En los centros.** Grupos de adultos entrenados, en colegios, universidades o espacios makers, calcinan las verduras y leen sus metales en una llama, con controles en cada lote.
 - **En laboratorio.** Dos laboratorios de países distintos confirman con ICP-MS una parte de las muestras elegida al azar y toda muestra que salga del rango típico. El plomo, el cadmio y el mercurio se miden solo en laboratorio.
 
-Los resultados se publican en un mapa abierto, junto con las fotos y los videos crudos, para que cualquiera pueda recalcularlos. El mapa no usa las palabras «seguro» ni «contaminado»: indica si una muestra está dentro o fuera del rango típico de su cultivo y si el laboratorio la confirmó. No se publican nombres de personas, ferias ni predios.
+Los resultados se publican en un mapa abierto, junto con las fotos y los videos de cada lectura, sin metadatos ni datos de ubicación, para que cualquiera pueda recalcularlos. El mapa no usa las palabras «seguro» ni «contaminado»: indica si una muestra está dentro o fuera del rango típico de su cultivo y si el laboratorio la confirmó. No se publican nombres de personas, ferias ni predios.
 
 Ceniza no actúa más allá de la ciencia: mide, publica y explica lo que mide. Los datos llegan a la misma hora a todos, incluida la empresa, y lo que cada persona, institución u organización haga con ellos es decisión suya. El [aviso legal](AVISO_LEGAL.md) lo detalla.
 
@@ -72,7 +72,7 @@ This is the general-public version. The full scientific protocol, with hypothese
 
 ## What happened
 
-Since late November 2026, the San Francisco river, a tributary of the Mapocho, has received acidic process solution from the Los Bronces mine ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)). On 4 December a study commissioned by the Santiago regional government measured manganese of up to 18.8 mg/L in the Mapocho, against an irrigation limit of 0.2 mg/L ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). On 13 and 14 December, official monitoring by the national water authority (DGA) recorded manganese and copper about 54 and 34 times their irrigation limits, and cadmium 10% above its own ([School of Public Health, University of Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
+Since late November 2026, the San Francisco river, a tributary of the Mapocho, has received acidic process solution from the Los Bronces mine ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)). On 4 December a study commissioned by the Santiago regional government measured manganese of up to 18.8 mg/L in the Mapocho, against a limit of 0.2 mg/L in NCh 1333, the Chilean standard for irrigation water quality ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). On 13 and 14 December, official monitoring by the national water authority (DGA) recorded manganese and copper about 54 and 34 times their irrigation limits, and cadmium 10% above its own ([School of Public Health, University of Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
 
 Aguas Andinas reports that the drinking water it supplies meets the standards, because those figures are from the river and not from treated water. What has no public measurement at all is the vegetables irrigated with that water. December is peak irrigation season, and crops in the lower basin have been irrigated for weeks.
 
@@ -87,10 +87,10 @@ Knowing what is in the irrigation water and the vegetables of each area lets peo
 Ceniza works on three tiers.
 
 - **At home.** Volunteers collect water and vegetables under a code, and measure the water's pH, conductivity and copper with pool strips photographed by phone. If the safety tests allow it, they later also measure manganese with a small flame filmed by phone.
-- **At hubs.** Trained groups at schools, universities or makerspaces ash the vegetables and read their metals in a flame, with controls in every batch.
+- **At hubs.** Trained adult groups at schools, universities or makerspaces ash the vegetables and read their metals in a flame, with controls in every batch.
 - **In the laboratory.** Two laboratories in different countries confirm by ICP-MS a randomly chosen share of the samples and every sample outside the typical range. Lead, cadmium and mercury are measured in the laboratory only.
 
-Results are published on an open map, with the raw photos and videos, so that anyone can recompute them. The map does not use the words "safe" or "contaminated": it says whether a sample is inside or outside the typical range for its crop and whether the laboratory confirmed it. No names of people, market stalls or farms are published.
+Results are published on an open map, with the photos and videos of each reading, stripped of metadata and location data, so that anyone can recompute them. The map does not use the words "safe" or "contaminated": it says whether a sample is inside or outside the typical range for its crop and whether the laboratory confirmed it. No names of people, market stalls or farms are published.
 
 Ceniza does not act beyond science: it measures, publishes and explains what it measures. Data reach everyone at the same hour, the company included, and what each person, institution or organisation does with them is their own decision. The [legal notice](AVISO_LEGAL.md#en) gives the details.
 
