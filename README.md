@@ -353,7 +353,7 @@ Muchos grupos ya quieren lo que Ceniza mide. Cada uno recibe un papel acorde a s
 | Aliado | Señal de alineamiento | Papel | Conflicto y regla |
 | --- | --- | --- | --- |
 | Academia | Las universidades son la institución con más confianza en la última encuesta CEP ([Emol](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html)). Científicos de Heidelberg, la Universidad de Chile y la Universidad de Tarapacá pidieron a las universidades sumarse a la medición del evento del Mapocho ([El Ciudadano](https://www.elciudadano.com/?p=1185484)) | Nivel laboratorio, revisión del método, coautoría | Bajo. Los mismos controles ciegos que cualquier laboratorio |
-| ONG ambientales y organizaciones vecinales | Ya presentaron denuncias ante la SMA y la PDI por el evento del Mapocho ($1, $2) | Difusión y puntos de acopio, coordinados por el brazo de acción | Activismo percibido. Trabajan solo con el brazo de acción, nunca dentro del brazo de medición |
+| ONG ambientales y organizaciones vecinales | Ya presentaron denuncias ante la SMA y la PDI por el evento del Mapocho ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Difusión y puntos de acopio, coordinados por el brazo de acción | Activismo percibido. Trabajan solo con el brazo de acción, nunca dentro del brazo de medición |
 | Comunicadores STEM e influencers | Demanda pública de explicación, con entrevistas de salud ya en curso sobre el manganeso | Alcance y reclutamiento, con lecturas reales | Contenido pagado. Patrocinio declarado; sin contenido pagado de partes en conflicto |
 | Profesiones de la salud | El Colegio Médico tiene un departamento de medio ambiente con un historial de informes de exposición locales ([Emol, 2017](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)). Las sociedades de pediatría y de enfermería son candidatas naturales, dado el efecto del manganeso en el desarrollo infantil | Interpretación de salud, médicos como voceros, un protocolo de línea de base de salud | Bajo. Ningún consejo clínico individual a través de Ceniza |
 | Regantes y productores orgánicos | Los regantes se organizan en la Junta de Vigilancia de la tercera sección del Mapocho y en la asociación de canalistas de Mallarauco; los productores orgánicos certificados venden por su pureza | Acceso a canales, muestras y calidad de demandantes a través del brazo de acción | Quieren resultados favorables. Sus muestras son ciegas como todas las demás, y no tienen veto sobre la publicación |
@@ -403,7 +403,7 @@ Cada hipótesis se escribe antes de medir: qué predice, con qué se compara, qu
 **H-REF. Los rangos derivados de la multitud son estables.** Los límites de referencia calculados a partir de dos mitades aleatorias de una partición concuerdan, y contienen las muestras limpias confirmadas por laboratorio.
 
 - Se compara con: el intervalo de referencia directo de las muestras confirmadas por laboratorio.
-- Métrica: los límites de cada mitad caen dentro del intervalo de confianza de 90 % de la otra, y al menos 90 % de las muestras limpias confirmadas por laboratorio caen dentro del rango derivado de la multitud, con 240 muestras por partición.
+- Métrica: los límites de cada mitad caen dentro del intervalo de confianza de 90 % de la otra, y al menos 90 % de las muestras limpias confirmadas por laboratorio caen dentro del rango derivado de la multitud, con 240 muestras por partición: dos mitades de 120, el mínimo que pide la práctica clínica para cada intervalo.
 - Refutada si: menos de 80 % dentro.
 - Si falla: particiones más finas por cuenca y estación, o rangos solo de muestras confirmadas por laboratorio.
 
@@ -450,7 +450,7 @@ Una estimación de escritorio para H-SAFE fija su escala esperada. Diez minutos 
 | Fase | Propósito | Pruebas | Necesidades en esta etapa |
 | --- | --- | --- | --- |
 | Banco | Construir el equipo y medir sus límites en hoja de referencia y soluciones fortificadas | H-CU, H-ASH, prueba del nebulizador y del potasio | Teléfonos, filtros y una red de difracción, quemador y nebulizador, agua del río para la prueba del nebulizador, acceso a una mufla, una unidad de 60 g de NIST SRM 1570a, kits de tiras de arsénico, ICP-MS para 50 muestras pareadas |
-| Piloto | Una cuenca con un gradiente conocido | H-WASH, H-PROXY, H-REF | Mapocho bajo: dos o tres centros, 60 pares de agua para H-MN, 240 muestras de hoja por partición de cultivo, 200 sesiones en centros y luego 20 hogares para H-SAFE, dos laboratorios. Aconcagua: 60 pares de gradiente desde la fundición |
+| Piloto | Una cuenca con un gradiente conocido | H-WASH, H-PROXY, H-REF | Mapocho bajo: dos o tres centros, 60 pares de agua para H-MN, 480 muestras de lechuga para H-REF (dos particiones, sin lavar y lavada, de 240 cada una; acelga y espinaca se suman cuando H-REF pasa), 200 sesiones en centros y luego 20 hogares para H-SAFE, dos laboratorios. Aconcagua: 60 pares de gradiente desde la fundición |
 | Simulacro | Ejercicio de reacción anunciado a través de redes sociales | H-SPEED | Cuentas, formulario web, página del mapa, puntos de acopio, 100 muestras |
 | En espera | Red de guardia, con más cuencas agregadas | Ninguna | Controles mensuales de centros y muestreo de línea de base de rutina |
 
@@ -957,7 +957,7 @@ Many groups already want what Ceniza measures. Each gets a role matched to its i
 | Ally | Signal of alignment | Role | Conflict and rule |
 | --- | --- | --- | --- |
 | Academia | Universities are the most trusted institution in the latest CEP survey ([Emol](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html)). Scientists from Heidelberg, Universidad de Chile and Universidad de Tarapacá asked universities to join the measurement of the Mapocho event ([El Ciudadano](https://www.elciudadano.com/?p=1185484)) | Laboratory tier, method review, co-authorship | Low. Same blind controls as any laboratory |
-| Environmental NGOs and resident groups | They have already filed complaints with the SMA and the PDI over the Mapocho event ($1, $2) | Outreach and collection points, coordinated by the action arm | Perceived activism. They work with the action arm only, never inside the measurement arm |
+| Environmental NGOs and resident groups | They have already filed complaints with the SMA and the PDI over the Mapocho event ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Outreach and collection points, coordinated by the action arm | Perceived activism. They work with the action arm only, never inside the measurement arm |
 | STEM communicators and influencers | Public demand for explanation, with health interviews already running on manganese | Reach and recruitment, using real readings | Paid content. Sponsorship disclosed; no paid content from conflicted parties |
 | Health professions | The Colegio Médico has an environment department with a record of local exposure reports ([Emol, 2017](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)). Pediatric and nursing societies are natural candidates, given manganese’s effect on child development | Health interpretation, physician spokespeople, a health baseline protocol | Low. No individual clinical advice through Ceniza |
 | Irrigators and organic growers | Irrigators are organised in the Mapocho third-section Junta de Vigilancia and the Mallarauco canal association; certified organic growers sell on purity | Canal access, samples, and standing as plaintiffs through the action arm | They want favourable results. Their samples are blind like all others, and they hold no veto over publication |
@@ -1007,7 +1007,7 @@ Each hypothesis is written down before measuring: what it predicts, what it is c
 **H-REF. Crowd-derived ranges are stable.** Reference limits computed from two random halves of a partition agree, and they contain the laboratory-confirmed clean samples.
 
 - Compared with: the direct reference interval from laboratory-confirmed samples.
-- Metric: each half’s limits fall inside the other’s 90% confidence interval, and at least 90% of laboratory-confirmed clean samples fall inside the crowd-derived range, with 240 samples per partition.
+- Metric: each half’s limits fall inside the other’s 90% confidence interval, and at least 90% of laboratory-confirmed clean samples fall inside the crowd-derived range, with 240 samples per partition: two halves of 120, the minimum clinical practice asks for each interval.
 - Refuted if: fewer than 80% inside.
 - If it fails: finer partitions by basin and season, or ranges from laboratory-confirmed samples only.
 
@@ -1054,7 +1054,7 @@ A desk estimate for H-SAFE sets its expected scale. Ten minutes of nebulising at
 | Phase | Purpose | Tests | Needs at this stage |
 | --- | --- | --- | --- |
 | Bench | Build the rig and measure its limits on reference leaf and spiked solutions | H-CU, H-ASH, nebuliser and potassium tests | Phones, filters and a diffraction grating, burner and nebuliser, river water for the nebuliser test, muffle furnace access, one 60 g unit of NIST SRM 1570a, arsenic strip kits, ICP-MS for 50 paired samples |
-| Pilot | One basin with a known gradient | H-WASH, H-PROXY, H-REF | Lower Mapocho: two or three hubs, 60 water pairs for H-MN, 240 leaf samples per crop partition, 200 hub sessions and then 20 homes for H-SAFE, two laboratories. Aconcagua: 60 smelter-gradient pairs |
+| Pilot | One basin with a known gradient | H-WASH, H-PROXY, H-REF | Lower Mapocho: two or three hubs, 60 water pairs for H-MN, 480 lettuce samples for H-REF (two partitions, unwashed and washed, of 240 each; chard and spinach are added once H-REF passes), 200 hub sessions and then 20 homes for H-SAFE, two laboratories. Aconcagua: 60 smelter-gradient pairs |
 | Drill | Announced reaction exercise through social media | H-SPEED | Accounts, web form, map page, collection points, 100 samples |
 | Standby | Network on call, with more basins added | None | Monthly hub controls and routine baseline sampling |
 
