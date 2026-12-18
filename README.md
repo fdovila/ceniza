@@ -12,7 +12,7 @@ Esta es la versión para todo público. El protocolo científico completo, con h
 
 ## Qué pasó
 
-Desde fines de noviembre de 2026, el río San Francisco, afluente del Mapocho, recibió solución ácida de proceso desde la faena minera Los Bronces ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)). El 4 de diciembre, un estudio encargado por el gobierno regional de Santiago midió en el Mapocho manganeso de hasta 18,8 mg/L, cuando el límite de la norma chilena de calidad de agua para riego, NCh 1333, es 0,2 mg/L ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). El 13 y 14 de diciembre, el monitoreo oficial de la Dirección General de Aguas registró manganeso y cobre unas 54 y 34 veces sobre sus límites de riego, y cadmio un 10 % sobre el suyo ([Escuela de Salud Pública, U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
+El 25 de noviembre de 2026, solución ácida de proceso de la faena minera Los Bronces llegó al río San Francisco, afluente del Mapocho, y desde el 27 de noviembre la faena descargó solución tratada al mismo río ([Emol, 2 dic 2026](https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html)). El 4 de diciembre, un estudio encargado por el gobierno regional de Santiago midió en el Mapocho manganeso de hasta 18,8 mg/L, cuando el límite de la norma chilena de calidad de agua para riego, NCh 1333, es 0,2 mg/L ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). El 13 y 14 de diciembre, el monitoreo oficial de la Dirección General de Aguas registró manganeso y cobre unas 54 y 34 veces sobre sus límites de riego, y cadmio un 10 % sobre el suyo ([Escuela de Salud Pública, U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
 
 Aguas Andinas informa que el agua potable que distribuye cumple las normas, porque esas cifras son del río y no del agua tratada. Lo que no tiene ninguna medición pública son las verduras regadas con esa agua. Diciembre es temporada alta de riego, y los cultivos de la cuenca baja llevan semanas regándose.
 
@@ -27,8 +27,8 @@ Saber qué hay en el agua de riego y en las verduras de cada zona permite decidi
 Ceniza trabaja en tres niveles.
 
 - **En casa.** Voluntarios recogen agua y verduras con un código, y miden en el agua el pH, la conductividad y el cobre con tiras de piscina fotografiadas con el teléfono. Si las pruebas de seguridad lo permiten, más adelante también miden manganeso con una llama pequeña filmada con el teléfono.
-- **En los centros.** Grupos de adultos entrenados, en colegios, universidades o espacios makers, calcinan las verduras y leen sus metales en una llama, con controles en cada lote.
-- **En laboratorio.** Dos laboratorios de países distintos confirman con ICP-MS una parte de las muestras elegida al azar y toda muestra que salga del rango típico. El plomo, el cadmio y el mercurio se miden solo en laboratorio.
+- **En los centros.** Adultos y estudiantes entrenados, supervisados por una persona con competencia técnica, en colegios, universidades o espacios makers, calcinan las verduras y leen sus metales en una llama, con controles en cada lote.
+- **En laboratorio.** Dos laboratorios independientes en Chile confirman con ICP-MS una parte de las muestras elegida al azar y toda muestra que salga del rango típico. El plomo, el cadmio y el mercurio se miden solo en laboratorio.
 
 Los resultados se publican en un mapa abierto, junto con las fotos y los videos de cada lectura, sin metadatos ni datos de ubicación, para que cualquiera pueda recalcularlos. El mapa no usa las palabras «seguro» ni «contaminado»: indica si una muestra está dentro o fuera del rango típico de su cultivo y si el laboratorio la confirmó. No se publican nombres de personas, ferias ni predios.
 
@@ -49,12 +49,14 @@ Ceniza es una propuesta. Antes de pedir muestras al público, el método tiene q
 Se necesitan:
 
 - especialistas que revisen el método y digan dónde falla, sobre todo en química analítica, inorgánica, productos naturales, ciencias ambientales y minería, incluidos becarios y becarias que trabajan fuera de Chile;
-- laboratorios con ICP-MS, al menos uno fuera de Chile;
+- laboratorios con ICP-MS en Chile, y también fuera de Chile para un diseño más robusto;
 - tiempo de banco, material de referencia certificado y acceso a una mufla;
 - especialistas en higiene industrial y salud ocupacional que revisen la seguridad;
 - divulgadores y periodistas que expliquen los resultados sin alarmismo.
 
 Cada crítica sirve, también si concluye que el método no funciona: ambos resultados se publican. Contacto: @favilar.
+
+**Licencias.** El código se publica bajo la licencia MIT y todo lo demás (textos, figuras y datos) bajo CC BY 4.0. El detalle por archivo está en [LICENSE-CONTENIDO](LICENSE-CONTENIDO).
 
 ---
 
@@ -72,7 +74,7 @@ This is the general-public version. The full scientific protocol, with hypothese
 
 ## What happened
 
-Since late November 2026, the San Francisco river, a tributary of the Mapocho, has received acidic process solution from the Los Bronces mine ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)). On 4 December a study commissioned by the Santiago regional government measured manganese of up to 18.8 mg/L in the Mapocho, against a limit of 0.2 mg/L in NCh 1333, the Chilean standard for irrigation water quality ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). On 13 and 14 December, official monitoring by the national water authority (DGA) recorded manganese and copper about 54 and 34 times their irrigation limits, and cadmium 10% above its own ([School of Public Health, University of Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
+On 25 November 2026, acidic process solution from the Los Bronces mine reached the San Francisco river, a tributary of the Mapocho, and from 27 November the mine discharged treated solution into the same river ([Emol, 2 Dec 2026](https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html)). On 4 December a study commissioned by the Santiago regional government measured manganese of up to 18.8 mg/L in the Mapocho, against a limit of 0.2 mg/L in NCh 1333, the Chilean standard for irrigation water quality ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)). On 13 and 14 December, official monitoring by the national water authority (DGA) recorded manganese and copper about 54 and 34 times their irrigation limits, and cadmium 10% above its own ([School of Public Health, University of Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)).
 
 Aguas Andinas reports that the drinking water it supplies meets the standards, because those figures are from the river and not from treated water. What has no public measurement at all is the vegetables irrigated with that water. December is peak irrigation season, and crops in the lower basin have been irrigated for weeks.
 
@@ -87,8 +89,8 @@ Knowing what is in the irrigation water and the vegetables of each area lets peo
 Ceniza works on three tiers.
 
 - **At home.** Volunteers collect water and vegetables under a code, and measure the water's pH, conductivity and copper with pool strips photographed by phone. If the safety tests allow it, they later also measure manganese with a small flame filmed by phone.
-- **At hubs.** Trained adult groups at schools, universities or makerspaces ash the vegetables and read their metals in a flame, with controls in every batch.
-- **In the laboratory.** Two laboratories in different countries confirm by ICP-MS a randomly chosen share of the samples and every sample outside the typical range. Lead, cadmium and mercury are measured in the laboratory only.
+- **At hubs.** Trained adults and students, supervised by a technically competent person, at schools, universities or makerspaces ash the vegetables and read their metals in a flame, with controls in every batch.
+- **In the laboratory.** Two independent laboratories in Chile confirm by ICP-MS a randomly chosen share of the samples and every sample outside the typical range. Lead, cadmium and mercury are measured in the laboratory only.
 
 Results are published on an open map, with the photos and videos of each reading, stripped of metadata and location data, so that anyone can recompute them. The map does not use the words "safe" or "contaminated": it says whether a sample is inside or outside the typical range for its crop and whether the laboratory confirmed it. No names of people, market stalls or farms are published.
 
@@ -109,9 +111,11 @@ Ceniza is a proposal. Before asking the public for samples, the method has to pa
 Needed:
 
 - specialists to review the method and say where it fails, above all in analytical, inorganic, natural-products, environmental and mining sciences, including Chilean scholarship holders working outside Chile;
-- laboratories with ICP-MS, at least one outside Chile;
+- laboratories with ICP-MS in Chile, and also outside Chile for a more robust design;
 - bench time, certified reference material and access to a muffle furnace;
 - industrial hygiene and occupational health specialists to review safety;
 - science communicators and journalists to explain the results without alarmism.
 
 Every critique helps, including one that concludes the method does not work: both outcomes are published. Contact: @favilar.
+
+**Licences.** The code is published under the MIT licence and everything else (texts, figures and data) under CC BY 4.0. The file-by-file detail is in [LICENSE-CONTENIDO](LICENSE-CONTENIDO).

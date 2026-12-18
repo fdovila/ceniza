@@ -8,7 +8,7 @@
 
 17 dic 2026 · @favilar
 
-> **En breve.** Cuando un río trae contaminantes, quienes comen lo que se riega con él no deberían esperar semanas para saber qué hay en su plato. Ceniza propone una red abierta de voluntarios, centros entrenados y laboratorios independientes que, tras una alerta, publica en pocos días un mapa verificable de metales en agua y verduras. Se mide con una llama pequeña y la cámara de un teléfono, con tiras de piscina, controles ciegos y confirmación en dos laboratorios de países distintos. Todo dato crudo es público y cada hipótesis dice de antemano cómo podría refutarse. El plomo, el cadmio y el mercurio van a laboratorio. Parte por el Mapocho bajo, y busca críticas y manos, sobre todo en química analítica, inorgánica, productos naturales, ciencias ambientales y minería: [Cómo sumarse](#cómo-sumarse).
+> **En breve.** Cuando un río trae contaminantes, quienes comen lo que se riega con él no deberían esperar semanas para saber qué hay en su plato. Ceniza propone una red abierta de voluntarios, centros entrenados y laboratorios independientes que, tras una alerta, publica en pocos días un mapa verificable de metales en agua y verduras. Se mide con una llama pequeña y la cámara de un teléfono, con tiras de piscina, controles ciegos y confirmación en dos laboratorios independientes. Todo dato crudo es público y cada hipótesis dice de antemano cómo podría refutarse. El plomo, el cadmio y el mercurio van a laboratorio. Parte por el Mapocho bajo, y busca críticas y manos, sobre todo en química analítica, inorgánica, productos naturales, ciencias ambientales y minería: [Cómo sumarse](#cómo-sumarse).
 
 ## Resumen
 
@@ -16,7 +16,7 @@ Ceniza es una propuesta para que, ante una alerta de contaminación, cualquiera 
 
 Tres decisiones de diseño la definen:
 
-- **Ningún resultado descansa en la confianza.** Cada lectura se puede recalcular a partir de imágenes crudas públicas. La exactitud se mide de forma continua con controles ciegos y con muestras divididas enviadas a dos laboratorios de países distintos.
+- **Ningún resultado descansa en la confianza.** Cada lectura se puede recalcular a partir de imágenes crudas públicas. La exactitud se mide de forma continua con controles ciegos y con muestras divididas enviadas a dos laboratorios independientes.
 - **El alimento se mide directamente**, no se infiere desde el agua. El rango típico de cada cultivo sale de los datos de la propia red, anclado a material de referencia certificado y a los niveles máximos del Codex.
 - **Cada objetivo se asigna a la ruta que físicamente puede leerlo**, como muestra la tabla. A la llama no se le pide lo que no puede hacer.
 
@@ -44,7 +44,7 @@ Entre fines de noviembre y comienzos de diciembre de 2026, según las fuentes de
 | 4 dic 2026 | Un estudio encargado por el gobierno regional de Santiago midió manganeso de 18,8 mg/L en El Arrayán y 14,4 mg/L en el Parque de la Familia, frente a un límite de riego de 0,2 mg/L. Advirtió daño a cultivos sensibles ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)) |
 | 27 nov–6 dic 2026 | Según G5 Noticias, vecinos estiman que se descargaron al río San Francisco unos 240 millones de litros de solución, a partir de las cifras de la propia empresa. Familias de Camino a Farellones dependen de pozos privados cuya contaminación no se ha descartado ([G5 Noticias](https://g5noticias.cl/2026/12/12/contaminacion-del-rio-mapocho-vecinos-de-la-cuenca-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces/)) |
 | 1–2 dic 2026 | Seis de ocho plantas de agua potable que abastecen a Lo Barnechea, Vitacura y Las Condes dejaron de captar del río. La SMA ordenó medidas urgentes ([Emol](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html)) |
-| 25 nov 2026 | Un corte de energía detuvo las bombas que contenían solución ácida de proceso, que rebasó hacia el río San Francisco, afluente del Mapocho ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)) |
+| 25 nov 2026 | Un corte de energía detuvo las bombas que contenían solución ácida de proceso, que rebasó hacia el río San Francisco, afluente del Mapocho ([Emol](https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html)) |
 | Jun 2025 | Según El Desconcierto, la Dirección General de Aguas (DGA) halló cobre, manganeso, arsénico, hierro, aluminio y sulfato sobre la norma en el Mapocho y el San Francisco. Cerró su proceso sin nombrar a un responsable y envió los antecedentes a la SMA, que no abrió ningún procedimiento ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777)) |
 
 La académica de epidemiología María Teresa Muñoz Quezada, de la Escuela de Salud Pública de la Universidad de Chile, recuerda que esas cifras corresponden a agua sin tratar y que por sí solas no demuestran que la población haya estado expuesta por el agua potable o por los alimentos. Agrega que «esta incertidumbre no justifica postergar las medidas de prevención». Sobre los efectos, indica que el manganeso y el cadmio durante la gestación y la niñez alteran el neurodesarrollo; que el manganeso, con exposición prolongada en adultos, puede causar trastornos motores similares a los del Parkinson; y que el cadmio se asocia con daño renal, hipertensión, enfermedad cardiovascular y ciertos cánceres. Como los metales no se degradan y persisten décadas, el riego favorece su absorción en hortalizas y frutas. «Un alimento de apariencia saludable no garantiza que esté libre de contaminación», dice, y por eso pide evaluar los suelos y los cultivos de las zonas regadas con agua de la cuenca ([Escuela de Salud Pública, U. de Chile, 16 dic 2026](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). Esa incertidumbre es la que Ceniza propone reducir con mediciones.
@@ -58,7 +58,7 @@ La ventana de reacción de 72 horas para este evento ya pasó. Hay una segunda v
 La red no toma ninguna medición por confianza, la propia incluida. Los datos oficiales, el automonitoreo de las empresas y las lecturas de Ceniza se tratan por igual como afirmaciones que deben contrastarse con evidencia cruda y replicación independiente.
 
 - **La evidencia cruda es pública.** Cada lectura enlaza a su video de llama sin procesar, a la foto de su muestra y a los controles de su lote, sin metadatos ni datos de ubicación.
-- **La exactitud se mide, no se afirma.** En cada lote de cada centro se corren controles ciegos y material de referencia certificado. Una submuestra aleatoria va a dos laboratorios de países distintos.
+- **La exactitud se mide, no se afirma.** En cada lote de cada centro se corren controles ciegos y material de referencia certificado. Una submuestra aleatoria va a dos laboratorios independientes.
 - **El análisis se fija de antemano.** Las hipótesis, los umbrales y el código se publican antes de leer los datos.
 - **Los conjuntos de datos oficiales se grafican junto a los de la red, como una fuente más.** Se publican tanto el acuerdo como el desacuerdo; ningún lado zanja una discrepancia por autoridad.
 
@@ -127,8 +127,8 @@ El manganeso emite a 403,08, 403,31 y 403,45 nm, con una línea más débil a 40
   - K-4. Separación con flóculo de hierro en el centro: el manganeso va al flóculo y el potasio queda en el líquido (paso F6a).
   - K-5. Solo laboratorio.
 - **Montaje de la red.** Lámina de red de difracción de 1.000 líneas/mm, una lente condensadora que forma la imagen de la llama sobre una rendija alta, y opcionalmente una hilera de fibras ópticas delgadas que hace de rendija lejos del calor. Basta una resolución de 1 a 1,5 nm, con una rendija de unos 110 a 160 µm a 100 mm de la red, o el doble a 200 mm. Un trozo de DVD sirve, pero sus pistas son curvas, y un Blu-ray no da primer orden a 404 nm con luz de frente. La altura de la rendija no empeora la resolución, y sumar sus filas de píxeles sube la señal.
-- **Esfera integradora contra el parpadeo.** La llama queda afuera y su luz entra por un puerto. Una esfera casera de 50 mm deja la salida unas 5 a 10 veces más tenue que la imagen directa de la llama, así que se mantiene solo si, en 60 s de un patrón, la dispersión entre cuadros baja más que la señal.
-- **Largo de la grabación.** Promediar N cuadros baja el ruido aleatorio en raíz de N, pero no la deriva ni los errores sistemáticos. Se graba un patrón durante 5 minutos y se calcula la desviación de Allan: el largo de grabación es su mínimo, con un tope de 10 minutos y del volumen de muestra disponible. Si el mínimo cae antes de 10 s, domina la deriva, y lo que se corrige es el quemador o el nebulizador.
+- **Esfera integradora contra el parpadeo.** La llama queda afuera y su luz entra por un puerto. Una esfera casera de 50 mm deja la salida unas 5 a 10 veces más tenue que la imagen directa de la llama, así que se mantiene solo si, en la misma grabación de 5 minutos de un patrón que se usa para la desviación de Allan, la dispersión entre cuadros baja más que la señal.
+- **Largo de la grabación.** Promediar N cuadros baja el ruido aleatorio en raíz de N, pero no la deriva ni los errores sistemáticos. Se graba un patrón durante 5 minutos y se calcula la desviación de Allan: el largo de grabación es su mínimo, sin otro tope que el volumen de muestra disponible, y H-SAFE se prueba con la sesión más larga que ese largo implique. Si el mínimo cae antes de 10 s, domina la deriva, y lo que se corrige es el quemador o el nebulizador.
 
 La ruta de alimentos y todo el trabajo con ácidos quedan en los centros.
 
@@ -217,8 +217,8 @@ Los controles ciegos entran en los niveles de centro y de laboratorio. El mapa r
 | Nivel | Quién | Hace | No hace |
 | --- | --- | --- | --- |
 | Casa | Adultos con teléfono | Recoge y rotula muestras; lee pH, conductividad, cobre con tira de piscina y, tras capacitación, manganeso en una llama pequeña bajo las reglas de llama casera | Usar ácidos, solventes o metanol; calcinar alimentos; trabajar con niños en la pieza |
-| Centro | Voluntarios adultos entrenados, en colegios, grupos universitarios y espacios makers. Los estudiantes menores de edad pueden observar una jornada abierta, pero no calcinan, no trabajan con ácidos, metanol ni kits de arsénico, y no operan la llama. | Calcina alimentos, divide muestras, lee el panel completo de llama y la tira de arsénico en un equipo estándar; corre los controles del lote | Ver de dónde viene una muestra; publicar resultados |
-| Laboratorio | Dos laboratorios acreditados independientes, al menos uno fuera de Chile, con laboratorios universitarios como candidatos | ICP-MS sobre una submuestra aleatoria y sobre cada muestra marcada | Saber qué muestras están marcadas o duplicadas |
+| Centro | Adultos y estudiantes entrenados, en colegios, grupos universitarios y espacios makers. Los estudiantes trabajan siempre capacitados y supervisados por una persona con competencia técnica, que responde por la sesión, y con el equipo y los elementos de protección personal que pide cada paso. | Calcina alimentos, divide muestras, lee el panel completo de llama y la tira de arsénico en un equipo estándar; corre los controles del lote | Ver de dónde viene una muestra; publicar resultados |
+| Laboratorio | Dos laboratorios acreditados independientes en Chile, con laboratorios universitarios como candidatos; uno en otro país hace más robusto el diseño | ICP-MS sobre una submuestra aleatoria y sobre cada muestra marcada | Saber qué muestras están marcadas o duplicadas |
 
 **Etapas y metas**
 
@@ -250,7 +250,7 @@ Cada forma en que el resultado podría ser erróneo o torcido tiene un control q
 | Un voluntario rotula mal o inventa una muestra | Muestras codificadas, una foto con el código en la recolección y muestreo duplicado de cada celda del mapa por voluntarios no relacionados | Las fotos y la concordancia de duplicados por celda |
 | Un centro favorece un resultado | Los centros ven solo códigos. Una parte de cada lote son duplicados ciegos y hoja de referencia ciega | La concordancia de duplicados ciegos por centro |
 | Quienes coordinan una reacción orientan el análisis | Las hipótesis, los umbrales y el código se publican antes de leer los datos | El registro previo fechado y el código |
-| Un laboratorio se equivoca o es presionado | Las muestras divididas van a dos laboratorios de países distintos, con duplicados ciegos y hoja de referencia entre ellas | La concordancia entre los laboratorios |
+| Un laboratorio se equivoca o es presionado | Las muestras divididas van a dos laboratorios independientes, con duplicados ciegos y hoja de referencia entre ellas | La concordancia entre los laboratorios |
 | Los datos se alteran después | Registro público de solo agregado con un hash criptográfico de cada archivo. El registro guarda huellas, no imágenes ni ubicaciones; si un participante retira su muestra, se borran sus archivos y su huella queda marcada como retirada | Los hashes |
 | Un financista da forma al trabajo | Las reglas de financiamiento de Aliados y conflictos de interés. La lista completa de financistas es pública | La lista |
 | Los datos oficiales discrepan | Ambos se grafican lado a lado, y la discrepancia se marca para remuestreo independiente | Ambos conjuntos de datos |
@@ -289,7 +289,7 @@ El acceso a la información ambiental tiene respaldo en la ley chilena, con la L
 - Antes del piloto, un abogado o abogada con experiencia ante tribunales ambientales revisa el formulario. Si concluye que esas muestras no serían admitidas o tendrían poco valor probatorio, las muestras de prueba se toman solo con laboratorios ETFA.
 - Cada muestra de prueba dividida en tres: un laboratorio de la red, un laboratorio autorizado como ETFA o con ISO 17025, y una contramuestra sellada ofrecida a la empresa. Si una fiscalía o un tribunal pide una muestra, se le entrega con su registro de cadena de custodia, y desde ese momento la custodia es suya.
 - Métodos, lecturas crudas y código fijados y fechados antes del análisis.
-- Un archivo fechado de muestras conservado al menos 40 años, la latencia más larga documentada en Chile para un contaminante del agua: alícuotas de agua acidificada, hoja seca y sedimento, cada una con su registro de cadena de custodia. El archivo es el registro de la exposición: documenta qué había en el agua, los alimentos y el sedimento de cada zona, y cuándo, antes de que aparezca cualquier enfermedad. Permite que estudios posteriores, con su propia revisión ética y el consentimiento de las personas, comparen diagnósticos con este evento y su línea de base.
+- Un archivo fechado de muestras conservado al menos 40 años, la latencia más larga documentada en Chile para un contaminante del agua: alícuotas de agua acidificada, hoja seca y sedimento, cada una con su registro de cadena de custodia. La persona o institución que custodia el archivo se define antes del piloto y antes de tomar la primera muestra de prueba; la opción preferida es un laboratorio universitario o un biobanco, con un convenio escrito. El archivo es el registro de la exposición: documenta qué había en el agua, los alimentos y el sedimento de cada zona, y cuándo, antes de que aparezca cualquier enfermedad. Permite que estudios posteriores, con su propia revisión ética y el consentimiento de las personas, comparen diagnósticos con este evento y su línea de base.
 
 **Por qué registrar la exposición**
 
@@ -404,6 +404,7 @@ Muchos grupos ya quieren lo que Ceniza mide. Cada uno recibe un papel acorde a s
 - Las demás empresas aportan solo a través de un fondo común, con tope de 10 % de los ingresos anuales por donante (un valor borrador que debe fijar quien administre los fondos), con cada donante listado públicamente.
 - Ningún donante ve datos antes de que sean públicos, y el producto de ningún donante aparece junto a un resultado.
 - Las donaciones individuales y los fondos públicos de investigación no tienen tope.
+- Mientras Ceniza no tenga forma jurídica, el dinero y los equipos se reciben solo a través de una universidad u organización sin fines de lucro que aloje el proyecto, con un convenio que no le da control sobre qué se publica ni cuándo.
 
 ## Hipótesis y registro previo
 
@@ -509,8 +510,8 @@ El valle del Aconcagua entre Catemu y Llay Llay es la segunda cuenca. Un trabajo
 
 - [ ] Nombre. Ceniza es un título de trabajo.
 - [ ] Fecha de inicio del piloto en el Mapocho bajo, mientras la ventana de riego de diciembre está abierta.
-- [ ] Los dos laboratorios, uno de ellos fuera de Chile.
-- [ ] Sede legal y coordinación: quién tiene las cuentas, los datos y la decisión de activar la red.
+- [ ] Los dos laboratorios en Chile, y si se suma un tercero en otro país.
+- [ ] Institución que aloje el proyecto (una universidad u organización sin fines de lucro), con un convenio que no le da control sobre qué se publica. Cada reacción la coordina y la firma quien la convoca, hasta que se sume una institución colaboradora, por ejemplo una universidad.
 - [ ] Tope de financiamiento por donante, y si se acepta del todo apoyo en especie de empresas de bebidas y de agua embotellada.
 - [ ] A qué aliados acercarse primero para el piloto del Mapocho: los científicos detrás de la carta del derecho a saber, las asociaciones de regantes y un organismo de médicos son los candidatos.
 - [ ] Si el manganeso está entre los parámetros normados de la norma secundaria de calidad de la cuenca del Maipo (DS 53/2013) ([informe del Ministerio del Medio Ambiente](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)). La respuesta indica si el monitoreo oficial ya cubre el manganeso.
@@ -520,7 +521,7 @@ El valle del Aconcagua entre Catemu y Llay Llay es la segunda cuenca. Un trabajo
 Llamado a la comunidad científica, y en especial a becarios y becarias de Chile que trabajan dentro o fuera del país en química analítica, inorgánica, productos naturales, ciencias ambientales y minería. La contribución puede hacerse a distancia.
 
 - **Revisión crítica del método.** Las hipótesis H-MN, H-CU, H-ASH y H-PROXY dependen de supuestos que un especialista puede refutar: límite de detección de la llama para manganeso, interferencias en la banda de 403 a 405 nm, recuperación de arsénico al calcinar, correlaciones entre elementos en suelos y aguas.
-- **Laboratorios.** ICP-MS sobre submuestras ciegas y muestras marcadas. Se necesitan dos laboratorios en países distintos, al menos uno fuera de Chile.
+- **Laboratorios.** ICP-MS sobre submuestras ciegas y muestras marcadas. Se necesitan dos laboratorios independientes, de instituciones distintas, en Chile. Un diseño más robusto suma un laboratorio en otro país, o le envía solo agua acidificada o extractos digeridos, si los permisos de exportación de muestras lo permiten.
 - **Banco.** Tiempo de laboratorio, material de referencia certificado y acceso a una mufla para la fase de banco (H-CU, H-ASH).
 - **Seguridad.** Revisión de las reglas de la llama casera y del diseño de H-SAFE por especialistas en higiene industrial y salud ocupacional.
 - **Comunicación.** Divulgadores científicos y periodistas que expliquen los resultados sin alarmismo, con las palabras de tamizaje de este documento.
@@ -632,7 +633,7 @@ Es una propuesta de campos, no un sistema. Los registros reales se llevarían en
 **Los Bronces y el Mapocho, 2025–2026**
 
 - El Desconcierto (10 dic 2026). [Contaminación del Mapocho con metales en 2025 quedó sin investigar: Informe de DGA apuntaba a Los Bronces](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777).
-- El Sol (8 dic 2026). [Chile refuerza los controles a una minera tras la contaminación de un río clave](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/).
+- Emol (2 dic 2026). [Riesgo para el agua potable: SMA ordena medidas «urgentes» a Anglo American por descargas que llegan al Mapocho](https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html).
 - Emol (14 dic 2026). [Gerente de Los Bronces vincula contaminación del Mapocho a evento «sin precedente en los 46 años de operación»](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html).
 - T13 (15 dic 2026). [Informe del Gobierno de Santiago dice que el agua del Río Mapocho no era apta para riego: «manganeso alcanzó casi 94 veces el límite»](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026).
 - Instituto Nacional de Normalización. NCh 1333.Of78, modificada en 1987, *Requisitos de calidad del agua para diferentes usos*, tabla 1, concentraciones máximas en agua para riego; declarada norma oficial por el Decreto N° 867 de 1978 del Ministerio de Obras Públicas ([copia publicada por CIPER](https://ciperchile.cl/pdfs/11-2013/norovirus/NCh1333-1978_Mod-1987.pdf)).
@@ -686,7 +687,7 @@ El balance de masa y los factores de excitación se calcularon para esta propues
 
 Dec 17, 2026 · @favilar
 
-> **In brief.** When a river carries contaminants, the people who eat what it irrigates should not wait weeks to learn what is on their plate. Ceniza proposes an open network of volunteers, trained hubs and independent laboratories that, after an alarm, publishes within days a verifiable map of metals in water and vegetables. It measures with a small flame and a phone camera, with swimming-pool strips, blind controls and confirmation at two laboratories in different countries. Every raw datum is public, and every hypothesis states in advance how it could be refuted. Lead, cadmium and mercury go to the laboratory. It starts on the lower Mapocho and seeks critique and hands, above all in analytical, inorganic, natural-products, environmental and mining sciences: [How to join](#how-to-join).
+> **In brief.** When a river carries contaminants, the people who eat what it irrigates should not wait weeks to learn what is on their plate. Ceniza proposes an open network of volunteers, trained hubs and independent laboratories that, after an alarm, publishes within days a verifiable map of metals in water and vegetables. It measures with a small flame and a phone camera, with swimming-pool strips, blind controls and confirmation at two independent laboratories. Every raw datum is public, and every hypothesis states in advance how it could be refuted. Lead, cadmium and mercury go to the laboratory. It starts on the lower Mapocho and seeks critique and hands, above all in analytical, inorganic, natural-products, environmental and mining sciences: [How to join](#how-to-join).
 
 ## Summary
 
@@ -694,7 +695,7 @@ Ceniza is a proposal so that, after a contamination alarm, anyone can learn with
 
 Three design choices define it:
 
-- **No result rests on trust.** Every reading can be recomputed from public raw images. Accuracy is measured continuously with blind controls and with split samples sent to two laboratories in different countries.
+- **No result rests on trust.** Every reading can be recomputed from public raw images. Accuracy is measured continuously with blind controls and with split samples sent to two independent laboratories.
 - **Food is measured directly**, not inferred from water. The typical range for each crop comes from the network’s own data, anchored to certified reference material and to Codex maximum levels.
 - **Each target is assigned to the route that can physically read it**, as the table shows. The flame is not asked to do what it cannot.
 
@@ -722,7 +723,7 @@ Between late November and early December 2026, according to the sources in the t
 | 4 Dec 2026 | A study commissioned by the Santiago regional government measured manganese at 18.8 mg/L at El Arrayán and 14.4 mg/L at Parque de la Familia, against an irrigation limit of 0.2 mg/L. It warned of damage to sensitive crops ([T13](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026)) |
 | 27 Nov–6 Dec 2026 | According to G5 Noticias, residents estimate about 240 million litres of solution were discharged to the San Francisco river, from the company’s own figures. Families on Camino a Farellones rely on private wells whose contamination has not been ruled out ([G5 Noticias](https://g5noticias.cl/2026/12/12/contaminacion-del-rio-mapocho-vecinos-de-la-cuenca-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces/)) |
 | 1–2 Dec 2026 | Six of eight drinking-water plants serving Lo Barnechea, Vitacura and Las Condes stopped drawing from the river. The SMA ordered urgent measures ([Emol](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html)) |
-| 25 Nov 2026 | A power failure stopped the pumps holding acid process solution, which overflowed into the San Francisco river, a tributary of the Mapocho ([El Sol](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/)) |
+| 25 Nov 2026 | A power failure stopped the pumps holding acid process solution, which overflowed into the San Francisco river, a tributary of the Mapocho ([Emol](https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html)) |
 | June 2025 | According to El Desconcierto, the water authority (DGA) found copper, manganese, arsenic, iron, aluminium and sulphate above the norm in the Mapocho and the San Francisco. It closed its process without naming a responsible party and sent the records to the SMA, which opened no procedure ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777)) |
 
 María Teresa Muñoz Quezada, an epidemiology academic at the University of Chile’s School of Public Health, notes that these figures are for untreated water and do not by themselves show that the population was exposed through drinking water or food. She adds that «esta incertidumbre no justifica postergar las medidas de prevención» (this uncertainty does not justify postponing preventive measures). On effects, she says manganese and cadmium during pregnancy and childhood alter neurodevelopment; that prolonged manganese exposure in adults can cause Parkinson-like movement disorders; and that cadmium is associated with kidney damage, hypertension, cardiovascular disease and certain cancers. Because metals do not degrade and persist for decades, irrigation favours their uptake into vegetables and fruit. «Un alimento de apariencia saludable no garantiza que esté libre de contaminación» (a healthy-looking food does not guarantee it is free of contamination), she says, and calls for assessing soils and crops in areas irrigated from the basin ([School of Public Health, University of Chile, 16 Dec 2026](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). Ceniza proposes to reduce that uncertainty with measurements.
@@ -736,7 +737,7 @@ The 72-hour reaction window for this event has passed. A second window is open: 
 The network takes no measurement on trust, its own included. Official data, company self-monitoring and Ceniza readings are all treated as claims to be checked against raw evidence and independent replication.
 
 - **Raw evidence is public.** Every reading links to its unprocessed flame video, its sample photo and the controls of its batch, stripped of metadata and location data.
-- **Accuracy is measured, not asserted.** Blind controls and certified reference material run in every hub batch. A random subsample goes to two laboratories in different countries.
+- **Accuracy is measured, not asserted.** Blind controls and certified reference material run in every hub batch. A random subsample goes to two independent laboratories.
 - **Analysis is fixed in advance.** Hypotheses, thresholds and code are published before data are read.
 - **Official datasets are plotted beside the network’s data as one more source.** Agreement and disagreement are both published; neither side settles a discrepancy by authority.
 
@@ -805,8 +806,8 @@ Manganese emits at 403.08, 403.31 and 403.45 nm, with a weaker line at 404.14 nm
   - K-4. Iron-floc split at the hub: manganese goes to the floc and potassium stays in the liquid (step F6a).
   - K-5. Laboratory only.
 - **Grating set-up.** A 1,000 lines/mm diffraction-grating film, a condenser lens that images the flame onto a tall slit, and optionally a row of thin optical fibres that acts as the slit away from the heat. A resolution of 1 to 1.5 nm is enough, with a slit of about 110 to 160 µm at 100 mm from the grating, or twice that at 200 mm. A piece of DVD works, but its tracks are curved, and a Blu-ray gives no first order at 404 nm with light at normal incidence. Slit height does not worsen resolution, and summing its pixel rows raises the signal.
-- **Integrating sphere against flicker.** The flame stays outside and its light enters through a port. A home-made 50 mm sphere leaves the exit about 5 to 10 times dimmer than the direct image of the flame, so it is kept only if, over 60 s of a standard, the frame-to-frame spread falls by more than the signal does.
-- **Recording length.** Averaging N frames lowers random noise by the square root of N, but not drift or systematic error. A standard is recorded for 5 minutes and its Allan deviation computed: the recording length is its minimum, capped at 10 minutes and at the sample volume available. If the minimum falls before 10 s, drift dominates, and what gets fixed is the burner or the nebuliser.
+- **Integrating sphere against flicker.** The flame stays outside and its light enters through a port. A home-made 50 mm sphere leaves the exit about 5 to 10 times dimmer than the direct image of the flame, so it is kept only if, over the same 5-minute recording of a standard used for the Allan deviation, the frame-to-frame spread falls by more than the signal does.
+- **Recording length.** Averaging N frames lowers random noise by the square root of N, but not drift or systematic error. A standard is recorded for 5 minutes and its Allan deviation computed: the recording length is its minimum, with no cap other than the sample volume available, and H-SAFE is tested at the longest session that length implies. If the minimum falls before 10 s, drift dominates, and what gets fixed is the burner or the nebuliser.
 
 The food route and all acid work stay at hubs.
 
@@ -895,8 +896,8 @@ Blind controls enter at the hub and laboratory tiers. The map labels every readi
 | Tier | Who | Does | Does not |
 | --- | --- | --- | --- |
 | Home | Adults with a phone | Collects and labels samples; reads pH, conductivity, copper by pool strip and, after training, manganese in a small flame under the home flame rules | Use acids, solvents or methanol; ash food; work with children in the room |
-| Hub | Trained adult volunteers at schools, university groups and makerspaces. Students under 18 may watch an open session, but do not ash samples, handle acids, methanol or arsenic kits, or operate the flame. | Ashes food, splits samples, reads the full flame panel and the arsenic strip on a standard rig; runs the batch controls | See where a sample came from; publish results |
-| Laboratory | Two independent accredited laboratories, at least one outside Chile, with university laboratories as candidates | ICP-MS on a random subsample and on every flagged sample | Know which samples are flagged or duplicated |
+| Hub | Trained adults and students at schools, university groups and makerspaces. Students always work trained and supervised by a technically competent person, who is responsible for the session, and with the equipment and personal protective equipment each step requires. | Ashes food, splits samples, reads the full flame panel and the arsenic strip on a standard rig; runs the batch controls | See where a sample came from; publish results |
+| Laboratory | Two independent accredited laboratories in Chile, with university laboratories as candidates; one in another country makes the design more robust | ICP-MS on a random subsample and on every flagged sample | Know which samples are flagged or duplicated |
 
 **Stages and targets**
 
@@ -928,7 +929,7 @@ Each way the result could be wrong or bent has a control that an outsider can ch
 | A volunteer mislabels or invents a sample | Coded samples, a photo with the code at collection, and duplicate sampling of each map cell by unrelated volunteers | Photos, and duplicate agreement per cell |
 | A hub favours an outcome | Hubs see codes only. A share of each batch is blind duplicates and blind reference leaf | Blind-duplicate agreement per hub |
 | Those coordinating a reaction steer the analysis | Hypotheses, thresholds and code are published before data are read | The dated pre-registration and the code |
-| A laboratory errs or is leaned on | Split samples go to two laboratories in different countries, with blind duplicates and reference leaf among them | Agreement between the laboratories |
+| A laboratory errs or is leaned on | Split samples go to two independent laboratories, with blind duplicates and reference leaf among them | Agreement between the laboratories |
 | Data are altered afterwards | Append-only public log with a cryptographic hash of every file. The log holds hashes, not images or locations; if a participant withdraws a sample, its files are deleted and its hash is marked as withdrawn | The hashes |
 | A funder shapes the work | The funding rules under Allies and conflicts of interest. The full funding list is public | The list |
 | Official data disagree | Both are plotted side by side, and the discrepancy is flagged for independent re-sampling | Both datasets |
@@ -967,7 +968,7 @@ Access to environmental information is backed by Chilean law, through Ley 20.285
 - Before the pilot, a lawyer with experience before the environmental courts reviews the form. If they conclude those samples would not be admitted or would carry little evidential weight, evidentiary samples are taken only through ETFA laboratories.
 - Each evidentiary sample split three ways: a network laboratory, an ETFA-authorised or ISO 17025 laboratory, and a sealed counterpart offered to the company. If a prosecutor or court requests a sample, it is handed over with its chain-of-custody record, and from then on custody is theirs.
 - Methods, raw readings and code fixed and dated before analysis.
-- A dated sample archive kept for at least 40 years, the longest latency documented in Chile for a water contaminant: acidified water splits, dried leaf and sediment, each with its chain-of-custody record. The archive is the record of exposure: it documents what was in the water, food and sediment of each area, and when, before any disease appears. It allows later studies, with their own ethics review and the consent of the people involved, to compare diagnoses with this event and its baseline.
+- A dated sample archive kept for at least 40 years, the longest latency documented in Chile for a water contaminant: acidified water splits, dried leaf and sediment, each with its chain-of-custody record. The person or institution keeping the archive is named before the pilot and before the first evidentiary sample is taken; the preferred option is a university laboratory or a biobank, under a written agreement. The archive is the record of exposure: it documents what was in the water, food and sediment of each area, and when, before any disease appears. It allows later studies, with their own ethics review and the consent of the people involved, to compare diagnoses with this event and its baseline.
 
 **Why record exposure**
 
@@ -1082,6 +1083,7 @@ Many groups already want what Ceniza measures. Each gets a role matched to its i
 - Other companies give only through a pooled fund, capped at 10% of annual income per donor (a draft value to be set by whoever manages the funds), with every donor listed publicly.
 - No donor sees data before it is public, and no donor’s product appears beside a result.
 - Individual donations and public research grants have no cap.
+- While Ceniza has no legal form, money and equipment are received only through a university or non-profit organisation hosting the project, under an agreement that gives it no control over what is published or when.
 
 ## Hypotheses and pre-registration
 
@@ -1187,8 +1189,8 @@ The Aconcagua valley between Catemu and Llay Llay is the second basin. Published
 
 - [ ] Name. Ceniza is a working title.
 - [ ] Pilot start date on the lower Mapocho, while the December irrigation window is open.
-- [ ] The two laboratories, one of them outside Chile.
-- [ ] Legal home and coordination: who holds the accounts, the data and the decision to activate the network.
+- [ ] The two laboratories in Chile, and whether a third abroad joins.
+- [ ] Institution to host the project (a university or non-profit organisation), under an agreement that gives it no control over what is published. Each reaction is coordinated and signed by whoever convenes it, until a collaborating institution, for example a university, joins.
 - [ ] Funding cap per donor, and whether to accept in-kind support from beverage and bottled-water companies at all.
 - [ ] Which allies to approach first for the Mapocho pilot: the scientists behind the right-to-know letter, the irrigators’ associations and a physicians’ body are the candidates.
 - [ ] Whether manganese is among the normed parameters of the Maipo basin secondary quality standard (DS 53/2013) ([Ministry of the Environment report](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)). The answer shows whether official monitoring already covers manganese.
@@ -1198,7 +1200,7 @@ The Aconcagua valley between Catemu and Llay Llay is the second basin. Published
 A call to the scientific community, and above all to Chilean scholarship holders (becarios and becarias) working in or outside Chile in analytical, inorganic, natural-products, environmental and mining sciences. The contribution can be made remotely.
 
 - **Critical review of the method.** Hypotheses H-MN, H-CU, H-ASH and H-PROXY rest on assumptions that a specialist can refute: the flame's detection limit for manganese, interference in the 403 to 405 nm band, arsenic recovery on ashing, and element correlations in soils and waters.
-- **Laboratories.** ICP-MS on blind subsamples and flagged samples. Two laboratories in different countries are needed, at least one outside Chile.
+- **Laboratories.** ICP-MS on blind subsamples and flagged samples. Two independent laboratories, at different institutions in Chile, are needed. A more robust design adds a laboratory in another country, or sends it only acidified water or digested extracts, if sample export permits allow it.
 - **Bench.** Laboratory time, certified reference material and access to a muffle furnace for the bench phase (H-CU, H-ASH).
 - **Safety.** Review of the home flame rules and of the H-SAFE design by industrial hygiene and occupational health specialists.
 - **Communication.** Science communicators and journalists who explain the results without alarm, using the screening words of this document.
@@ -1310,7 +1312,7 @@ This is a proposed set of fields, not a system. Real records would be kept on a 
 **Los Bronces and the Mapocho, 2025–2026**
 
 - El Desconcierto (10 Dec 2026). [Contaminación del Mapocho con metales en 2025 quedó sin investigar: Informe de DGA apuntaba a Los Bronces](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-mapocho-metales-2025-quedo-investigar-informe-dga-apuntaba-los-bronces-n5464777).
-- El Sol (8 Dec 2026). [Chile refuerza los controles a una minera tras la contaminación de un río clave](https://www.elsol.com.ar/el-mundo/chile-refuerza-los-controles-a-una-minera-por-la-contaminacion-de-un-rio-que-abastece-a-santiago/).
+- Emol (2 Dec 2026). [Riesgo para el agua potable: SMA ordena medidas “urgentes” a Anglo American por descargas que llegan al Mapocho](https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html).
 - Emol (14 Dec 2026). [Gerente de Los Bronces vincula contaminación del Mapocho a evento “sin precedente en los 46 años de operación”](https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html).
 - T13 (15 Dec 2026). [Informe del Gobierno de Santiago dice que el agua del Río Mapocho no era apta para riego: “manganeso alcanzó casi 94 veces el límite”](https://www.t13.cl/noticia/nacional/informe-del-gobierno-santiago-concluye-agua-del-rio-mapocho-no-era-apta-para-ri-15-12-2026).
 - Instituto Nacional de Normalización. NCh 1333.Of78, amended 1987, *Requisitos de calidad del agua para diferentes usos* (water quality requirements for different uses), table 1, maximum concentrations in irrigation water; declared an official standard by Decree No. 867 of 1978 of the Ministry of Public Works ([copy published by CIPER](https://ciperchile.cl/pdfs/11-2013/norovirus/NCh1333-1978_Mod-1987.pdf)).

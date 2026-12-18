@@ -1,21 +1,43 @@
-Licencia del contenido / Content licence
+Licencias de este repositorio / Licences in this repository
 
-Los textos, las figuras y los datos de este repositorio se publican bajo la licencia
-Creative Commons Atribución 4.0 Internacional (CC BY 4.0), salvo que se indique otra cosa.
-Texto legal oficial: https://creativecommons.org/licenses/by/4.0/legalcode.es
+Este repositorio usa dos licencias, según el tipo de material.
 
-El código (por ejemplo, la carpeta modelo/) se publica bajo la licencia MIT; ver LICENSE.
+1. Código: licencia MIT (ver LICENSE).
+   - Las celdas de código de los cuadernos Jupyter de la carpeta modelo/.
+   - Todo archivo de código fuente que se agregue al repositorio.
+
+2. Todo lo demás: Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+   Texto legal oficial: https://creativecommons.org/licenses/by/4.0/legalcode.es
+   - Los textos: README.md, PROTOCOLO.md, AVISO_LEGAL.md, PRIVACIDAD.md,
+     CONSENTIMIENTO.md, TERMINOS_DATOS.md y modelo/README.md.
+   - Las celdas de texto y los resultados guardados de los cuadernos.
+   - Las figuras (.png) y los datos (.csv).
+
+Si un archivo indica otra licencia, rige la que indica el archivo.
 
 Las citas de terceros y el contenido de los sitios enlazados pertenecen a sus autores y no
 quedan cubiertos por estas licencias.
 
+Copyright (c) 2026 Fdo. Avila
+
 ---
 
-Texts, figures and data in this repository are licensed under Creative Commons
-Attribution 4.0 International (CC BY 4.0), unless stated otherwise.
-Official legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+This repository uses two licences, according to the kind of material.
 
-Code (for example, the modelo/ folder) is licensed under the MIT licence; see LICENSE.
+1. Code: MIT licence (see LICENSE).
+   - The code cells of the Jupyter notebooks in the modelo/ folder.
+   - Any source-code file added to the repository.
+
+2. Everything else: Creative Commons Attribution 4.0 International (CC BY 4.0).
+   Official legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+   - The texts: README.md, PROTOCOLO.md, AVISO_LEGAL.md, PRIVACIDAD.md,
+     CONSENTIMIENTO.md, TERMINOS_DATOS.md and modelo/README.md.
+   - The text cells and saved outputs of the notebooks.
+   - The figures (.png) and the data (.csv).
+
+Where a file states another licence, the licence the file states applies.
 
 Third-party quotations and the content of linked sites belong to their authors and are not
 covered by these licences.
+
+Copyright (c) 2026 Fdo. Avila
