@@ -4,7 +4,7 @@
 
 # Ceniza: protocolo completo
 
-*El derecho a saber qué hay en nuestra agua y nuestros alimentos. Versión científica y operativa; la versión para todo público está en [README.md](README.md).*
+*El derecho a saber qué hay en nuestra agua y nuestros alimentos. Versión científica y operativa; la versión para todo público está en [README.md](README.md). Ver también el [aviso legal](AVISO_LEGAL.md).*
 
 17 dic 2026 · @favilar
 
@@ -68,7 +68,7 @@ El modelo tiene un precedente. Safecast fue creada por voluntarios tras el accid
 
 ## Ethos y telos
 
-Ceniza existe para que cualquier persona pueda saber, en días, qué hay en el agua y los alimentos que la rodean, y para que ese conocimiento lleve de forma confiable a una corrección. Mide, publica y entrega la evidencia a quien pueda actuar.
+Ceniza existe para que cualquier persona pueda saber, en días, qué hay en el agua y los alimentos que la rodean. Mide, publica y explica lo que mide. Lo que se haga con esa información lo deciden las personas y las instituciones.
 
 **Telos, por horizonte**
 
@@ -76,7 +76,7 @@ Ceniza existe para que cualquier persona pueda saber, en días, qué hay en el a
 | --- | --- | --- |
 | Piloto, Mapocho bajo | Un mapa abierto y verificado de manganeso y cobre en agua de riego, pozos y cultivos de hoja río abajo de Los Bronces | Muestras por celda del mapa; días desde el llamado hasta los datos públicos; concordancia con los laboratorios |
 | Red permanente | Una red entrenada y de guardia en cada cuenca con una fuente conocida, con rangos de referencia por cultivo | Días desde el detonante hasta el primer mapa; cuencas cubiertas; simulacros aprobados |
-| Institucional | La medición rápida, abierta e independiente pasa a ser la norma que el monitoreo oficial debe cumplir | Reglas de derecho a saber adoptadas; conjuntos de datos oficiales publicados crudos y a tiempo; el tamizaje ciudadano aceptado como detonante de fiscalización |
+| Científico | Datos ciudadanos lo bastante sólidos para que cualquier institución pueda usarlos | Concordancia sostenida con laboratorios acreditados; datos citados o reanalizados por terceros; métodos publicados y revisados por pares |
 
 **Ethos**
 
@@ -257,65 +257,86 @@ Cada forma en que el resultado podría ser erróneo o torcido tiene un control q
 
 Los datos, las imágenes crudas y el código de análisis son públicos.
 
-## Puente hacia la acción legal y la legislación
+## Uso institucional de los datos
 
-Ceniza tiene dos brazos detrás de un cortafuegos. El brazo de medición solo mide y publica. El brazo de acción pone el registro público a disposición de quienes ejercen acciones administrativas, judiciales o legislativas, y recibe los datos a la misma hora que todos, la empresa incluida. La evidencia de una red que además toma parte en esas acciones es fácil de atacar por parcial; el cortafuegos mantiene las mediciones utilizables por todos los lados.
+Ceniza mide y comunica lo que mide. Su objetivo no sale del marco técnico: no presenta denuncias, demandas ni propuestas de ley, no hace campañas y no representa a nadie. Es el derecho a saber puesto en práctica, ciencia hecha por la gente y para la gente. Los datos se publican a la misma hora para todos: el público, los reguladores, los municipios, las organizaciones y la empresa. Cada cual decide qué hacer con ellos.
 
-*Diagrama: La incidencia se alimenta del registro público, nunca del laboratorio (cortafuegos entre medición y acción · una sola publicación pública)*
+*Diagrama: Todos reciben el mismo registro público a la misma hora (una sola publicación, ningún acceso previo)*
 
-**Reglas del cortafuegos**
+**Reglas**
 
-- El brazo de acción tiene sus propios coordinadores, presupuesto y cuentas, y ningún acceso a datos no publicados.
-- El brazo de medición nunca elige blancos de litigio y nunca retrasa ni adelanta una publicación por razones legales.
-- Cada publicación llega a la vez al público, los reguladores, la empresa y el brazo de acción.
-- Los integrantes del brazo de medición pueden declarar como peritos sobre el método, a solicitud de cualquier parte, incluida la defensa.
+- Ninguna persona ni organización, colaboradora o no, recibe datos antes de su publicación.
+- La medición nunca elige sitios ni adelanta o retrasa una publicación por razones legales, políticas o comerciales.
+- Las organizaciones asociadas o colaboradoras pueden usar los datos públicos en sus propias acciones, bajo su propia responsabilidad. No hablan en nombre de Ceniza, y Ceniza no habla en nombre de ellas.
+- Los integrantes de Ceniza pueden explicar el método a cualquier parte que lo pida, incluida la empresa, y declarar sobre él cuando un tribunal o una fiscalía lo requiera.
 
-**Vías legales en Chile**
+**Cómo pueden usar los datos otras instituciones**
 
-Esto es un mapa de vías, no asesoría legal. Cada presentación se redacta y firma con un abogado.
+| Quién | Para qué pueden servir los datos |
+| --- | --- |
+| Regulador ambiental (SMA) y servicios públicos | Orientar dónde fiscalizar y monitorear. El monitoreo de cumplimiento sigue a cargo de entidades técnicas autorizadas por la SMA (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)) |
+| Autoridades de salud y municipios | Priorizar su propio muestreo oficial e informar a los vecinos |
+| Tribunales y fiscalías | Muestras de prueba con cadena de custodia, si las solicitan |
+| Investigadores | Datos e imágenes crudas para reanalizar |
+| ONG, organizaciones vecinales y regantes | Información pública para sus propias decisiones |
+| Legisladores | Evidencia técnica para discutir normas de monitoreo |
 
-| Vía | Qué logra | Quién puede usarla | Evidencia que aporta Ceniza |
-| --- | --- | --- | --- |
-| Denuncia ante el regulador ambiental (SMA) | Fiscalización, medidas urgentes y sanciones | Cualquier persona | El mapa de tamizaje y las confirmaciones de laboratorio como detonante. Para el monitoreo de cumplimiento, los titulares deben contratar una entidad técnica autorizada por la SMA (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)), por lo que las muestras clave se dividen con un laboratorio autorizado como ETFA |
-| Acceso a la información pública (Ley 20.285) y el Acuerdo de Escazú | Entrega de datos oficiales de monitoreo, informes de empresas y registros de fiscalización | Cualquier persona. Chile es parte del Acuerdo de Escazú, sobre acceso a la información, participación y justicia ambiental, desde el 11 de septiembre de 2022 ([Ministerio del Medio Ambiente](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)) | Un registro público de cada solicitud, respuesta y negativa, graficado junto a los datos propios de Ceniza |
-| Acción de reparación por daño ambiental ante el Tribunal Ambiental (Ley 20.600) | Orden judicial de reparar materialmente el daño | Personas y organizaciones que sufrieron el daño, municipios por hechos ocurridos en sus comunas, y el Estado a través del Consejo de Defensa del Estado (CDE) (Ley 19.300, art. 54, [texto publicado por el CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). El mismo artículo permite a cualquier persona pedir al municipio que interponga la acción. El plazo de cinco años del art. 63 corre desde la manifestación evidente del daño, no desde la descarga, como lo aplicó un Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). En el daño neurotóxico y carcinogénico, la manifestación evidente suele llegar después de que el daño es irreversible o décadas después de la exposición, por lo que esta vía actúa tarde; la quinta petición legislativa traslada el detonante a la exposición documentada | Evidencia pericial sobre extensión y duración: datos de agua, sedimento y cultivos con cadena de custodia |
-| Recurso de protección | Órdenes urgentes a organismos del Estado y empresas | Personas afectadas | En Quintero–Puchuncaví la Corte Suprema usó esta vía en 2019 para ordenar al Estado actuar frente a los episodios de intoxicación ([El Mercurio de Valparaíso](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2)) |
-| Denuncia penal | Persecución de delitos ambientales | Cualquier persona, ante el Ministerio Público o la policía | La Ley de Delitos Económicos (Ley 21.595, 2023) agregó delitos contra el medio ambiente al Código Penal y clasificó la contaminación de aguas como delito económico ([El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
+El acceso a la información ambiental tiene respaldo en la ley chilena, con la Ley 20.285 y el Acuerdo de Escazú, del que Chile es parte desde el 11 de septiembre de 2022 ([Ministerio del Medio Ambiente](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)). Ceniza publica sus datos con ese mismo criterio.
 
-**Estándar de evidencia para uso legal**
+**Estándar de evidencia y cadena de custodia**
 
 - Dos clases de muestra. Las de tamizaje las recoge cualquier voluntario, sirven para el mapa y no se usan como prueba. Las de prueba las recoge una persona capacitada de un centro, con un testigo, y el formulario de cadena de custodia se llena en el lugar y en el momento, no después: código, hora, coordenadas, foto del punto, número de sello y firma de ambos. Cada traspaso hasta el laboratorio queda firmado y fotografiado.
-- Antes del piloto, un abogado o abogada con experiencia ante tribunales ambientales revisa el formulario. Si concluye que esas muestras no serían admitidas, la evidencia para uso legal se toma solo con laboratorios ETFA.
+- Antes del piloto, un abogado o abogada con experiencia ante tribunales ambientales revisa el formulario. Si concluye que esas muestras no serían admitidas, las muestras de prueba se toman solo con laboratorios ETFA.
 - Cada muestra de prueba dividida en tres: el laboratorio de Ceniza, un laboratorio autorizado como ETFA o con ISO 17025, y una contramuestra sellada ofrecida a la empresa.
 - Métodos, lecturas crudas y código fijados y fechados antes del análisis.
 - Un archivo fechado de muestras conservado al menos 40 años, la latencia más larga documentada en Chile para un contaminante del agua: alícuotas de agua acidificada, hoja seca y sedimento, cada una con su registro de cadena de custodia. El archivo es el registro de la exposición: documenta quién estuvo expuesto a qué, y cuándo, antes de que aparezca cualquier enfermedad, y vincula los diagnósticos posteriores con este evento y su línea de base.
 
-**Agenda legislativa**
+**Por qué registrar la exposición**
 
-El brazo de acción persigue cinco cambios, presentados a todos los partidos del Congreso, con la respuesta de cada legislador publicada.
+El daño neurotóxico y carcinogénico se acumula en silencio. En los neurotóxicos suele hacerse clínicamente evidente solo después de ser irreversible, y en los carcinógenos décadas más tarde. Para este mismo evento, la académica Muñoz Quezada, de la Escuela de Salud Pública de la Universidad de Chile, plantea que «no debemos esperar a que aparezcan enfermedades» para actuar ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). En Quebec, el manganeso en niveles comunes en aguas subterráneas se asoció con deterioro intelectual en niños en edad escolar ([Bouchard y otros, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). En el manganismo, los síntomas neurológicos pueden empeorar años después de que cesa la exposición ([revisión, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). En Antofagasta, la mortalidad por cáncer de pulmón, vejiga y riñón seguía elevada 40 años después de que bajó la exposición al arsénico ([Smith y otros, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)).
 
-1. **Protocolo del derecho a saber en la ley:** tras cualquier emergencia química, los datos oficiales y los del operador se publican crudos en 24 horas.
-2. **Alimentos en las normas de monitoreo:** se agregan sedimentos, cultivos regados y pozos privados al monitoreo tras descargas mineras. La norma secundaria de calidad de la cuenca del Maipo (DS 53/2013) ya define áreas de vigilancia y estaciones en el Mapocho ([informe del Ministerio del Medio Ambiente](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)). Si el manganeso está entre sus parámetros normados es una verificación abierta.
-3. **Publicación en tiempo real del automonitoreo de los operadores,** incluidos los volúmenes de descarga.
-4. **El tamizaje ciudadano como detonante formal:** los datos ciudadanos validados obligan al regulador a fiscalizar y responder en un plazo fijo.
-5. **La exposición, no los síntomas, como detonante legal.** El daño neurotóxico y carcinogénico se acumula en silencio. En los neurotóxicos suele hacerse clínicamente evidente solo después de ser irreversible, y en los carcinógenos décadas más tarde, de modo que una ley que espera el daño evidente actúa cuando el perjuicio ya está hecho. Para este mismo evento, la académica Muñoz Quezada, de la Escuela de Salud Pública de la Universidad de Chile, plantea que «no debemos esperar a que aparezcan enfermedades» para actuar ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). En Quebec, el manganeso en niveles comunes en aguas subterráneas se asoció con deterioro intelectual en niños en edad escolar ([Bouchard y otros, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). En el manganismo, los síntomas neurológicos pueden empeorar años después de que cesa la exposición ([revisión, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). En Antofagasta, la mortalidad por cáncer de pulmón, vejiga y riñón seguía elevada 40 años después de que bajó la exposición al arsénico ([Smith y otros, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)). La petición tiene cuatro partes:
-   - **La exposición documentada es en sí un evento indemnizable.** La exposición medida sobre un nivel basado en salud, en agua, alimentos, suelo o un biomarcador, da a la persona expuesta derecho a vigilancia médica y atención preventiva pagadas por la parte responsable, sin esperar la enfermedad.
-   - **Ningún plazo corre contra el daño a la salud antes del diagnóstico y del conocimiento de la causa,** ni uno más corto que la latencia documentada del contaminante; para neurotóxicos y carcinógenos, ningún plazo absoluto de caducidad.
-   - **Una presunción refutable de causalidad** para las personas inscritas en un registro de exposición que desarrollen una enfermedad conocida como consecuencia de ese contaminante. La ley chilena ya presume la causalidad en el daño por investigación clínica una vez probado el perjuicio (Código Sanitario, art. 111 E, [texto](https://iura.cl/csan/111-e)).
-   - **Un registro de exposición y una línea de base de salud** de la población afectada tras cualquier gran liberación, financiados por la parte responsable, como propusieron los científicos del Mapocho para niños y embarazadas.
+Por eso el archivo de muestras registra la exposición cuando ocurre, y no cuando aparece la enfermedad. Sirve a la salud pública, a la investigación y a cualquier institución que necesite estudiar después sus efectos.
 
-**Precedentes de la quinta petición**
+**Contexto legal y de política pública**
 
-Estados Unidos y el Reino Unido, ambos economías de mercado, han cambiado su derecho para que las personas dañadas por exposición tóxica no queden excluidas por el tiempo ni por los límites de la prueba. Ninguno eliminó del todo los plazos. Cada uno trasladó el inicio del plazo al momento en que el daño y su causa se vuelven conocibles, y algunos fueron más lejos en materia de causalidad.
+Esta parte describe, por su interés público, las vías legales que existen hoy en Chile y las preguntas de política pública a las que datos como los de Ceniza pueden aportar evidencia. No es asesoría legal. Ceniza no ejerce ninguna de estas vías ni promueve proyectos de ley: quien quiera usarlas lo hace por su cuenta y con un abogado.
 
-| Jurisdicción | Instrumento | Qué hace | Qué pide Ceniza que Chile adopte |
+**Vías legales existentes en Chile**
+
+| Vía | Qué permite | Quién puede usarla | Datos o antecedentes pertinentes |
+| --- | --- | --- | --- |
+| Denuncia ante el regulador ambiental (SMA) | Fiscalización, medidas urgentes y sanciones | Cualquier persona | Mapas de tamizaje y confirmaciones de laboratorio. Para el monitoreo de cumplimiento, los titulares deben contratar una entidad técnica autorizada por la SMA (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)), por lo que las muestras de prueba se dividen con un laboratorio ETFA |
+| Acceso a la información pública (Ley 20.285) y el Acuerdo de Escazú | Entrega de datos oficiales de monitoreo, informes de empresas y registros de fiscalización | Cualquier persona. Chile es parte del Acuerdo de Escazú, sobre acceso a la información, participación y justicia ambiental, desde el 11 de septiembre de 2022 ([Ministerio del Medio Ambiente](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)) | Datos oficiales que pueden compararse con los de la red |
+| Acción de reparación por daño ambiental ante el Tribunal Ambiental (Ley 20.600) | Orden judicial de reparar materialmente el daño | Personas y organizaciones que sufrieron el daño, municipios por hechos ocurridos en sus comunas, y el Estado a través del Consejo de Defensa del Estado (CDE) (Ley 19.300, art. 54, [texto publicado por el CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). El mismo artículo permite a cualquier persona pedir al municipio que interponga la acción. El plazo de cinco años del art. 63 corre desde la manifestación evidente del daño, no desde la descarga, como lo aplicó un Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). En el daño neurotóxico y carcinogénico, la manifestación evidente suele llegar después de que el daño es irreversible o décadas después de la exposición, por lo que esta vía actúa tarde; las preguntas de política pública de más abajo tratan este punto | Evidencia pericial sobre extensión y duración: datos de agua, sedimento y cultivos con cadena de custodia |
+| Recurso de protección | Órdenes urgentes a organismos del Estado y empresas | Personas afectadas | En Quintero–Puchuncaví la Corte Suprema usó esta vía en 2019 para ordenar al Estado actuar frente a los episodios de intoxicación ([El Mercurio de Valparaíso](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2)) |
+| Denuncia penal | Persecución de delitos ambientales | Cualquier persona, ante el Ministerio Público o la policía | La Ley de Delitos Económicos (Ley 21.595, 2023) agregó delitos contra el medio ambiente al Código Penal y clasificó la contaminación de aguas como delito económico ([El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
+
+**Preguntas de política pública que estos datos pueden informar**
+
+Estas preguntas están abiertas en Chile. Ceniza no toma posición sobre ellas; sus datos pueden servir de evidencia a quienes las discutan.
+
+1. **Derecho a saber.** ¿Deben publicarse crudos, dentro de 24 horas, los datos oficiales y los del operador tras cualquier emergencia química? Tres científicos que escribieron sobre el Mapocho lo propusieron como «Protocolo del Derecho a Saber» ([El Ciudadano](https://www.elciudadano.com/?p=1185484)).
+2. **Alimentos en el monitoreo.** ¿Deben agregarse sedimentos, cultivos regados y pozos privados al monitoreo tras descargas mineras? La norma secundaria de calidad de la cuenca del Maipo (DS 53/2013) ya define áreas de vigilancia y estaciones en el Mapocho ([informe del Ministerio del Medio Ambiente](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)).
+3. **Automonitoreo en tiempo real.** ¿Deben los operadores publicar en tiempo real su automonitoreo, incluidos los volúmenes de descarga?
+4. **Datos ciudadanos validados.** ¿Deben los datos ciudadanos validados obligar al regulador a revisarlos y responder en un plazo fijo?
+5. **Exposición y daño latente.** Si el daño neurotóxico y carcinogénico se hace evidente cuando ya es irreversible (ver *Por qué registrar la exposición*), ¿debe la ley contar desde la exposición documentada y no desde la aparición de síntomas? El debate abarca cuatro preguntas:
+   - ¿Debe la exposición medida sobre un nivel basado en salud, en agua, alimentos, suelo o un biomarcador, dar derecho a vigilancia médica y atención preventiva pagadas por la parte responsable, sin esperar la enfermedad?
+   - ¿Debe impedirse que un plazo corra contra el daño a la salud antes del diagnóstico y del conocimiento de la causa, o que sea más corto que la latencia documentada del contaminante?
+   - ¿Debe existir una presunción refutable de causalidad para las personas inscritas en un registro de exposición que desarrollen una enfermedad conocida como consecuencia de ese contaminante? La ley chilena ya presume la causalidad en el daño por investigación clínica una vez probado el perjuicio (Código Sanitario, art. 111 E, [texto](https://iura.cl/csan/111-e)).
+   - ¿Debe crearse un registro de exposición y una línea de base de salud de la población afectada tras cualquier gran liberación, financiados por la parte responsable? Los científicos del Mapocho lo propusieron para niños y embarazadas.
+
+**Cómo lo han tratado otros países**
+
+Estados Unidos y el Reino Unido han cambiado su derecho para que las personas dañadas por exposición tóxica no queden excluidas por el tiempo ni por los límites de la prueba. Ninguno eliminó del todo los plazos. Cada uno trasladó el inicio del plazo al momento en que el daño y su causa se vuelven conocibles, y algunos fueron más lejos en materia de causalidad.
+
+| Jurisdicción | Instrumento | Qué hace | Tema para el debate en Chile |
 | --- | --- | --- | --- |
 | Estados Unidos | Ley Superfund, CERCLA §309 (42 U.S.C. §9658), agregada en 1986 | Anula las fechas de inicio estatales anteriores: el plazo de prescripción comienza cuando el demandante supo o razonablemente debió saber que la lesión fue causada por la sustancia peligrosa ([42 U.S.C. §9658](https://law.justia.com/codes/us/2010/title42/chap103/subchapiii/sec9658/)). El grupo de estudio del Congreso halló que, con latencia larga, un plazo que parte en la exposición derrota la mayoría de los reclamos antes de que la persona lesionada conozca la lesión ([escrito del Solicitor General de EE. UU.](https://www.justice.gov/osg/brief/westinghouse-v-freier-petition)). La Corte Suprema resolvió en CTS v. Waldburger (2014) que no anula los estatutos estatales de caducidad absoluta ([Arnold & Porter](https://www.arnoldporter.com/en/perspectives/advisories/2014/06/us-supreme-court-holds-that-cercla-does-not-pree__)) | Un inicio del plazo atado al conocimiento de la causa, y ninguna caducidad absoluta para el daño a la salud por contaminación |
 | Reino Unido | Limitation Act 1980, ss. 11, 14 y 33 | Los reclamos por lesiones personales corren tres años desde la fecha de conocimiento: saber que la lesión es significativa y atribuible al demandado. El tribunal puede dejar sin efecto el plazo cuando sea equitativo ([CMS](https://cms.law/en/gbr/legal-updates/industrial-disease-claims-limitation-and-claimant-s-date-of-knowledge)) | Discrecionalidad judicial para admitir reclamos tardíos por enfermedad latente |
 | Reino Unido | Fairchild v Glenhaven (Cámara de los Lores, 2002) | En el mesotelioma, los demandados cuyos incumplimientos aumentan materialmente el riesgo responden solidariamente si la enfermedad se desarrolla ([resumen de la Corte Suprema del Reino Unido](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary)) | Causalidad por aumento material del riesgo cuando la ciencia no puede repartir una causa única |
 | Reino Unido | Corby Group Litigation v Corby District Council (Tribunal Superior, 2009) | El consejo fue declarado responsable por molestia pública, negligencia e incumplimiento de deber legal por malformaciones congénitas vinculadas a la recuperación de una acería entre 1985 y 1997, más de una década después de las exposiciones ([portal jurídico del PNUMA](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council)) | Responsabilidad de los organismos públicos que administran sitios contaminados, y litigio grupal para conglomerados de casos |
 
-El análogo jurídico más cercano a la primera parte es la vigilancia médica. En Ayers v. Township of Jackson (Nueva Jersey, 1987), residentes cuyos pozos fueron contaminados por un vertedero recuperaron el costo de la vigilancia médica sin una lesión física manifiesta ([nota de la Harvard Law Review](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). Cerca de quince jurisdicciones de EE. UU. permiten esos reclamos para personas asintomáticas expuestas de forma accidental; la mayoría de las demás que los han considerado los han rechazado. El art. 63 chileno cuenta desde la manifestación evidente del daño. Medido contra la biología, ese inicio llega demasiado tarde para neurotóxicos y carcinógenos. La quinta petición traslada el detonante a la exposición documentada, que es lo que registran el archivo y el registro de Ceniza.
+El análogo jurídico más cercano a la primera de esas preguntas es la vigilancia médica. En Ayers v. Township of Jackson (Nueva Jersey, 1987), residentes cuyos pozos fueron contaminados por un vertedero recuperaron el costo de la vigilancia médica sin una lesión física manifiesta ([nota de la Harvard Law Review](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). Cerca de quince jurisdicciones de EE. UU. permiten esos reclamos para personas asintomáticas expuestas de forma accidental; la mayoría de las demás que los han considerado los han rechazado. El art. 63 chileno cuenta desde la manifestación evidente del daño. Medido contra la biología, ese inicio llega demasiado tarde para neurotóxicos y carcinógenos. El archivo de muestras de Ceniza documenta la exposición cuando ocurre, se resuelva como se resuelva esa pregunta.
 
 ## Estrategia y tácticas de medios
 
@@ -333,9 +354,9 @@ El tema ya llegó a los centros de estudio. CLAPES UC difundió una entrevista a
 | Vecinos, regantes y dueños de pozos de la cuenca | Dónde recoger, qué significa su propio resultado, qué hacer | Canales de WhatsApp por punto de acopio, radio comunitaria, paneles vecinales | Coordinadores de centro y vecinos |
 | Consumidores en Santiago | Si sus alimentos y su agua están afectados, en palabras simples | Video corto (Instagram Reels, TikTok, YouTube Shorts), el mapa | Comunicadores STEM y médicos |
 | Periodistas | Datos, método y una persona a quien llamar, a la misma hora | Lista de prensa, X y Bluesky, una página de prensa con datos descargables | Vocero científico |
-| Reguladores y legisladores | Paquetes de evidencia y las peticiones legislativas | Cartas formales e informes, a través del brazo de acción | Brazo de acción |
+| Reguladores y legisladores | Los mismos datos y métodos, a la misma hora que todos | Informes técnicos públicos | Vocero científico |
 | Científicos | Métodos y datos crudos para verificar o reutilizar | Servidor de preprints, repositorio de código, conjunto de datos abierto | Responsables de método |
-| Compradores y distribuidores de alimentos | Evidencia a nivel de cuenca que respalde sus propios análisis | Reuniones directas tras el piloto | Brazo de acción |
+| Compradores y distribuidores de alimentos | Evidencia a nivel de cuenca que respalde sus propios análisis | Reuniones técnicas tras el piloto | Vocero científico |
 
 **Cadencia**
 
@@ -367,11 +388,11 @@ Muchos grupos ya quieren lo que Ceniza mide. Cada uno recibe un papel acorde a s
 | Aliado | Señal de alineamiento | Papel | Conflicto y regla |
 | --- | --- | --- | --- |
 | Academia | Las universidades son la institución con más confianza en la última encuesta CEP ([Emol](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html)). Científicos de Heidelberg, la Universidad de Chile y la Universidad de Tarapacá pidieron a las universidades sumarse a la medición del evento del Mapocho ([El Ciudadano](https://www.elciudadano.com/?p=1185484)) | Nivel laboratorio, revisión del método, coautoría | Bajo. Los mismos controles ciegos que cualquier laboratorio |
-| ONG ambientales y organizaciones vecinales | Ya presentaron denuncias ante la SMA y la PDI por el evento del Mapocho ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Difusión y puntos de acopio, coordinados por el brazo de acción | Activismo percibido. Trabajan solo con el brazo de acción, nunca dentro del brazo de medición |
+| ONG ambientales y organizaciones vecinales | Ya presentaron denuncias ante la SMA y la PDI por el evento del Mapocho ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Difusión y puntos de acopio; usan los datos públicos en sus propias acciones, sin hablar en nombre de Ceniza | Activismo percibido. No participan en la medición ni reciben datos antes que el resto |
 | Comunicadores STEM e influencers | Demanda pública de explicación, con entrevistas de salud ya en curso sobre el manganeso | Alcance y reclutamiento, con lecturas reales | Contenido pagado. Patrocinio declarado; sin contenido pagado de partes en conflicto |
 | Profesiones de la salud | El Colegio Médico tiene un departamento de medio ambiente con un historial de informes de exposición locales ([Emol, 2017](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)). Las sociedades de pediatría y de enfermería son candidatas naturales, dado el efecto del manganeso en el desarrollo infantil | Interpretación de salud, médicos como voceros, un protocolo de línea de base de salud | Bajo. Ningún consejo clínico individual a través de Ceniza |
-| Regantes y productores orgánicos | Los regantes se organizan en la Junta de Vigilancia de la tercera sección del Mapocho y en la asociación de canalistas de Mallarauco; los productores orgánicos certificados venden por su pureza | Acceso a canales, muestras y calidad de demandantes a través del brazo de acción | Quieren resultados favorables. Sus muestras son ciegas como todas las demás, y no tienen veto sobre la publicación |
-| Municipios | La alcaldía de Lo Barnechea monitorea a diario el San Francisco, y los alcaldes del oriente de Santiago evalúan acciones legales ([La Tercera](https://www.latercera.com/etiqueta/manganeso/)) | Puntos de acopio; los municipios pueden interponer la acción por daño en sus comunas | Uso partidista. Cada municipio recibe los mismos datos a la misma hora, sea cual sea su política |
+| Regantes y productores orgánicos | Los regantes se organizan en la Junta de Vigilancia de la tercera sección del Mapocho y en la asociación de canalistas de Mallarauco; los productores orgánicos certificados venden por su pureza | Acceso a canales y muestras | Quieren resultados favorables. Sus muestras son ciegas como todas las demás, y no tienen veto sobre la publicación |
+| Municipios | La alcaldía de Lo Barnechea monitorea a diario el San Francisco, y los alcaldes del oriente de Santiago evalúan acciones legales ([La Tercera](https://www.latercera.com/etiqueta/manganeso/)) | Puntos de acopio; usan los datos públicos en sus propias decisiones | Uso partidista. Cada municipio recibe los mismos datos a la misma hora, sea cual sea su política |
 | Empresas de agua embotellada y bebidas | Tienen interés comercial en cómo se percibe el agua de la llave | Como máximo, apoyo en especie, como análisis de laboratorio | **Alto**, por ese interés comercial. Sin marcas junto a los resultados, sin influencia sobre los plazos ni la redacción, y dinero solo a través del fondo común descrito abajo |
 | Compradores y distribuidores de alimentos | Los compradores nacionales no enfrentan una presión de análisis de residuos comparable a la de los mercados de exportación | Clientes de evidencia a nivel de cuenca tras el piloto | Medio. Los servicios pagados nunca cambian lo que se publica |
 
@@ -479,10 +500,10 @@ El valle del Aconcagua entre Catemu y Llay Llay es la segunda cuenca. Un trabajo
 - [ ] Nombre. Ceniza es un título de trabajo.
 - [ ] Fecha de inicio del piloto en el Mapocho bajo, mientras la ventana de riego de diciembre está abierta.
 - [ ] Los dos laboratorios, uno de ellos fuera de Chile.
-- [ ] Sede legal y coordinadores de cada brazo: quién tiene las cuentas, los datos y la decisión del detonante en el brazo de medición, y quién lidera el brazo de acción.
+- [ ] Sede legal y coordinación: quién tiene las cuentas, los datos y la decisión de activar la red.
 - [ ] Tope de financiamiento por donante, y si se acepta del todo apoyo en especie de empresas de bebidas y de agua embotellada.
 - [ ] A qué aliados acercarse primero para el piloto del Mapocho: los científicos detrás de la carta del derecho a saber, las asociaciones de regantes y un organismo de médicos son los candidatos.
-- [ ] Si el manganeso está entre los parámetros normados de la norma secundaria de calidad de la cuenca del Maipo (DS 53/2013). La respuesta da forma a la segunda petición legislativa.
+- [ ] Si el manganeso está entre los parámetros normados de la norma secundaria de calidad de la cuenca del Maipo (DS 53/2013) ([informe del Ministerio del Medio Ambiente](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)). La respuesta indica si el monitoreo oficial ya cubre el manganeso.
 
 ## Cómo sumarse
 
@@ -621,20 +642,20 @@ Es una propuesta de campos, no un sistema. Los registros reales se llevarían en
 - El Ciudadano (dic 2026). [Manganeso en el Mapocho: científicos advierten que no hay datos públicos](https://www.elciudadano.com/?p=1185484).
 - SMA. [Preguntas frecuentes sobre Entidades Técnicas de Fiscalización Ambiental (ETFA)](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf).
 - Ministerio del Medio Ambiente. [Escazú nos reúne, Chile participa](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf).
-- Ley 19.300, art. 54, [texto publicado por el Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 según lo aplicó el Tercer Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
 - Smith AH, Marshall G, Roh T, Ferreccio C, Liaw J, Steinmaus C (2018). [Lung, bladder, and kidney cancer mortality 40 years after arsenic exposure reduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241). Journal of the National Cancer Institute.
 - Bouchard MF y otros (2011). [Intellectual impairment in school-age children exposed to manganese from drinking water](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493). Environmental Health Perspectives 119(1), 138–143.
 - [Review of manganese neurotoxicity and manganism](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768), PubMed Central PMC4613768.
+- Ministerio del Medio Ambiente. [Informe de calidad 2015, NSCA cuenca del río Maipo](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf).
+- El Desconcierto (11 dic 2026). [Crítica a la poca cobertura en televisión de la contaminación del Mapocho](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836).
+- CLAPES UC (17 dic 2026). [Entrevista a su coordinador de salud sobre riesgos de la contaminación en el río Mapocho](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho). Radio Universidad de Chile.
+- El Desconcierto (15 dic 2026). [Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
+- Ley 19.300, art. 54, [texto publicado por el Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 según lo aplicó el Tercer Tribunal Ambiental ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
 - Harvard Law Review (2010). [Note on Donovan v. Philip Morris and medical monitoring, citing Ayers v. Township of Jackson](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf).
 - US Code, [42 U.S.C. §9658](https://law.justia.com/codes/us/2010/title42/chap103/subchapiii/sec9658/); Solicitor General de EE. UU., [escrito en Westinghouse v. Freier](https://www.justice.gov/osg/brief/westinghouse-v-freier-petition).
 - Corte Suprema del Reino Unido (2011). [Resumen de prensa que cita Fairchild v Glenhaven](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary); portal jurídico del PNUMA, [Corby Group Litigation v Corby District Council](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council); CMS, [Limitation Act 1980 and date of knowledge](https://cms.law/en/gbr/legal-updates/industrial-disease-claims-limitation-and-claimant-s-date-of-knowledge).
 - Código Sanitario, art. 111 E. [Texto](https://iura.cl/csan/111-e).
 - El Mercurio de Valparaíso (29 may 2019). [Suprema acusa omisión del Estado en caso de intoxicaciones y exige medidas](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2).
 - El Mostrador (18 oct 2023). [Ley 21.595 y los delitos contra el medio ambiente](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/).
-- Ministerio del Medio Ambiente. [Informe de calidad 2015, NSCA cuenca del río Maipo](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf).
-- El Desconcierto (11 dic 2026). [Crítica a la poca cobertura en televisión de la contaminación del Mapocho](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836).
-- CLAPES UC (17 dic 2026). [Entrevista a su coordinador de salud sobre riesgos de la contaminación en el río Mapocho](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho). Radio Universidad de Chile.
-- El Desconcierto (15 dic 2026). [Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
 - Emol (1 dic 2026). [Encuesta CEP: universidades, las instituciones con más confianza](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html).
 - Emol (27 jul 2017). [Informe del Colegio Médico sobre el relleno sanitario en Til Til](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html).
 - La Tercera. [Manganeso: alcaldes evalúan acciones legales](https://www.latercera.com/etiqueta/manganeso/).
@@ -649,7 +670,7 @@ El balance de masa y los factores de excitación se calcularon para esta propues
 
 # Ceniza: full protocol
 
-*The right to know what is in our water and food. Scientific and operational version; the general-public version is in [README.md](README.md#en).*
+*The right to know what is in our water and food. Scientific and operational version; the general-public version is in [README.md](README.md#en). See also the [legal notice](AVISO_LEGAL.md#en).*
 
 Dec 17, 2026 · @favilar
 
@@ -713,7 +734,7 @@ The model has a precedent. Safecast was set up by volunteers after the Fukushima
 
 ## Ethos and telos
 
-Ceniza exists so that anyone can know, within days, what is in the water and food around them, and so that this knowledge reliably leads to correction. It measures, it publishes, and it hands the evidence to whoever can act on it.
+Ceniza exists so that anyone can know, within days, what is in the water and food around them. It measures, publishes and explains what it measures. What is done with that information is for people and institutions to decide.
 
 **Telos, by horizon**
 
@@ -721,7 +742,7 @@ Ceniza exists so that anyone can know, within days, what is in the water and foo
 | --- | --- | --- |
 | Pilot, the lower Mapocho | An open, checked map of manganese and copper in irrigation water, wells and leafy crops downstream of Los Bronces | Samples per map cell; days from call to public data; agreement with the laboratories |
 | Standing network | A trained network on call in every basin with a known source, with reference ranges per crop | Days from trigger to first map; basins covered; drills passed |
-| Institutional | Fast, open, independent measurement becomes the norm that official monitoring has to meet | Right-to-know rules adopted; official datasets published raw and on time; citizen screening accepted as a trigger for inspection |
+| Scientific | Citizen data robust enough for any institution to use | Sustained agreement with accredited laboratories; data cited or reanalysed by others; methods published and peer reviewed |
 
 **Ethos**
 
@@ -902,65 +923,86 @@ Each way the result could be wrong or bent has a control that an outsider can ch
 
 Data, raw images and analysis code are public.
 
-## Bridge to legal action and legislation
+## Institutional use of the data
 
-Ceniza has two arms behind a firewall. The measurement arm only measures and publishes. The action arm makes the public record available to those who bring administrative, judicial or legislative action, and receives the data at the same hour as everyone else, the company included. Evidence from a network that also takes part in those actions is easy to attack as partisan; the firewall keeps the measurements usable by all sides.
+Ceniza measures and communicates what it measures. Its aim stays inside the technical frame: it files no complaints, lawsuits or bills, runs no campaigns and represents no one. It is the right to know put into practice, science by the people and for the people. Data are released at the same hour to everyone: the public, regulators, municipalities, organisations and the company. Each decides what to do with them.
 
-*Diagram: Advocacy draws on the public record, never on the lab (firewall between measurement and action · one public release)*
+*Diagram: Everyone receives the same public record at the same hour (one release, no early access)*
 
-**Firewall rules**
+**Rules**
 
-- The action arm has its own coordinators, budget and accounts, and no access to unpublished data.
-- The measurement arm never chooses targets for litigation and never delays or advances a release for legal reasons.
-- Every release goes to the public, regulators, the company and the action arm at once.
-- Members of the measurement arm may testify as experts on method, at the request of any party, including the defence.
+- No person or organisation, collaborator or not, receives data before release.
+- Measurement never chooses sites, and never advances or delays a release, for legal, political or commercial reasons.
+- Associated or collaborating organisations may use the public data in their own actions, on their own responsibility. They do not speak for Ceniza, and Ceniza does not speak for them.
+- Ceniza members may explain the method to any party that asks, the company included, and testify on it when a court or prosecutor requires.
 
-**Legal routes in Chile**
+**How other institutions may use the data**
 
-This is a map of routes, not legal advice. Every filing is drafted and signed with counsel.
+| Who | What the data can serve for |
+| --- | --- |
+| Environmental regulator (SMA) and public services | Guiding where to inspect and monitor. Compliance monitoring remains with technical entities authorised by the SMA (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)) |
+| Health authorities and municipalities | Prioritising their own official sampling and informing residents |
+| Courts and prosecutors | Evidentiary samples with chain of custody, if they request them |
+| Researchers | Raw data and images for reanalysis |
+| NGOs, resident groups and irrigators | Public information for their own decisions |
+| Legislators | Technical evidence for discussing monitoring standards |
 
-| Route | What it achieves | Who can use it | Evidence Ceniza supplies |
-| --- | --- | --- | --- |
-| Complaint to the environmental regulator (SMA) | Inspection, urgent measures and sanctions | Anyone | Screening map and laboratory confirmations as the trigger. For compliance monitoring, operators must hire an SMA-authorised technical entity (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)), so key samples are split with an ETFA-authorised laboratory |
-| Access to public information (Ley 20.285) and the Escazú Agreement | Release of official monitoring data, company reports and inspection records | Anyone. Chile has been party to the Escazú Agreement, on access to environmental information, participation and justice, since 11 September 2022 ([Ministry of the Environment](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)) | A public log of every request, response and refusal, plotted beside Ceniza’s own data |
-| Action for repair of environmental damage before the Environmental Court (Ley 20.600) | Court order to repair the damage materially | People and organisations that suffered the damage, municipalities for events in their communes, and the State through its Defence Council (CDE) (Ley 19.300, art. 54, [text published by the CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). The same article lets any person ask the municipality to bring the action. The five-year limit in art. 63 runs from the evident manifestation of the damage, not from the discharge, as an Environmental Court applied it ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). For neurotoxic and carcinogenic damage, evident manifestation usually comes after the damage is irreversible or decades after exposure, so this route acts late; the fifth legislative ask moves the trigger to documented exposure | Expert evidence on extent and duration: water, sediment and crop data with chain of custody |
-| Protection action (recurso de protección) | Urgent orders to state bodies and companies | Affected people | In Quintero–Puchuncaví the Supreme Court used this route in 2019 to order the State to act on the intoxication episodes ([El Mercurio de Valparaíso](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2)) |
-| Criminal complaint | Prosecution of environmental crimes | Anyone, to the Public Prosecutor or the police | The Economic Crimes Law (Ley 21.595, 2023) added offences against the environment to the Penal Code and classed water contamination as an economic crime ([El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
+Access to environmental information is backed by Chilean law, through Ley 20.285 and the Escazú Agreement, to which Chile has been party since 11 September 2022 ([Ministry of the Environment](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)). Ceniza releases its data on the same principle.
 
-**Evidence standard for legal use**
+**Evidence standard and chain of custody**
 
 - Two classes of sample. Screening samples are collected by any volunteer, feed the map and are not used as evidence. Evidentiary samples are collected by a trained hub member with a witness, and the chain-of-custody form is filled in on the spot at the moment of collection, not afterwards: code, time, coordinates, photo of the site, seal number and both signatures. Each handover up to the laboratory is signed and photographed.
-- Before the pilot, a lawyer with experience before the environmental courts reviews the form. If they conclude those samples would not be admitted, evidence for legal use is taken only through ETFA laboratories.
+- Before the pilot, a lawyer with experience before the environmental courts reviews the form. If they conclude those samples would not be admitted, evidentiary samples are taken only through ETFA laboratories.
 - Each evidentiary sample split three ways: Ceniza’s laboratory, an ETFA-authorised or ISO 17025 laboratory, and a sealed counterpart offered to the company.
 - Methods, raw readings and code fixed and dated before analysis.
 - A dated sample archive kept for at least 40 years, the longest latency documented in Chile for a water contaminant: acidified water splits, dried leaf and sediment, each with its chain-of-custody record. The archive is the record of exposure: it documents who was exposed to what, and when, before any disease appears, and links later diagnoses back to this event and its baseline.
 
-**Legislative agenda**
+**Why record exposure**
 
-The action arm pursues five changes, presented to every party in Congress, with each legislator’s response published.
+Neurotoxic and carcinogenic damage accumulates silently. For neurotoxicants it often becomes clinically evident only after it is irreversible, and for carcinogens decades later. On this same event, Muñoz Quezada of the University of Chile’s School of Public Health argues «no debemos esperar a que aparezcan enfermedades» (we must not wait for diseases to appear) before acting ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). In Quebec, manganese at levels common in groundwater was associated with intellectual impairment in school-age children ([Bouchard and others, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). In manganism, neurological symptoms may worsen years after exposure stops ([review, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). In Antofagasta, lung, bladder and kidney cancer mortality was still raised 40 years after arsenic exposure fell ([Smith and others, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)).
 
-1. **Right-to-know protocol in law:** after any chemical emergency, official and operator data are published raw within 24 hours.
-2. **Food in the monitoring norms:** sediments, irrigated crops and private wells are added to monitoring after mining discharges. The Maipo basin secondary quality standard (DS 53/2013) already defines surveillance areas and stations on the Mapocho ([Ministry of the Environment report](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)). Whether manganese is among its normed parameters is an open check.
-3. **Real-time publication of operator self-monitoring,** including discharge volumes.
-4. **Citizen screening as a formal trigger:** validated citizen data obliges the regulator to inspect and respond within a fixed time.
-5. **Exposure, not symptoms, as the legal trigger.** Neurotoxic and carcinogenic damage accumulates silently. For neurotoxicants it often becomes clinically evident only after it is irreversible, and for carcinogens decades later, so a law that waits for evident damage acts after the harm is done. On this same event, Muñoz Quezada of the University of Chile’s School of Public Health argues «no debemos esperar a que aparezcan enfermedades» (we must not wait for diseases to appear) before acting ([ESP U. de Chile](https://saludpublica.uchile.cl/noticias/248580/contaminacion-en-el-mapocho-riesgos-sanitarios-y-agricolas-por-metales)). In Quebec, manganese at levels common in groundwater was associated with intellectual impairment in school-age children ([Bouchard and others, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493)). In manganism, neurological symptoms may worsen years after exposure stops ([review, PMC4613768](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768)). In Antofagasta, lung, bladder and kidney cancer mortality was still raised 40 years after arsenic exposure fell ([Smith and others, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241)). The ask has four parts:
-   - **Documented exposure is itself a compensable event.** Measured exposure above a health-based level, in water, food, soil or a biomarker, gives the exposed person a right to medical monitoring and preventive care paid by the party responsible, without waiting for disease.
-   - **No time limit runs against health damage before diagnosis and knowledge of the cause,** and none shorter than the documented latency of the pollutant; for neurotoxicants and carcinogens, no absolute cut-off.
-   - **A rebuttable presumption of causation** for people on an exposure registry who develop a disease known to follow that pollutant. Chilean law already presumes causation for clinical-research harm once the damage is proven (Código Sanitario, art. 111 E, [text](https://iura.cl/csan/111-e)).
-   - **An exposure registry and health baseline** for the affected population after any major release, funded by the party responsible, as the Mapocho scientists proposed for children and pregnant women.
+The sample archive therefore records exposure when it happens, not when disease appears. It serves public health, research and any institution that later needs to study its effects.
 
-**Precedent for the fifth ask**
+**Legal and public-policy context**
 
-The United States and the United Kingdom, both market economies, have changed their law so that people harmed by toxic exposure are not shut out by time or by the limits of proof. Neither removed time limits altogether. Each moved the start of the clock to the moment the harm and its cause become knowable, and some went further on causation.
+This part describes, for its public interest, the legal routes that exist in Chile today and the public-policy questions to which data like Ceniza’s can contribute evidence. It is not legal advice. Ceniza uses none of these routes and promotes no bills: whoever wishes to use them does so on their own account and with counsel.
 
-| Jurisdiction | Instrument | What it does | What Ceniza asks Chile to adopt |
+**Legal routes that exist in Chile**
+
+| Route | What it allows | Who can use it | Relevant data or background |
+| --- | --- | --- | --- |
+| Complaint to the environmental regulator (SMA) | Inspection, urgent measures and sanctions | Anyone | Screening maps and laboratory confirmations. For compliance monitoring, operators must hire an SMA-authorised technical entity (ETFA) ([SMA](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf)), so evidentiary samples are split with an ETFA laboratory |
+| Access to public information (Ley 20.285) and the Escazú Agreement | Release of official monitoring data, company reports and inspection records | Anyone. Chile has been party to the Escazú Agreement, on access to environmental information, participation and justice, since 11 September 2022 ([Ministry of the Environment](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf)) | Official data that can be compared with the network’s |
+| Action for repair of environmental damage before the Environmental Court (Ley 20.600) | Court order to repair the damage materially | People and organisations that suffered the damage, municipalities for events in their communes, and the State through its Defence Council (CDE) (Ley 19.300, art. 54, [text published by the CDE](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf)). The same article lets any person ask the municipality to bring the action. The five-year limit in art. 63 runs from the evident manifestation of the damage, not from the discharge, as an Environmental Court applied it ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)). For neurotoxic and carcinogenic damage, evident manifestation usually comes after the damage is irreversible or decades after exposure, so this route acts late; the public-policy questions below address this point | Expert evidence on extent and duration: water, sediment and crop data with chain of custody |
+| Protection action (recurso de protección) | Urgent orders to state bodies and companies | Affected people | In Quintero–Puchuncaví the Supreme Court used this route in 2019 to order the State to act on the intoxication episodes ([El Mercurio de Valparaíso](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2)) |
+| Criminal complaint | Prosecution of environmental crimes | Anyone, to the Public Prosecutor or the police | The Economic Crimes Law (Ley 21.595, 2023) added offences against the environment to the Penal Code and classed water contamination as an economic crime ([El Mostrador](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/)) |
+
+**Public-policy questions these data can inform**
+
+These questions are open in Chile. Ceniza takes no position on them; its data can serve as evidence for those who debate them.
+
+1. **Right to know.** Should official and operator data be published raw within 24 hours after any chemical emergency? Three scientists writing on the Mapocho proposed this as a «Protocolo del Derecho a Saber» (right-to-know protocol) ([El Ciudadano](https://www.elciudadano.com/?p=1185484)).
+2. **Food in monitoring.** Should sediments, irrigated crops and private wells be added to monitoring after mining discharges? The Maipo basin secondary quality standard (DS 53/2013) already defines surveillance areas and stations on the Mapocho ([Ministry of the Environment report](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)).
+3. **Real-time self-monitoring.** Should operators publish their self-monitoring in real time, discharge volumes included?
+4. **Validated citizen data.** Should validated citizen data oblige the regulator to review them and respond within a fixed time?
+5. **Exposure and latent harm.** If neurotoxic and carcinogenic damage becomes evident only once it is irreversible (see *Why record exposure*), should the law count from documented exposure rather than from the onset of symptoms? The debate spans four questions:
+   - Should measured exposure above a health-based level, in water, food, soil or a biomarker, give a right to medical monitoring and preventive care paid by the party responsible, without waiting for disease?
+   - Should no time limit run against health damage before diagnosis and knowledge of the cause, or be shorter than the documented latency of the pollutant?
+   - Should there be a rebuttable presumption of causation for people on an exposure registry who develop a disease known to follow that pollutant? Chilean law already presumes causation for clinical-research harm once the damage is proven (Código Sanitario, art. 111 E, [text](https://iura.cl/csan/111-e)).
+   - Should an exposure registry and health baseline be created for the affected population after any major release, funded by the party responsible? The Mapocho scientists proposed this for children and pregnant women.
+
+**How other countries have handled it**
+
+The United States and the United Kingdom have changed their law so that people harmed by toxic exposure are not shut out by time or by the limits of proof. Neither removed time limits altogether. Each moved the start of the clock to the moment the harm and its cause become knowable, and some went further on causation.
+
+| Jurisdiction | Instrument | What it does | Topic for the Chilean debate |
 | --- | --- | --- | --- |
 | United States | Superfund law, CERCLA §309 (42 U.S.C. §9658), added in 1986 | Overrides earlier state start dates: the limitation period begins when the plaintiff knew or reasonably should have known that the injury was caused by the hazardous substance ([42 U.S.C. §9658](https://law.justia.com/codes/us/2010/title42/chap103/subchapiii/sec9658/)). Congress’s study group found that, with long latency, a clock that starts at exposure defeats most claims before the injured person knows of the injury ([US Solicitor General brief](https://www.justice.gov/osg/brief/westinghouse-v-freier-petition)). The Supreme Court held in CTS v. Waldburger (2014) that it does not override state statutes of repose ([Arnold & Porter](https://www.arnoldporter.com/en/perspectives/advisories/2014/06/us-supreme-court-holds-that-cercla-does-not-pree__)) | A start date tied to knowledge of the cause, and no absolute cut-off for health damage from pollution |
 | United Kingdom | Limitation Act 1980, ss. 11, 14 and 33 | Personal injury claims run three years from the date of knowledge: knowing the injury is significant and attributable to the defendant. The court may disapply the limit where that is equitable ([CMS](https://cms.law/en/gbr/legal-updates/industrial-disease-claims-limitation-and-claimant-s-date-of-knowledge)) | Judicial discretion to admit late claims for latent disease |
 | United Kingdom | Fairchild v Glenhaven (House of Lords, 2002) | For mesothelioma, defendants whose breaches materially increase the risk are jointly and severally liable if the disease develops ([UK Supreme Court summary](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary)) | Causation by material increase in risk where science cannot apportion a single cause |
 | United Kingdom | Corby Group Litigation v Corby District Council (High Court, 2009) | The council was held liable in public nuisance, negligence and breach of statutory duty for birth defects linked to reclamation of a steelworks from 1985 to 1997, more than a decade after the exposures ([UNEP law portal](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council)) | Liability of public bodies that manage contaminated sites, and group litigation for clusters |
 
-The closest legal analogue to the first part is medical monitoring. In Ayers v. Township of Jackson (New Jersey, 1987), residents whose wells were contaminated by a landfill recovered the cost of medical surveillance without a manifest physical injury ([Harvard Law Review note](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). About fifteen US jurisdictions allow such claims for asymptomatic people exposed accidentally; most others that have considered them have refused. Chile’s art. 63 counts from the evident manifestation of damage. Measured against the biology, that start comes too late for neurotoxicants and carcinogens. The fifth ask moves the trigger to documented exposure, which is what Ceniza’s archive and registry record.
+The closest legal analogue to the first of those questions is medical monitoring. In Ayers v. Township of Jackson (New Jersey, 1987), residents whose wells were contaminated by a landfill recovered the cost of medical surveillance without a manifest physical injury ([Harvard Law Review note](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf)). About fifteen US jurisdictions allow such claims for asymptomatic people exposed accidentally; most others that have considered them have refused. Chile’s art. 63 counts from the evident manifestation of damage. Measured against the biology, that start comes too late for neurotoxicants and carcinogens. Ceniza’s sample archive documents exposure when it happens, however that question is settled.
 
 ## Media strategy and tactics
 
@@ -978,9 +1020,9 @@ The subject has reached policy research centres. CLAPES UC circulated an intervi
 | Residents, irrigators and well owners in the basin | Where to collect, what their own result means, what to do | WhatsApp channels per collection point, community radio, local notice boards | Hub coordinators and neighbours |
 | Consumers in Santiago | Whether their food and water are affected, in plain words | Short video (Instagram Reels, TikTok, YouTube Shorts), the map | STEM communicators and physicians |
 | Journalists | Data, method and a person to call, the same hour | Press list, X and Bluesky, a press page with downloadable data | Scientific spokesperson |
-| Regulators and legislators | Evidence packages and the legislative asks | Formal letters and briefings, through the action arm | Action arm |
+| Regulators and legislators | The same data and methods, at the same hour as everyone | Public technical reports | Scientific spokesperson |
 | Scientists | Methods and raw data to check or reuse | Preprint server, code repository, open dataset | Method leads |
-| Food buyers and distributors | Basin-level evidence that can support their own testing | Direct briefings after the pilot | Action arm |
+| Food buyers and distributors | Basin-level evidence that can support their own testing | Technical briefings after the pilot | Scientific spokesperson |
 
 **Cadence**
 
@@ -1012,11 +1054,11 @@ Many groups already want what Ceniza measures. Each gets a role matched to its i
 | Ally | Signal of alignment | Role | Conflict and rule |
 | --- | --- | --- | --- |
 | Academia | Universities are the most trusted institution in the latest CEP survey ([Emol](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html)). Scientists from Heidelberg, Universidad de Chile and Universidad de Tarapacá asked universities to join the measurement of the Mapocho event ([El Ciudadano](https://www.elciudadano.com/?p=1185484)) | Laboratory tier, method review, co-authorship | Low. Same blind controls as any laboratory |
-| Environmental NGOs and resident groups | They have already filed complaints with the SMA and the PDI over the Mapocho event ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Outreach and collection points, coordinated by the action arm | Perceived activism. They work with the action arm only, never inside the measurement arm |
+| Environmental NGOs and resident groups | They have already filed complaints with the SMA and the PDI over the Mapocho event ([El Desconcierto](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918), [The Clinic](https://theclinic.cl/2026/12/11/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-y-solicitan-suspender-instalaciones-de-los-bronces)) | Outreach and collection points; they use the public data in their own actions, without speaking for Ceniza | Perceived activism. They take no part in measurement and get no data before anyone else |
 | STEM communicators and influencers | Public demand for explanation, with health interviews already running on manganese | Reach and recruitment, using real readings | Paid content. Sponsorship disclosed; no paid content from conflicted parties |
 | Health professions | The Colegio Médico has an environment department with a record of local exposure reports ([Emol, 2017](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html)). Pediatric and nursing societies are natural candidates, given manganese’s effect on child development | Health interpretation, physician spokespeople, a health baseline protocol | Low. No individual clinical advice through Ceniza |
-| Irrigators and organic growers | Irrigators are organised in the Mapocho third-section Junta de Vigilancia and the Mallarauco canal association; certified organic growers sell on purity | Canal access, samples, and standing as plaintiffs through the action arm | They want favourable results. Their samples are blind like all others, and they hold no veto over publication |
-| Municipalities | The Lo Barnechea mayor’s office monitors the San Francisco daily, and eastern Santiago mayors are weighing legal action ([La Tercera](https://www.latercera.com/etiqueta/manganeso/)) | Collection points; municipalities can bring the damage action for their communes | Partisan use. Every municipality receives the same data at the same hour, whatever its politics |
+| Irrigators and organic growers | Irrigators are organised in the Mapocho third-section Junta de Vigilancia and the Mallarauco canal association; certified organic growers sell on purity | Canal access and samples | They want favourable results. Their samples are blind like all others, and they hold no veto over publication |
+| Municipalities | The Lo Barnechea mayor’s office monitors the San Francisco daily, and eastern Santiago mayors are weighing legal action ([La Tercera](https://www.latercera.com/etiqueta/manganeso/)) | Collection points; they use the public data in their own decisions | Partisan use. Every municipality receives the same data at the same hour, whatever its politics |
 | Bottled-water and beverage companies | They have a commercial interest in how tap water is perceived | In-kind support, such as laboratory analyses, at most | **High**, because of that commercial interest. No branding near results, no influence over timing or wording, and money only through the pooled fund below |
 | Food buyers and distributors | Domestic buyers have no residue testing pressure comparable to export markets | Customers for basin-level evidence after the pilot | Medium. Paid services never change what is published |
 
@@ -1124,10 +1166,10 @@ The Aconcagua valley between Catemu and Llay Llay is the second basin. Published
 - [ ] Name. Ceniza is a working title.
 - [ ] Pilot start date on the lower Mapocho, while the December irrigation window is open.
 - [ ] The two laboratories, one of them outside Chile.
-- [ ] Legal home and coordinators for each arm: who holds the accounts, the data and the trigger decision in the measurement arm, and who leads the action arm.
+- [ ] Legal home and coordination: who holds the accounts, the data and the decision to activate the network.
 - [ ] Funding cap per donor, and whether to accept in-kind support from beverage and bottled-water companies at all.
 - [ ] Which allies to approach first for the Mapocho pilot: the scientists behind the right-to-know letter, the irrigators’ associations and a physicians’ body are the candidates.
-- [ ] Whether manganese is among the normed parameters of the Maipo basin secondary quality standard (DS 53/2013). The answer shapes the second legislative ask.
+- [ ] Whether manganese is among the normed parameters of the Maipo basin secondary quality standard (DS 53/2013) ([Ministry of the Environment report](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf)). The answer shows whether official monitoring already covers manganese.
 
 ## How to join
 
@@ -1266,20 +1308,20 @@ This is a proposed set of fields, not a system. Real records would be kept on a 
 - El Ciudadano (Dec 2026). [Manganeso en el Mapocho: científicos advierten que no hay datos públicos](https://www.elciudadano.com/?p=1185484).
 - SMA. [Preguntas frecuentes sobre Entidades Técnicas de Fiscalización Ambiental (ETFA)](https://entidadestecnicas.sma.gob.cl/Files/documentos/Preguntas%20frecuentes%20ETFA-IA.%20v.08docx.pdf).
 - Ministerio del Medio Ambiente. [Escazú nos reúne, Chile participa](https://mma.gob.cl/wp-content/uploads/2024/01/Escazu_Cuadernillo.pdf).
-- Ley 19.300, art. 54, [text published by the Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 as applied by the Third Environmental Court ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
 - Smith AH, Marshall G, Roh T, Ferreccio C, Liaw J, Steinmaus C (2018). [Lung, bladder, and kidney cancer mortality 40 years after arsenic exposure reduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059241). Journal of the National Cancer Institute.
 - Bouchard MF and others (2011). [Intellectual impairment in school-age children exposed to manganese from drinking water](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018493). Environmental Health Perspectives 119(1), 138–143.
 - [Review of manganese neurotoxicity and manganism](https://pmc.ncbi.nlm.nih.gov/articles/PMC4613768), PubMed Central PMC4613768.
+- Ministerio del Medio Ambiente. [Informe de calidad 2015, NSCA cuenca del río Maipo](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf).
+- El Desconcierto (11 Dec 2026). [Criticism of the scant television coverage of the Mapocho contamination](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836).
+- CLAPES UC (17 Dec 2026). [Interview with its health coordinator on the risks of the Mapocho contamination](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho). Radio Universidad de Chile.
+- El Desconcierto (15 Dec 2026). [Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
 - Harvard Law Review (2010). [Note on Donovan v. Philip Morris and medical monitoring, citing Ayers v. Township of Jackson](https://harvardlawreview.org/wp-content/uploads/2010/05/donovan_v_philip_morris.pdf).
+- Ley 19.300, art. 54, [text published by the Consejo de Defensa del Estado](https://www.cde.cl/transparencia/docs/LEY_19300_art54.pdf); art. 63 as applied by the Third Environmental Court ([Diario Constitucional](https://www.diarioconstitucional.cl/ambiental/tercer-tribunal-ambiental-declara-inadmisible-demanda-por-dano-ambiental-deducida-contra-el-serviu-de-la-region-de-los-rios)); Quezada Fuentes R. (2023), [La prescripción en las acciones de reparación de daño ambiental y civil indemnizatoria de la Ley N° 19.300 a la luz del artículo 63](https://repositorio.uchile.cl/handle/2250/197190), Universidad de Chile.
 - US Code, [42 U.S.C. §9658](https://law.justia.com/codes/us/2010/title42/chap103/subchapiii/sec9658/); US Solicitor General, [brief in Westinghouse v. Freier](https://www.justice.gov/osg/brief/westinghouse-v-freier-petition).
 - UK Supreme Court (2011). [Press summary citing Fairchild v Glenhaven](https://caselaw.nationalarchives.gov.uk/uksc/2011/10/press-summary); UNEP law portal, [Corby Group Litigation v Corby District Council](https://leap.unep.org/en/countries/gb/national-case-law/corby-group-litigation-v-corby-district-council); CMS, [Limitation Act 1980 and date of knowledge](https://cms.law/en/gbr/legal-updates/industrial-disease-claims-limitation-and-claimant-s-date-of-knowledge).
 - Código Sanitario, art. 111 E. [Text](https://iura.cl/csan/111-e).
 - El Mercurio de Valparaíso (29 May 2019). [Suprema acusa omisión del Estado en caso de intoxicaciones y exige medidas](https://mercuriovalpo.cl/impresa/2019/05/29/full/cuerpo-principal/2).
 - El Mostrador (18 Oct 2023). [Ley 21.595 and offences against the environment](https://www.elmostrador.cl/cultura/2023/10/18/chile-es-el-primer-pais-en-convertir-el-ecocidio-en-ley/).
-- Ministerio del Medio Ambiente. [Informe de calidad 2015, NSCA cuenca del río Maipo](https://humedaleschile.mma.gob.cl/wp-content/uploads/2019/02/1Informe-de-Calidad-2015_20190702.pdf).
-- El Desconcierto (11 Dec 2026). [Criticism of the scant television coverage of the Mapocho contamination](https://eldesconcierto.cl/medio-ambiente/es-curioso-la-critica-manalich-poca-cobertura-matinales-y-la-tv-contaminacion-del-rio-mapocho-n5464836).
-- CLAPES UC (17 Dec 2026). [Interview with its health coordinator on the risks of the Mapocho contamination](https://clapesuc.cl/en-los-medios/entrevista-a-jaime-manalich-coordinador-de-salud-de-clapes-uc-sobre-riesgos-de-la-contaminacion-en-el-rio-mapocho). Radio Universidad de Chile.
-- El Desconcierto (15 Dec 2026). [Greenpeace denuncia a Anglo American ante la SMA](https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-greenpeace-denuncia-anglo-american-la-sma-n5464918).
 - Emol (1 Dec 2026). [Encuesta CEP: universidades, las instituciones con más confianza](https://emol.com/noticias/Nacional/2026/12/01/1218691/encuesta-cep-instituciones-y-figuras.html).
 - Emol (27 Jul 2017). [Informe del Colegio Médico sobre el relleno sanitario en Til Til](https://www.emol.com/noticias/Nacional/2017/07/27/868516/Colegio-Medico-revela-lapidario-informe-sobre-los-efectos-de-la-construccion-del-relleno-sanitario-en-Til-Til.html).
 - La Tercera. [Manganeso: alcaldes evalúan acciones legales](https://www.latercera.com/etiqueta/manganeso/).

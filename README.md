@@ -8,7 +8,7 @@
 
 17 dic 2026 · @favilar
 
-Esta es la versión para todo público. El protocolo científico completo, con hipótesis, criterios de descarte, pruebas de banco y el puente hacia la acción legal, está en [PROTOCOLO.md](PROTOCOLO.md).
+Esta es la versión para todo público. El protocolo científico completo, con hipótesis, criterios de descarte, pruebas de banco y el uso institucional de los datos, está en [PROTOCOLO.md](PROTOCOLO.md).
 
 ## Qué pasó
 
@@ -31,6 +31,8 @@ Ceniza trabaja en tres niveles.
 - **En laboratorio.** Dos laboratorios de países distintos confirman con ICP-MS una parte de las muestras elegida al azar y toda muestra que salga del rango típico. El plomo, el cadmio y el mercurio se miden solo en laboratorio.
 
 Los resultados se publican en un mapa abierto, junto con las fotos y los videos crudos, para que cualquiera pueda recalcularlos. El mapa no usa las palabras «seguro» ni «contaminado»: indica si una muestra está dentro o fuera del rango típico de su cultivo y si el laboratorio la confirmó. No se publican nombres de personas, ferias ni predios.
+
+Ceniza no actúa más allá de la ciencia: mide, publica y explica lo que mide. Los datos llegan a la misma hora a todos, incluida la empresa, y lo que cada persona, institución u organización haga con ellos es decisión suya. El [aviso legal](AVISO_LEGAL.md) lo detalla.
 
 ## En qué etapa está
 
@@ -66,7 +68,7 @@ Cada crítica sirve, también si concluye que el método no funciona: ambos resu
 
 17 Dec 2026 · @favilar
 
-This is the general-public version. The full scientific protocol, with hypotheses, kill criteria, bench tests and the bridge to legal action, is in [PROTOCOLO.md](PROTOCOLO.md#en).
+This is the general-public version. The full scientific protocol, with hypotheses, kill criteria, bench tests and the institutional use of the data, is in [PROTOCOLO.md](PROTOCOLO.md#en).
 
 ## What happened
 
@@ -89,6 +91,8 @@ Ceniza works on three tiers.
 - **In the laboratory.** Two laboratories in different countries confirm by ICP-MS a randomly chosen share of the samples and every sample outside the typical range. Lead, cadmium and mercury are measured in the laboratory only.
 
 Results are published on an open map, with the raw photos and videos, so that anyone can recompute them. The map does not use the words "safe" or "contaminated": it says whether a sample is inside or outside the typical range for its crop and whether the laboratory confirmed it. No names of people, market stalls or farms are published.
+
+Ceniza does not act beyond science: it measures, publishes and explains what it measures. Data reach everyone at the same hour, the company included, and what each person, institution or organisation does with them is their own decision. The [legal notice](AVISO_LEGAL.md#en) gives the details.
 
 ## Where it stands
 
